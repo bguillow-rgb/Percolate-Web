@@ -16,7 +16,7 @@ relatedSlugs:
   - "ethiopian-vs-colombian-coffee"
   - "what-does-colombian-coffee-taste-like"
   - "what-does-ethiopian-coffee-taste-like"
-  - "what-does-kenyan-coffee-taste-like"
+  - "what-does-harrar-coffee-taste-like"
 faqs:
   - q: "Is Panamanian coffee the most expensive in the world?"
     a: "At auction, yes. A washed Geisha lot from Hacienda La Esmeralda set a world record of $30,204 per kilogram at the 2025 Best of Panama auction, the highest price ever recorded for green coffee."
