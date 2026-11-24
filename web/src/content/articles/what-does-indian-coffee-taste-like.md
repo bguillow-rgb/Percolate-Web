@@ -13,10 +13,10 @@ quickAnswer: "Indian coffee, especially Monsooned Malabar, tastes full-bodied an
 publishedAt: "2026-11-03"
 author: "Percolate"
 relatedSlugs:
+  - "what-does-sulawesi-coffee-taste-like"
   - "what-does-malawian-coffee-taste-like"
   - "what-does-peruvian-coffee-taste-like"
   - "what-does-rwandan-coffee-taste-like"
-  - "what-does-tanzanian-coffee-taste-like"
 faqs:
   - q: "What does Monsooned Malabar coffee taste like?"
     a: "Monsooned Malabar has an intensely earthy, spicy, and chocolatey flavor with almost no acidity. The monsooning process swells the beans and strips their brightness, leaving a syrupy body, warm spice notes (clove, nutmeg), and a smooth, long finish."
