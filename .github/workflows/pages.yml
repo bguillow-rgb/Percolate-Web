@@ -40,6 +40,21 @@ jobs:
         with:
           path: ./docs
 
+      # deploy-pages looks the artifact up a fraction of a second after the
+      # upload finalizes and sometimes finds none ("Found 0 artifact(s)"). Wait
+      # before the first attempt; Pour Picks hit this five times in Nov 2026.
+      - name: Let the artifact register
+        run: sleep 15
+
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry)
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
