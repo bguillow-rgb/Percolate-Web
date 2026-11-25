@@ -13,6 +13,7 @@ quickAnswer: "Salty coffee is almost always caused by under-extraction, the brew
 publishedAt: "2026-09-05"
 author: "Percolate"
 relatedSlugs:
+  - "best-coffee-app"
   - "why-does-my-coffee-taste-sour"
   - "coffee-extraction-yield-explained"
   - "how-to-make-coffee-less-bitter"

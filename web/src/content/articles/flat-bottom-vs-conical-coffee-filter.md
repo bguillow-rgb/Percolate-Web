@@ -13,6 +13,7 @@ quickAnswer: "Flat bottom filters produce a lower TDS brew with smoother, sweete
 publishedAt: "2026-09-07"
 author: "Percolate"
 relatedSlugs:
+  - "best-coffee-app"
   - "v60-vs-chemex-vs-kalita-wave"
   - "arabica-vs-robusta-coffee"
   - "burr-grinder-vs-blade-grinder"
