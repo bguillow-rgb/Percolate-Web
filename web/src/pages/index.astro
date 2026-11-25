@@ -6,14 +6,15 @@ import FAQ from '../components/FAQ.astro';
 import Footer from '../components/Footer.astro';
 import SoftwareApplicationSchema from '../components/schema/SoftwareApplicationSchema.astro';
 import { SITE } from '../consts';
+import { splitTitle } from '../lib/title';
 
-// Latest 3 published articles for the homepage "From the Blog" teaser.
+// Latest 4 published articles for the homepage "From the Blog" teaser.
 // Drafts are excluded automatically because they have published:false.
 const latestArticles = (
   await getCollection('articles', ({ data }) => data.published)
 )
   .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
-  .slice(0, 3);
+  .slice(0, 4);
 
 const quickAnswer =
   'Percolate is an iOS app for specialty coffee drinkers. Build a shelf of the ' +
@@ -64,6 +65,7 @@ const faqs = [
   title={SITE.name}
   description={SITE.description}
   path="/"
+  full
 >
   <Fragment slot="head">
     <SoftwareApplicationSchema />
@@ -71,112 +73,109 @@ const faqs = [
     <meta property="og:image" content={`${SITE.url}/icon.png`} />
   </Fragment>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">Specialty coffee &middot; iOS</p>
-      <h1>Know what you&rsquo;re <em>brewing.</em></h1>
-      <p class="hero-tagline">Build a shelf of the bags you own, log a structured cupping note on every cup, and get matched to roasts and origins you&rsquo;ll actually like, from the beans you really brew.</p>
-
-      {SITE.appStoreUrl ? (
-        <p class="hero-cta"><a class="btn" data-cta="home-hero" href={SITE.appStoreUrl}>Download on the App Store</a></p>
-      ) : (
-        <p class="badge">Coming soon to the App Store</p>
-      )}
-
-      <p class="hero-trust">
-        <span>No ads</span>
-        <span>Your shelf stays yours</span>
-        <span>iOS first</span>
-      </p>
-    </div>
-
-    <aside class="baglabel" aria-label="Example coffee match">
-      <p class="baglabel-top">Matched to your palate</p>
-      <p class="baglabel-name">Ethiopia Guji</p>
-      <p class="baglabel-sub">Washed &middot; Heirloom &middot; 1,950 MASL</p>
-
-      <div class="roast">
-        <div class="roast-scale"><span>Light</span><span>Medium</span><span>Dark</span></div>
-        <div class="roast-track"><span class="roast-pip"></span></div>
+  <section class="hero-wrap tuck">
+    <div class="hero hero-lg">
+      <div class="hero-body">
+        <p class="eyebrow">Specialty coffee &middot; iOS</p>
+        <h1 class="t-welcome">Know what you&rsquo;re brewing.</h1>
+        <p class="intro">Build a shelf of the bags you own, <b>log a structured cupping note</b> on every cup, and get matched to <b>roasts and origins you&rsquo;ll actually like</b>, from the beans you really brew.</p>
+        <div class="actions">
+          <a class="btn" data-cta="home-hero" href={SITE.appStoreUrl}>Download on the App Store</a>
+        </div>
+        <p class="fine">No ads. Your shelf stays yours. iOS first.</p>
       </div>
-
-      <div class="notes">
-        <span class="note">Jasmine</span>
-        <span class="note">Bergamot</span>
-        <span class="note">Stone fruit</span>
-        <span class="note">Honey</span>
-      </div>
-
-      <p class="baglabel-foot"><span>Palate match</span><strong>94</strong></p>
-    </aside>
-  </section>
-
-  <QuickAnswer text={quickAnswer} />
-
-  <section class="features">
-    <h2 class="section-title">Built for coffee drinkers</h2>
-
-    <div class="feature-grid">
-      <div class="feature">
-        <div class="feature-icon" aria-hidden="true">01 &middot; Shelf</div>
-        <h3>Your shelf, organized</h3>
-        <p>Every bag by roaster, origin, and status, owned, wishlist, finished. Roast, process, and elevation tracked per coffee so your shelf reads like a cupping table.</p>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon" aria-hidden="true">02 &middot; Cup</div>
-        <h3>A cupping log that remembers</h3>
-        <p>Tap to log a cup. Score aroma, acidity, body, and flavor on a structured scale, add notes, and rate the same bag across brews as you dial it in.</p>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon" aria-hidden="true">03 &middot; Brew</div>
-        <h3>A pick for what to brew</h3>
-        <p>Tell Percolate what you&rsquo;re in the mood for and it suggests a coffee from your shelf, or your next bag, matched to roast, origin, and flavor.</p>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon" aria-hidden="true">04 &middot; Palate</div>
-        <h3>A taste profile from your cups</h3>
-        <p>Take the flavor quiz, then watch your palate sharpen with every cupping note you log. Built from real behavior, not a five-question quiz.</p>
+      <div class="hero-art">
+        <img src="/app/05-shelf.jpg" alt="The Shelf tab in Percolate, with bags filed as owned, wishlist and finished" width="1000" height="2163" loading="eager" />
+        <img src="/app/01-home-coffee-dna.jpg" alt="The Percolate home screen with Your Coffee DNA and the week's picks" width="1000" height="2163" loading="eager" fetchpriority="high" />
+        <img src="/app/02-coffee-detail.jpg" alt="A coffee's detail page in Percolate, with Percolate's take and a buy link" width="1000" height="2163" loading="eager" />
       </div>
     </div>
-
-    <p class="features-link"><a href="/features">See every feature &rarr;</a></p>
   </section>
 
-  <h2>How does Percolate make money?</h2>
-  <p>
-    Percolate is free to download and use. When a coffee&rsquo;s detail page shows
-    a &ldquo;Buy from&rdquo; link to a roaster or retailer, we may earn a small
-    commission if you use it, at no cost to you. There are no ads and no
-    data selling. We do not sell or roast coffee.
-  </p>
+  <section class="contained gallery">
+    <div class="intro-block">
+      <p class="upper-tag">Features</p>
+      <h2>Built for coffee drinkers</h2>
+      <QuickAnswer text={quickAnswer} label="" />
+    </div>
+    <div class="scroller" id="tiles">
+      <article class="tile">
+        <div class="media"><img src="/app/05-shelf.jpg" alt="The Shelf tab in Percolate" loading="lazy" /></div>
+        <p class="caption"><b>Your shelf, organized.</b> Every bag by roaster, origin, and status, owned, wishlist, finished. Roast, process, and elevation tracked per coffee.</p>
+      </article>
+      <article class="tile">
+        <div class="media"><img src="/app/02-coffee-detail.jpg" alt="A coffee's detail page in Percolate" loading="lazy" /></div>
+        <p class="caption"><b>A cupping log that remembers.</b> Score aroma, acidity, body, and flavor on a structured scale, and rate the same bag across brews as you dial it in.</p>
+      </article>
+      <article class="tile">
+        <div class="media"><img src="/app/03-todays-pick.jpg" alt="Today's pick in Percolate, chosen from the user's shelf" loading="lazy" /></div>
+        <p class="caption"><b>A pick for what to brew.</b> Tell Percolate what you&rsquo;re in the mood for and it suggests a coffee from your shelf, or your next bag.</p>
+      </article>
+      <article class="tile">
+        <div class="media"><img src="/app/01-home-coffee-dna.jpg" alt="Your Coffee DNA on the Percolate home screen" loading="lazy" /></div>
+        <p class="caption"><b>A taste profile from your cups.</b> Take the flavor quiz, then watch your palate sharpen with every cupping note you log.</p>
+      </article>
+    </div>
+    <div class="paddles">
+      <button type="button" aria-label="Previous" onclick="document.getElementById('tiles').scrollBy({left:-480,behavior:'smooth'})">&#8249;</button>
+      <button type="button" aria-label="Next" onclick="document.getElementById('tiles').scrollBy({left:480,behavior:'smooth'})">&#8250;</button>
+    </div>
+    <p class="more"><a href="/features">See every feature &#8250;</a></p>
+  </section>
 
-  <div class="cta-row">
-    {SITE.appStoreUrl ? (
+  <hr class="section-rule" />
+
+  <section class="contained split">
+    <div class="split-copy">
+      <p class="upper-tag">Free, no ads</p>
+      <h2>How does Percolate make money?</h2>
+      <p class="intro">Percolate is <b>free to download and use</b>. When a coffee&rsquo;s detail page shows a &ldquo;Buy from&rdquo; link to a roaster or retailer, we may earn a small commission if you use it, at no cost to you.</p>
+      <p class="intro">There are no ads and no data selling. <b>We do not sell or roast coffee.</b></p>
       <a class="btn" data-cta="home-bottom" href={SITE.appStoreUrl}>Download on iOS</a>
-    ) : (
-      <span class="btn btn--disabled">App Store (Coming Soon)</span>
-    )}
-  </div>
+    </div>
+    <div class="bento">
+      <div class="shot shot--tall"><img src="/app/06-cart.jpg" alt="The cart in Percolate, with bags ready to buy from their roasters" loading="lazy" /></div>
+      <div class="shot"><img src="/app/04-browse.jpg" alt="The Beans tab in Percolate, browsing coffees by roaster and origin" loading="lazy" /></div>
+      <div class="shot"><img src="/app/02-coffee-detail.jpg" alt="A coffee's detail page with its Buy from link" loading="lazy" /></div>
+    </div>
+  </section>
 
   {latestArticles.length > 0 && (
-    <section class="blog-teaser">
-      <h2 class="section-title">From the Blog</h2>
-      <ul class="blog-list">
-        {latestArticles.map((a) => (
-          <li>
-            <a href={`/articles/${a.slug}`}>{a.data.title}</a>
-            <p>{a.data.description}</p>
-          </li>
-        ))}
-      </ul>
-      <p class="features-link"><a href="/articles">All articles &rarr;</a></p>
-    </section>
+    <Fragment>
+      <hr class="section-rule" />
+      <section class="contained sticky-section">
+        <div class="sticky-copy">
+          <p class="upper-tag">Blog</p>
+          <h2>From the Blog</h2>
+          <p>Field-tested references for specialty coffee drinkers.</p>
+          <a class="more" href="/articles">All articles &#8250;</a>
+        </div>
+        <div class="post-grid">
+          {latestArticles.map((a) => {
+            const [head, rest] = splitTitle(a.data.title);
+            return (
+              <a class="post-tile" href={`/articles/${a.slug}`}>
+                <time>{a.data.publishedAt.toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>
+                <span class="post-title">{head}</span>
+                {rest && <span class="post-sub">{rest}</span>}
+                <span class="more">Read it &#8250;</span>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    </Fragment>
   )}
 
-  <FAQ faqs={faqs} />
+  <hr class="section-rule" />
+
+  <section class="contained sticky-section faq-section">
+    <div class="sticky-copy">
+      <p class="upper-tag">FAQ</p>
+      <h2>Common questions</h2>
+    </div>
+    <FAQ faqs={faqs} heading="" />
+  </section>
 
   <Footer />
 </BaseLayout>

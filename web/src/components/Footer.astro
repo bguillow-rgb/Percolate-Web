@@ -1,24 +1,47 @@
 ---
-import { SITE, FOOTER_NAV } from '../consts';
+import { SITE } from '../consts';
+interface Props { band?: boolean }
+const { band = true } = Astro.props;
 const year = new Date().getFullYear();
+const cols = [
+  [['Features', '/features'], ['Blog', '/articles'], ['Brew guides', '/brew']],
+  [['About', '/about'], ['Support', '/support'], ['For AI agents', '/mcp']],
+  [['Privacy', '/privacy'], ['Terms', '/terms'], ['Delete account', '/delete-account']],
+];
 ---
-<hr class="footer-rule" />
-<nav class="footer-nav" aria-label="Footer navigation">
-  {FOOTER_NAV.map((item) => (
-    <a href={item.href}>{item.label}</a>
-  ))}
-</nav>
-<p class="footer">
-  Percolate is a free, independent app. We do not roast or sell coffee.
-  &ldquo;Buy from&rdquo; links to roasters and specialty retailers may earn us
-  a small commission at no cost to you.
-</p>
-<p class="footer">
-  Questions? <a href={`mailto:${SITE.supportEmail}`} style="color:inherit;border-bottom:none;">{SITE.supportEmail}</a>
-</p>
-<p class="footer">&copy; {year} {SITE.name}, a {SITE.legalEntity} product. All rights reserved.</p>
-<p class="footer footer-badges">
-  <a href="https://findly.tools/percolate?utm_source=percolate" target="_blank" rel="noopener">
-    <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="150" height="52" loading="lazy" />
-  </a>
-</p>
+{band && (
+  <section class="cta-wrap" aria-labelledby="cta-band-title">
+    <div class="cta-band">
+      <div class="cta-body">
+        <p class="upper-tag">Free on iPhone</p>
+        <h2 id="cta-band-title">Know what you&rsquo;re brewing.</h2>
+        <p class="intro">Percolate is free to download and use. <b>No ads, no data selling,</b> and your shelf stays yours.</p>
+        <a class="btn" data-cta="footer-band" href={SITE.appStoreUrl}>Download on the App Store</a>
+      </div>
+      <div class="cta-art" aria-hidden="true">
+        <img src="/app/03-todays-pick.jpg" alt="" loading="lazy" decoding="async" width="1000" height="2163" />
+      </div>
+    </div>
+  </section>
+)}
+<footer class="site-footer">
+  <div class="contained foot-grid">
+    <div class="foot-brand">
+      <a href="/" class="brand-mark">{SITE.name}</a>
+      <p>{SITE.tagline}. Questions? <a href={`mailto:${SITE.supportEmail}`}>{SITE.supportEmail}</a></p>
+    </div>
+    {cols.map((c) => (
+      <ul>{c.map(([l, h]) => <li><a href={h}>{l}</a></li>)}</ul>
+    ))}
+    <div class="foot-cta"><a class="btn btn-sm" data-cta="footer" href={SITE.appStoreUrl}>Download on iOS</a></div>
+  </div>
+  <div class="contained foot-fine">
+    <div>
+      <p>Percolate is a free, independent app. We do not roast or sell coffee. &ldquo;Buy from&rdquo; links to roasters and specialty retailers may earn us a small commission at no cost to you.</p>
+      <p>&copy; {year} {SITE.name}, a {SITE.legalEntity} product. All rights reserved.</p>
+    </div>
+    <a class="foot-badge" href="https://findly.tools/percolate?utm_source=percolate" target="_blank" rel="noopener">
+      <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="150" height="52" loading="lazy" />
+    </a>
+  </div>
+</footer>
