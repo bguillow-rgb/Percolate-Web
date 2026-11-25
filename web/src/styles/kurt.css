@@ -106,12 +106,14 @@ h2 { font-size: 56px; line-height: 1.07; letter-spacing: -0.028em; margin: 0 0 3
   position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; gap: 0; grid-template-columns: none;
   min-height: clamp(420px, 72vh, 760px); border-radius: var(--radius); background: var(--bg-alt); margin: 0 auto 48px; max-width: 1545px; text-align: left;
 }
-.hero-lg { min-height: clamp(560px, 84vh, 840px); }
+.hero-lg { min-height: clamp(560px, 84vh, 840px); display: flex; align-items: flex-end; }
 .hero-md { min-height: clamp(380px, 52vh, 520px); }
 .hero-sm { min-height: 0; }
 .hero-body { position: relative; z-index: 2; padding: 200px max(45px, calc((100% - var(--contained)) / 2 + var(--pad))) 72px; }
 .hero-sm .hero-body { padding-top: 190px; padding-bottom: 80px; }
-.hero-lg .hero-body { padding-right: 0; max-width: 54%; }
+/* Copy and phones are flex columns, so the headline can never run under the
+   phones at in-between widths (Bob, 2026-11-25). */
+.hero-lg .hero-body { flex: 1 1 auto; min-width: 0; max-width: none; padding-right: 24px; }
 .hero-lg .intro { max-width: 36rem; }
 .hero h1 { color: var(--fg); margin: 0 0 12px; max-width: 14ch; text-align: left; }
 .hero h1 em { font-style: normal; color: inherit; }
@@ -123,7 +125,7 @@ h2 { font-size: 56px; line-height: 1.07; letter-spacing: -0.028em; margin: 0 0 3
 .byline a { color: var(--fg); }
 
 /* Three phones rising out of the hero's bottom edge, right side */
-.hero-art { position: absolute; z-index: 1; right: calc(max(45px, calc((100% - var(--contained)) / 2 + var(--pad))) + 30px); bottom: -9%; width: 42%; max-width: 640px; display: flex; align-items: flex-end; justify-content: center; gap: 0; pointer-events: none; }
+.hero-art { position: relative; z-index: 1; flex: 0 0 42%; width: 42%; max-width: 640px; margin: 0 calc(max(45px, calc((100% - var(--contained)) / 2 + var(--pad))) + 30px) -9% 0; align-self: flex-end; display: flex; align-items: flex-end; justify-content: center; gap: 0; pointer-events: none; }
 .hero-art img { flex: 0 0 auto; width: 40%; border: 7px solid var(--dark); border-radius: 34px; background: var(--dark); box-shadow: 0 0 0 1px rgba(35,26,20,.18), 0 24px 48px rgba(35,26,20,.28); }
 .hero-art img:nth-child(1) { transform: translate(12%, -9%) rotate(-4deg); z-index: 1; }
 .hero-art img:nth-child(2) { width: 46%; z-index: 2; position: relative; }
@@ -295,8 +297,7 @@ hr.footer-rule, .footer, .footer-nav { display: none; }
   .sticky-copy { position: static; margin-bottom: 40px; padding: 0; }
   .toc { display: none; }
   .tile { width: calc((100% - 24px) * 0.75); }
-  .hero-lg .hero-body { max-width: 64%; }
-  .hero-art { width: 40%; right: 24px; }
+  .hero-art { flex-basis: 38%; width: 38%; margin-right: 24px; }
   .cta-body { max-width: 70%; }
 }
 @media (max-width: 1427px) {
@@ -321,12 +322,12 @@ hr.footer-rule, .footer, .footer-nav { display: none; }
   .t-headline { font-size: 32px; line-height: 1.125; letter-spacing: -0.022em; }
   h2, .sticky-copy h2 { font-size: 28px; line-height: 1.143; letter-spacing: -0.02em; margin-bottom: 20px; }
   .intro, .quick-answer p { font-size: 19px; line-height: 1.42; }
-  .hero-lg { min-height: 0; }
+  .hero-lg { min-height: 0; display: block; }
   .hero-lg .hero-body { max-width: none; padding: 120px 24px 0; }
   .hero-md { min-height: 0; }
   .hero-md .hero-body { padding-top: 130px; }
   /* one phone, below the copy, cut by the band's edge */
-  .hero-art { position: static; width: auto; max-width: none; margin: 36px 24px -22%; justify-content: center; }
+  .hero-art { position: static; flex: none; width: auto; max-width: none; margin: 36px 24px -22%; justify-content: center; }
   .hero-art img { width: 58%; }
   .hero-art img:nth-child(1), .hero-art img:nth-child(3) { display: none; }
   .hero-art img:nth-child(2) { width: 62%; }
