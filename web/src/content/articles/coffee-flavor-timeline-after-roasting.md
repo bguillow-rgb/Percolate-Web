@@ -1,6 +1,6 @@
 ---
 title: "Coffee Flavor Timeline: How Taste Changes After Roasting"
-description: "Coffee flavor changes dramatically week by week after roasting. Here's the full phase-by-phase timeline—from too-gassy to peak to fade—so you brew at the right moment."
+description: "Coffee flavor changes dramatically week by week after roasting. Here's the full phase-by-phase timeline, from too-gassy to peak to fade, so you brew at the right moment."
 tier: "detail"
 targetQuery: "how does coffee flavor change over time after roasting"
 relatedQueries:
@@ -31,13 +31,13 @@ faqs:
 published: true
 ---
 
-Specialty coffee bags carry a roast date, but the date alone doesn't tell you what the coffee will taste like today. What matters is *where you are on the flavor curve* -- the predictable arc from gassy and rough, through the vivid peak, down into a quieter, simpler cup. Understanding that curve is one of the most practical things a home brewer can learn.
+Specialty coffee bags carry a roast date, but the date alone doesn't tell you what the coffee will taste like today. What matters is *where you are on the flavor curve* -- the predictable arc from gassy and rough, through the vivid peak, down into a quieter, simpler cup. That curve is one of the most practical things a home brewer can track.
 
 ## Why does roasted coffee keep changing after it leaves the drum?
 
-When heat transforms a green coffee bean, it doesn't just develop flavor and lock it in place. Roasting creates hundreds of volatile aromatic compounds inside the bean, and the roast date sets the clock on freshness: coffee releases carbon dioxide for days after roasting, then slowly loses those aroma compounds through oxidation.
+Roasting doesn't just develop flavor and lock it in place. It creates hundreds of volatile aromatic compounds inside the bean, and the roast date sets the clock: coffee releases carbon dioxide for days after roasting, then slowly loses those aroma compounds through oxidation.
 
-Both processes -- degassing and oxidation -- are constantly reshaping what you taste. That's why a bag you open on day 3 can taste completely different from the same bag on day 10 or day 30. The flavor isn't fixed; it's moving.
+Both processes -- degassing and oxidation -- constantly reshape what you taste. A bag you open on day 3 can taste completely different from the same bag on day 10 or day 30. The flavor isn't fixed; it's moving.
 
 ---
 
@@ -45,19 +45,19 @@ Both processes -- degassing and oxidation -- are constantly reshaping what you t
 
 *A question we hear often:* "I got beans the day they were roasted, but the cup tasted grassy and sour. What went wrong?"
 
-Nothing went wrong. That's just the degassing phase. CO2 bubbles disrupt extraction, leaving you with a sour, uneven, hollow cup. The gas literally pushes water away from the coffee particles before they can extract evenly, so you get inconsistent contact and a rushed, acidic result.
+Nothing went wrong. That's the degassing phase. CO2 bubbles disrupt extraction, leaving you with a sour, uneven, hollow cup. The gas pushes water away from the coffee particles before they can extract evenly, so you get inconsistent contact and a rushed, acidic result.
 
-The ideal resting period varies by roast level and bean density, but a general rule is 3 to 7 days for espresso and 2 to 5 days for filter coffee. During this window the right move is patience -- seal the bag, let the one-way valve do its job, and don't brew yet. No amount of technique adjustment fully compensates for beans that are still actively off-gassing.
+The resting period varies by roast level and bean density, but a general rule is 3 to 7 days for espresso and 2 to 5 days for filter coffee. Seal the bag, let the one-way valve do its job, and don't brew yet. No amount of technique adjustment fully compensates for beans that are still actively off-gassing.
 
 ---
 
 ## When does coffee actually hit its peak flavor? Days 5 through 21
 
-This is the window most specialty roasters are pointing at when they print a roast date on the bag. After the initial rest, the coffee enters its peak flavor window, which typically lasts 2 to 4 weeks when stored in a sealed, valved bag away from light and heat.
+This is the window most specialty roasters are pointing at when they print a roast date on the bag. After the initial rest, coffee enters its peak flavor window, which typically lasts 2 to 4 weeks when stored in a sealed, valved bag away from light and heat.
 
-Around one to two weeks post-roast, many beans hit their sweet spot: acidity brightens, body rounds out, and subtle origin character begins to show clearly. This is when tasting notes on the bag are most likely to match what's actually in your cup. A washed Ethiopian the roaster describes as "jasmine and blueberry" will be closest to that description somewhere in this phase, not the morning it arrives.
+Around one to two weeks post-roast, many beans hit their sweet spot: acidity brightens, body rounds out, and subtle origin character begins to show clearly. Tasting notes on the bag are most likely to match what's in your cup during this phase. A washed Ethiopian the roaster describes as "jasmine and blueberry" will be closest to that description somewhere in this window, not the morning it arrives.
 
-Roast level shifts the timing within this window:
+Roast level shifts the timing:
 
 | Roast Level | Recommended Rest | Peak Flavor Phase | Why It Varies |
 |---|---|---|---|
@@ -65,7 +65,7 @@ Roast level shifts the timing within this window:
 | Medium | 5-10 days | Days 7-18 | Balanced degassing and oxidation rates |
 | Dark | 3-7 days | Days 5-14 | Roasting drives off CO2 faster; hits peak sooner |
 
-Dark roasts age faster because of longer roasting times and higher oil content, though their bolder flavors can mask some of the staleness -- which is part of why commodity roasters tend to roast dark. For specialty drinkers working with lighter roasts, hitting the peak window is worth tracking carefully.
+Dark roasts age faster because of longer roasting times and higher oil content, though their bolder flavors can mask some of the staleness -- part of why commodity roasters tend to roast dark. For specialty drinkers working with lighter roasts, hitting the peak window is worth tracking carefully.
 
 ---
 
@@ -75,9 +75,9 @@ Dark roasts age faster because of longer roasting times and higher oil content, 
 
 No. Past the peak window, oils on the bean surface oxidize from air exposure. Brightness dulls, acidity drops, sweetness fades, and bitterness can creep in. By four weeks, the cup tastes simpler.
 
-"Simpler" isn't the same as "bad," though. A bean that showed bergamot and black tea at day 12 might show chocolate and walnut at day 28. It's a different cup, not a ruined one. Some drinkers actively prefer the mellower character of a slightly aged bag, especially in milk-based drinks where brightness can read as sharpness.
+Simpler isn't the same as bad. A bean that showed bergamot and black tea at day 12 might show chocolate and walnut at day 28. It's a different cup, not a ruined one. Some drinkers prefer the mellower character of a slightly aged bag, especially in milk-based drinks where brightness can read as sharpness.
 
-What you taste after three weeks is essentially the structural base of the bean, without the aromatic life on top. If you're brewing to understand an origin or producer, that's a real loss. If you're making a comforting morning cup, it may matter very little.
+What you taste after three weeks is the structural base of the bean, without the aromatic life on top. If you're brewing to understand an origin or producer, that's a real loss. If you're making a comforting morning cup, it may matter very little.
 
 For brewing in this phase: older beans often respond well to a slightly lower water temperature, a touch finer grind, or a longer steep to draw out what's left in those quieter aromatic reserves.
 
@@ -89,7 +89,7 @@ For brewing in this phase: older beans often respond well to a slightly lower wa
 
 Best-before dates are calculated for safety and shelf stability, not specialty flavor. The roast date is the more reliable indicator, far more useful than a "best by" date calculated for retail shelves.
 
-Light roasts peak around 7-14 days after roasting; medium roasts are best between 10-21 days. After that window flavor gradually fades, and by about six months even well-stored coffee will taste noticeably flat. That's not the same as expired or unsafe -- it's simply a quieter cup. The lipids in the bean slowly oxidize, eventually producing woody or papery off-notes.
+Light roasts peak around 7-14 days after roasting; medium roasts are best between 10-21 days. After that window flavor gradually fades, and by about six months even well-stored coffee will taste noticeably flat. That's not expired or unsafe -- it's a quieter cup. The lipids in the bean slowly oxidize, eventually producing woody or papery off-notes.
 
 Past 6 to 8 weeks, most whole beans have declined noticeably. At that stage, cold brew, a coarser grind, or milk can all mask the flatness effectively.
 
@@ -99,7 +99,7 @@ Past 6 to 8 weeks, most whole beans have declined noticeably. At that stage, col
 
 Absolutely -- and this is where home brewers have direct control over the curve. The four enemies of post-roast flavor are oxygen, moisture, heat, and light. Oxygen oxidizes aromatic compounds and oils; moisture accelerates staling; light degrades aromatics; heat speeds up all of it.
 
-Proper storage won't freeze the clock, but it meaningfully slows it. A bag left open on the counter can pass through its entire peak window in days. The same beans in an airtight, opaque container can hold their peak character nearly a week longer. If you manage multiple open bags -- a common situation for specialty drinkers rotating origins -- keeping track of each bag's roast date is what separates an intentional coffee shelf from a drawer of guesswork. The Percolate app lets you log each bag's roast date and track where every coffee sits on its freshness arc, so you're always brewing the right bag at the right moment.
+Proper storage won't freeze the clock, but it meaningfully slows it. A bag left open on the counter can pass through its entire peak window in days. The same beans in an airtight, opaque container can hold their peak character nearly a week longer. If you manage multiple open bags -- a common situation for specialty drinkers rotating origins -- keeping track of each bag's roast date is what separates an intentional coffee shelf from a drawer of guesswork. The Percolate app tracks where every coffee sits on its freshness arc using the roast date when it knows it, so you're always brewing the right bag at the right moment.
 
 ---
 
@@ -107,15 +107,13 @@ Proper storage won't freeze the clock, but it meaningfully slows it. A bag left 
 
 *A question we hear often:* "If I grind right before brewing, does the phase still matter as much?"
 
-Yes -- but grinding fresh genuinely helps at every phase. The oils on the bean surface oxidize much faster once ground, which means a 5-week-old bean ground moments before brewing will still outperform the same bean pre-ground and left out for 24 hours. Increased surface area accelerates oxidation and aroma loss dramatically.
+Yes -- but grinding fresh helps at every phase. The oils on the bean surface oxidize much faster once ground, which means a 5-week-old bean ground moments before brewing will still outperform the same bean pre-ground and left out for 24 hours. Increased surface area accelerates oxidation and aroma loss dramatically.
 
-This is why whole beans in the correct phase matters more than either factor alone. Grinding fresh can't restore aromatics lost to weeks of oxidation in the bean, but it does preserve whatever aromatic life is still there.
+Whole beans in the correct phase matter more than either factor alone. Grinding fresh can't restore aromatics lost to weeks of oxidation in the bean, but it does preserve whatever aromatic life is still there.
 
 ---
 
 ## A practical phase guide: what to expect each week
-
-Here's a simple reference you can use to set expectations for any bag on your shelf:
 
 | Days Since Roast | Flavor Character | Best Use |
 |---|---|---|

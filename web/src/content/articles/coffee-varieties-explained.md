@@ -1,6 +1,6 @@
 ---
 title: "Coffee Varieties Explained: Bourbon, Typica, Gesha & More"
-description: "Bourbon, Gesha, SL28, Caturra — decoded. Learn what coffee varieties mean, how each one tastes, and how to use variety to choose your next bag."
+description: "Bourbon, Gesha, SL28, Caturra, decoded. Learn what coffee varieties mean, how each one tastes, and how to use variety to choose your next bag."
 tier: "detail"
 targetQuery: "coffee varieties explained bourbon typica gesha"
 relatedQueries:
@@ -33,7 +33,7 @@ faqs:
 published: true
 ---
 
-Pick up almost any specialty coffee bag and you'll find a word tucked below the origin -- *Bourbon*, *Caturra*, *Gesha*, *SL28*, *Typica*. Most shoppers glide past it. That's a missed opportunity: variety is one of the clearest predictors of flavor in the bag, and once you learn to read it, you'll choose better coffee every time.
+Pick up almost any specialty coffee bag and you'll find a word tucked below the origin -- *Bourbon*, *Caturra*, *Gesha*, *SL28*, *Typica*. Most shoppers glide past it. Variety is one of the clearest predictors of flavor in the bag, and once you learn to read it, you'll choose better coffee every time.
 
 ---
 
@@ -43,17 +43,17 @@ Pick up almost any specialty coffee bag and you'll find a word tucked below the 
 
 Species is the broadest level. There are over 100 species of coffee, but the main three are Arabica, Robusta, and Liberica. Specialty coffee shops rarely sell anything but Arabica, which is prized for its flavor and aroma over Robusta's harsher, more bitter profile.
 
-Variety (or cultivar) sits one level below species. Arabica coffee includes many different varieties, also called cultivars. Each one is a genetic group shaped by natural changes, selective breeding, and adapting to different growing conditions -- and these varieties affect both how coffee tastes and how the plants grow.
+Variety (or cultivar) sits one level below species. Arabica includes many different varieties, each a genetic group shaped by natural changes, selective breeding, and adaptation to different growing conditions. These varieties affect both how coffee tastes and how the plants grow.
 
-Think of it exactly like apples: every apple is *Malus domestica*, but a Granny Smith and a Honeycrisp are wildly different eating experiences. Like apples, different coffee varieties come in different shapes and sizes, and when brewed, they have noticeably different flavors and textures. Bourbon, Gesha, Typica, SL28 -- these are all 100% Arabica, yet each produces a cup that a trained taster can often identify blind.
+Think of it like apples: every apple is *Malus domestica*, but a Granny Smith and a Honeycrisp are different eating experiences. Different coffee varieties come in different shapes and sizes, and when brewed, they have noticeably different flavors and textures. Bourbon, Gesha, Typica, SL28 -- these are all 100% Arabica, yet each produces a cup that a trained taster can often identify blind.
 
 ---
 
 ## Why does variety show up on some bags but not others?
 
-Transparency is the short answer. A specialty coffee bag label can contain a surprising amount of information: a roast date, origin details down to the farm name, a processing method, tasting notes, an altitude, and a variety. For a new coffee buyer, it can feel like reading in a foreign language. But the more information a roaster shares, the more confidence they have in what they're selling.
+Transparency. A specialty coffee bag label can contain a surprising amount of information: a roast date, origin details down to the farm name, a processing method, tasting notes, an altitude, and a variety. For a new coffee buyer, it can feel like reading in a foreign language. But the more information a roaster shares, the more confidence they have in what they're selling.
 
-The more transparent the label, the more confident the roaster. Vague labels -- "100% premium Arabica" with no other info -- often signal commodity-grade beans. When a roaster prints the variety, they're signaling that it materially affects the cup -- and they're right. Variety is arguably the most under-used data point available to a home coffee buyer.
+Vague labels -- "100% premium Arabica" with no other info -- often signal commodity-grade beans. When a roaster prints the variety, they're signaling that it materially affects the cup, and they're right. Variety is the most under-used data point available to a home coffee buyer.
 
 If you're building a coffee shelf and logging bags systematically (something Percolate's label-scan feature makes easy), tracking variety alongside origin and process is what starts turning a collection of bags into a genuine taste education.
 
@@ -63,9 +63,9 @@ If you're building a coffee shelf and logging bags systematically (something Per
 
 *This one comes up a lot:* Typica isn't flashy, but it's the genetic foundation almost everything else descends from.
 
-Typica is the great-grandparent of all coffee varieties. First transported from Ethiopia to Yemen in the 1400s, this original Arabica spread globally, spawning Bourbon and countless mutations. Though low-yielding today, its clean, chocolatey sweetness remains prized. Typica is the genetic base for many other varieties. Known for its excellent cup quality, it produces sweet, clean, and well-balanced coffees with complex acidity and subtle fruit and floral notes -- but it has a high-quality cup at the cost of lower yield and susceptibility to disease.
+Typica is the great-grandparent of all coffee varieties. First transported from Ethiopia to Yemen in the 1400s, this original Arabica spread globally, spawning Bourbon and countless mutations. Though low-yielding today, its clean, chocolatey sweetness remains prized. It produces sweet, clean, well-balanced coffees with complex acidity and subtle fruit and floral notes -- at the cost of lower yield and susceptibility to disease.
 
-In the cup, expect elegance over drama: mild brightness, dried fruit undertones, and a refined, almost restrained sweetness. It won't punch you in the face with berries the way a natural Ethiopian will, which makes it an excellent reference coffee -- a clean baseline against which to compare everything else.
+In the cup, expect elegance over drama: mild brightness, dried fruit undertones, and a refined sweetness. It won't hit you with berries the way a natural Ethiopian will, which makes it an excellent reference coffee -- a clean baseline against which to compare everything else.
 
 ---
 
@@ -73,23 +73,23 @@ In the cup, expect elegance over drama: mild brightness, dried fruit undertones,
 
 No whiskey involved -- though the sweetness might make you wonder.
 
-Bourbon is named after the island of Bourbon (now Reunion), where it was first cultivated in the 18th century. It originated as a natural mutation of Typica and quickly gained recognition for its sweeter, fuller cup profile. Compared to Typica, Bourbon typically has a slightly higher yield and more pronounced sweetness -- it's a go-to choice for those who enjoy chocolatey, nutty coffees with a creamy, comforting finish.
+Bourbon is named after the island of Bourbon (now Reunion), where it was first cultivated in the 18th century. It originated as a natural mutation of Typica and quickly gained recognition for its sweeter, fuller cup profile. Compared to Typica, Bourbon typically has a slightly higher yield and more pronounced sweetness -- a go-to choice for those who enjoy chocolatey, nutty coffees with a creamy finish.
 
-Named for an island off the coast of Madagascar, Bourbon is one of the world's most culturally and genetically important arabica varieties -- and a parent of numerous other coffee varieties. Bourbon delivers brown sugar-like sweetness, fruit notes like cherry and peach, and a round body.
+Named for an island off the coast of Madagascar, Bourbon is one of the world's most culturally and genetically important Arabica varieties and a parent of numerous others. It delivers brown sugar-like sweetness, fruit notes like cherry and peach, and a round body.
 
-Bourbons from Latin America (Rwanda and El Salvador also grow outstanding examples) are among the most beginner-friendly specialty coffees: crowd-pleasing flavor, reliable sweetness, and an approachable cup whether brewed as pour-over or drip. If you enjoy the tasting notes on your current bag but aren't sure why it tastes that way, there's a reasonable chance Bourbon genetics are somewhere in the background.
+Bourbons from Latin America -- Rwanda and El Salvador also grow outstanding examples -- are among the most beginner-friendly specialty coffees: crowd-pleasing flavor, reliable sweetness, and an approachable cup whether brewed as pour-over or drip. If you enjoy the tasting notes on your current bag but aren't sure why it tastes that way, there's a reasonable chance Bourbon genetics are somewhere in the background.
 
 ---
 
 ## What is Gesha (or Geisha) coffee, and why is it so expensive?
 
-*Readers frequently ask* about the dramatic price tags attached to Gesha -- some bags push past $50, and at auction, the numbers get truly absurd.
+*Readers frequently ask* about the dramatic price tags attached to Gesha -- some bags push past $50, and at auction, the numbers get steep.
 
-Few coffee varieties have captured global attention to the same extent as Gesha, sometimes spelled Geisha. The variety was first found in Ethiopia's Gesha region. It spread through research and farming programs before becoming famous in Panama. During the 2004 Best of Panama competition, Gesha impressed judges with its intensely floral cup profile -- a quality rarely found in coffee. Gesha coffee is known for rare qualities such as an intense floral aroma, a tea-like body, bright citrus acidity, and notes of jasmine and bergamot.
+Few coffee varieties have captured global attention like Gesha, sometimes spelled Geisha. The variety was first found in Ethiopia's Gesha region. It spread through research and farming programs before becoming famous in Panama. During the 2004 Best of Panama competition, Gesha impressed judges with its intensely floral cup profile -- a quality rarely found in coffee. It's known for an intense floral aroma, a tea-like body, bright citrus acidity, and notes of jasmine and bergamot.
 
-The price is a function of scarcity and cost. Gesha cultivation presents significant challenges: the plants produce relatively low yields and require ideal growing conditions to achieve their full flavor potential. For farmers, planting Geisha is risky but rewarding -- when conditions are right, the variety produces extraordinary coffees, but cultivation remains costly and risky. To put numbers to it: in 2019, a micro-lot of Panama Geisha from Hacienda La Esmeralda sold for $1,029 per pound at auction. Then in 2024, a record-breaking batch from Elida Estate fetched over $10,013 per kilogram -- cementing Geisha's status as the world's most coveted coffee.
+The price is a function of scarcity and cost. Gesha plants produce relatively low yields and require ideal growing conditions to hit their full flavor potential. For farmers, planting Gesha is risky -- when conditions are right, the variety produces extraordinary coffees, but cultivation remains costly. In 2019, a micro-lot of Panama Geisha from Hacienda La Esmeralda sold for $1,029 per pound at auction. In 2024, a record-breaking batch from Elida Estate fetched over $10,013 per kilogram.
 
-Is it worth buying? Once. You should experience a well-brewed Gesha at least once to understand what "floral" and "tea-like" actually mean in a coffee context -- it recalibrates your entire flavor reference frame.
+You should experience a well-brewed Gesha at least once to understand what "floral" and "tea-like" mean in a coffee context. It recalibrates your entire flavor reference frame.
 
 ---
 
@@ -97,21 +97,21 @@ Is it worth buying? Once. You should experience a well-brewed Gesha at least onc
 
 *This one comes up a lot* in specialty coffee circles, because Caturra and Catuai are everywhere on bags from Colombia, Costa Rica, and Honduras.
 
-Caturra is a genetic mutation of Bourbon, first identified outside of a village called Caturra in Brazil. This variety was selected and cultivated for its smaller plant size and higher level of production compared to Bourbon. Caturra tastes similar to Bourbon, but is somewhat brighter. Think of it as Bourbon's more compact, slightly livelier sibling -- less body, more snap.
+Caturra is a genetic mutation of Bourbon, first identified outside a village called Caturra in Brazil. It was selected for its smaller plant size and higher production compared to Bourbon. Caturra tastes similar to Bourbon but is somewhat brighter -- less body, more snap.
 
-Catuai is a cross between highly productive Mundo Novo and compact Caturra, bred by the Instituto Agronomico of Sao Paulo State in Campinas, Brazil. This variety is prominent throughout Central America -- for example, Catuai is the most common variety grown in Honduras. Its flavor profile leans chocolatey and sweet with mild acidity -- reliable and consistent, which is exactly why it dominates commercial and specialty farms alike.
+Catuai is a cross between highly productive Mundo Novo and compact Caturra, bred by the Instituto Agronomico of Sao Paulo State in Campinas, Brazil. It's prominent throughout Central America -- Catuai is the most common variety grown in Honduras. Its flavor profile leans chocolatey and sweet with mild acidity, which is exactly why it dominates commercial and specialty farms alike.
 
-Neither is a budget knockoff. They simply represent breeders prioritizing yield and disease resistance without sacrificing too much cup quality. For everyday drinking, a well-grown Caturra or Catuai from a quality farm will outperform a poorly grown Bourbon every time.
+Neither is a budget knockoff. They represent breeders prioritizing yield and disease resistance without sacrificing too much cup quality. A well-grown Caturra or Catuai from a quality farm will outperform a poorly grown Bourbon every time.
 
 ---
 
 ## What is SL28, and why do coffee geeks get excited about it?
 
-Two of the most famous African coffee varieties, SL28 and SL34, are closely linked to Kenyan specialty coffee's distinctive flavor identity. Around the 1930s, researchers at Scott Agricultural Laboratories (SL) in Kenya selected these varieties with the aim of improving coffee productivity and drought tolerance. SL28 handles drought well, which is why it's still widely grown in Kenya's highlands.
+Two of the most famous African coffee varieties, SL28 and SL34, are closely linked to Kenyan specialty coffee's distinctive flavor identity. Around the 1930s, researchers at Scott Agricultural Laboratories (SL) in Kenya selected these varieties to improve coffee productivity and drought tolerance. SL28 handles drought well, which is why it's still widely grown in Kenya's highlands.
 
-In the cup, SL28 is one of the most distinctive varieties in specialty coffee: SL28 is among the most well-known and well-regarded varieties of Africa. First identified in Kenya, there are many SL28 trees in the country that are 60-80 years old and still productive. It's known for grapefruit-like brightness, savory flavor similar to sundried tomato, and a syrupy body.
+In the cup, SL28 is one of the most distinctive varieties in specialty coffee. Many SL28 trees in Kenya are 60-80 years old and still productive. It's known for grapefruit-like brightness, savory flavor similar to sundried tomato, and a syrupy body.
 
-That savory, almost wine-like depth is why Kenya AA and Kenya SL28 lots earn some of the highest scores and prices in Africa. If you love your coffee bold and acidic -- the kind that makes your jaw tingle -- SL28 is your variety.
+That savory, wine-like depth is why Kenya AA and Kenya SL28 lots earn some of the highest scores and prices in Africa. If you love bold, acidic coffee -- the kind that makes your jaw tingle -- SL28 is your variety.
 
 ---
 
@@ -133,25 +133,25 @@ Use this table as a shortcut when you're standing in front of a coffee wall or b
 
 ## Does variety change depending on how the coffee is processed or roasted?
 
-*Readers frequently ask* whether it's even worth knowing the variety if the roast level and processing method are going to override it anyway.
+*Readers frequently ask* whether it's worth knowing the variety if the roast level and processing method are going to override it anyway.
 
-The honest answer: all three interact, and none cancels the others out. Think of variety as setting the flavor *ceiling* -- the genetic potential of the plant. Processing then determines how much of that potential is expressed (a natural-processed Bourbon will taste fruitier and heavier than a washed one from the same farm), and roast level determines how much origin character survives the heat.
+All three interact, and none cancels the others out. Variety sets the flavor *ceiling* -- the genetic potential of the plant. Processing determines how much of that potential is expressed (a natural-processed Bourbon will taste fruitier and heavier than a washed one from the same farm), and roast level determines how much origin character survives the heat.
 
-A dark-roasted Gesha will lose most of its signature floral notes to roast character. A washed SL28 will be brighter and cleaner than a natural-processed SL28, but both will still carry that distinctive blackcurrant-grapefruit backbone. Varietals shape the foundation of your coffee's flavor. Each one has specific needs in terms of altitude, climate, and care, and each reacts differently to fermentation, roasting, and brewing.
+A dark-roasted Gesha will lose most of its signature floral notes to roast character. A washed SL28 will be brighter and cleaner than a natural-processed SL28, but both will still carry that distinctive blackcurrant-grapefruit backbone. Each variety also has specific needs in terms of altitude, climate, and care, and each reacts differently to fermentation, roasting, and brewing.
 
-This is why logging all three variables -- variety, process, roast -- when you cup a coffee builds a genuinely useful personal taste database over time. Percolate's cupping note structure is designed exactly for this: once you've logged a dozen bags with variety noted, patterns emerge fast. You might discover you consistently prefer washed Caturras, or that every natural Bourbon you've tried has landed in your top ten.
+Logging all three variables -- variety, process, roast -- when you cup a coffee builds a useful personal taste database over time. Percolate's cupping log lets you give an overall star rating, add a note, and record how you served it and the brew method, so entries accumulate into a record you can reflect on. You might discover you consistently prefer washed Caturras, or that every natural Bourbon you've tried has landed in your top ten.
 
-According to data from World Coffee Research, in Brazil -- the world's largest coffee-producing country -- 97.55% of coffee plants come from Bourbon and Typica genetics, which tells you just how dominant these two foundational varieties are across the entire global supply chain.
+According to data from World Coffee Research, in Brazil -- the world's largest coffee-producing country -- 97.55% of coffee plants come from Bourbon and Typica genetics, which tells you how dominant these two foundational varieties are across the global supply chain.
 
 ---
 
 ## What if a bag doesn't list a variety at all?
 
-It happens, especially with blends or with coffees from regions (like Ethiopia) where individual varieties are nearly impossible to separate at the processing level.
+It happens, especially with blends or with coffees from regions like Ethiopia where individual varieties are nearly impossible to separate at the processing level.
 
-When you see "Ethiopian Heirloom" on a coffee bag, it usually refers to traditional coffee types that have naturally evolved or been cultivated by small-scale farmers for generations. Many of these varieties are unnamed or locally named, contributing to the extraordinary flavor complexity of Ethiopian coffees. The precise number of different varieties that exist in the world is unknown. Ethiopia alone has more than 10,000 identified and distinguishable varieties collected and growing.
+When you see "Ethiopian Heirloom" on a coffee bag, it usually refers to traditional coffee types that have naturally evolved or been cultivated by small-scale farmers for generations. Many of these varieties are unnamed or locally named, contributing to the extraordinary flavor complexity of Ethiopian coffees. Ethiopia alone has more than 10,000 identified and distinguishable varieties collected and growing.
 
-For blends, the variety information is simply not surfaced because multiple varieties are combined to produce a consistent profile. That's not a red flag -- but if you're on a single-origin bag with no variety listed, it's reasonable to ask the roaster. The best specialty roasters know exactly what's in the bag and are happy to share it. Check the roaster's website too; many print full lot data there even when it doesn't fit on the physical label.
+For blends, the variety information isn't surfaced because multiple varieties are combined to produce a consistent profile. That's not a red flag -- but if you're on a single-origin bag with no variety listed, it's reasonable to ask the roaster. The best specialty roasters know exactly what's in the bag and are happy to share it. Check the roaster's website too; many print full lot data there even when it doesn't fit on the physical label.
 
 ---
 
@@ -161,7 +161,7 @@ For blends, the variety information is simply not surfaced because multiple vari
 Variety (or varietal) refers to the specific genetic strain of Coffea arabica used. It works like grape varieties in wine -- Bourbon, Gesha, Typica, SL28, and Caturra all have distinct flavor profiles driven by their genetics, independent of processing or roast level.
 
 **Is Gesha (Geisha) coffee really worth the high price?**
-For many specialty drinkers, yes. Gesha produces a uniquely floral, tea-like, bergamot-forward cup that no other variety replicates. Its low yield and delicate growing conditions drive the price -- some micro-lots have sold for thousands of dollars per pound at auction -- but even an entry-level Gesha is a genuinely different experience.
+For many specialty drinkers, yes. Gesha produces a floral, tea-like, bergamot-forward cup that no other variety replicates. Its low yield and delicate growing conditions drive the price -- some micro-lots have sold for thousands of dollars per pound at auction -- but even an entry-level Gesha is a different experience.
 
 **What is the difference between Bourbon and Caturra?**
 Caturra is a natural dwarf mutation of Bourbon discovered in Brazil. It shares Bourbon's sweetness but tends to be a little brighter and more citrusy. Caturra also produces higher yields on smaller plants, making it more common in Central America and Colombia.

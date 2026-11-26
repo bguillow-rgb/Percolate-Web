@@ -1,6 +1,6 @@
 ---
 title: "Why Is My Coffee Muddy or Cloudy? Causes & Fixes"
-description: "Muddy coffee is almost always caused by grind size, filter type, or technique. Here's exactly why your cup looks cloudy—and how to fix each cause fast."
+description: "Muddy coffee is almost always caused by grind size, filter type, or technique. Here's exactly why your cup looks cloudy, and how to fix each cause fast."
 tier: "detail"
 targetQuery: "why is my coffee muddy and how to fix it"
 relatedQueries:
@@ -32,9 +32,7 @@ faqs:
 published: true
 ---
 
-Every specialty coffee drinker has pulled a pour-over off the dripper, held it up to the light, and thought: *why does this look like pond water?* Muddy or cloudy coffee is one of the most common home-brewing frustrations, and it almost always has a straightforward cause.
-
-Coffee turns muddy mainly because the grind is too fine, letting sediment slip through filters, or because stale beans release more residue. The good news: once you know which variable is to blame, you can usually fix it in the very next brew.
+Muddy or cloudy coffee is one of the most common home-brewing frustrations, and it almost always has a straightforward cause. Coffee turns muddy mainly because the grind is too fine, letting sediment slip through filters, or because stale beans release more residue. Once you know which variable is to blame, you can usually fix it in the very next brew.
 
 ---
 
@@ -52,7 +50,7 @@ A small amount of turbidity is normal and even desirable in full-immersion metho
 
 *A question we hear often:* "I'm already using a coarse setting -- why is my coffee still muddy?"
 
-Grind size directly affects how much sediment ends up in your cup. Coarser particles are simply less likely to slip through your filter, giving you a cleaner brew. But there's a subtlety most guides miss: it's not just the *average* particle size that matters, it's **grind consistency**.
+Grind size directly affects how much sediment ends up in your cup. Coarser particles are less likely to slip through your filter. But it's not just the *average* particle size that matters -- it's **grind consistency**.
 
 Burr grinders crush beans between two surfaces, producing a more uniform particle size. Blade grinders chop beans unevenly, leaving behind a wide range of sizes and a lot of powdery dust. That dust makes it into the cup.
 
@@ -75,7 +73,7 @@ Yes, dramatically. The filter is the last line of defence between your grinder's
 
 French press uses a metal mesh filter by design. Paper filters trap oils and fine particles, which is why pour-over tastes cleaner and lighter. The metal mesh lets those oils through, giving you the full-bodied mouthfeel the method is known for. The trade-off: fines come through too.
 
-For pour-over users, not all filters perform equally. Thin, loose, or poorly sized filters let fines slip past, leaving a cloudy, grit-filled cup. Even quality paper filters need a rinse before use. And if you're using paper and still getting cloudiness, check that the filter is properly seated against the brewer wall. A folded seam that gaps open is a surprisingly common culprit.
+For pour-over users, not all filters perform equally. Thin, loose, or poorly sized filters let fines slip past, leaving a cloudy, grit-filled cup. Even quality paper filters need a rinse before use. If you're using paper and still getting cloudiness, check that the filter is properly seated against the brewer wall. A folded seam that gaps open is a surprisingly common culprit.
 
 ---
 
@@ -83,9 +81,9 @@ For pour-over users, not all filters perform equally. Thin, loose, or poorly siz
 
 *This one comes up a lot:* people upgrade to a burr grinder, switch to a quality filter, and still pull a cloudy cup, then blame the beans.
 
-Usually the answer is agitation. Pouring too forcefully or stirring during the brew stirs up fines, floating them through the liquid. It can also cause over-extraction, muting the flavors you're brewing for.
+The cause is usually agitation. Pouring too forcefully or stirring during the brew floats fines through the liquid. It can also cause over-extraction, muting the flavors you're brewing for.
 
-For French press brewers, how you press and pour matters a lot. Slamming the plunger down forces fines through the mesh and agitates grounds that would otherwise settle. Press slowly, taking at least 20-30 seconds. Then wait another 30 seconds before pouring. The fines that made it through will sink to the bottom of the carafe. Pour gently, keep the carafe at a shallow angle, and stop before the last centimetre. Those final dregs are concentrated sediment. Leaving them behind is the single easiest fix you can make.
+For French press brewers, how you press and pour matters. Slamming the plunger down forces fines through the mesh and agitates grounds that would otherwise settle. Press slowly, taking at least 20-30 seconds. Then wait another 30 seconds before pouring. The fines that made it through will sink to the bottom of the carafe. Pour gently, keep the carafe at a shallow angle, and stop before the last centimetre. Those final dregs are concentrated sediment. Leaving them behind is the easiest fix you can make.
 
 ---
 
@@ -95,9 +93,9 @@ For French press brewers, how you press and pour matters a lot. Slamming the plu
 
 Dark roasts are more brittle than lighter roasts, so they shatter more easily during grinding and produce extra fines. Stale beans break down unevenly too. If you recently switched to a darker roast or opened an older bag, that's a real variable worth accounting for.
 
-Interestingly, *very* fresh beans can also produce extra turbidity in the short term. Freshly roasted beans release a lot of CO2 during brewing -- that degassing is what creates the bloom, and it also kicks up fines that would otherwise settle. Beans roasted within the last day or two can produce noticeably more sediment. This is one reason the specialty coffee community recommends a resting window after roast, typically 5-14 days for filter coffee, before brewing. (See our guide on [how long to rest coffee after roasting](/how-long-to-rest-coffee-after-roasting) for the full breakdown.)
+Very fresh beans can also produce extra turbidity in the short term. Freshly roasted beans release a lot of CO2 during brewing -- that degassing is what creates the bloom, and it also kicks up fines that would otherwise settle. Beans roasted within the last day or two can produce noticeably more sediment. This is one reason the specialty coffee community recommends a resting window after roast, typically 5-14 days for filter coffee, before brewing. (See our guide on [how long to rest coffee after roasting](/how-long-to-rest-coffee-after-roasting) for the full breakdown.)
 
-Stale beans lose aroma, acidity, and complexity. Even flawless technique can't do much with a tired bag. Logging your beans in an app like Percolate helps you track exactly when a bag was roasted and flag when you're past its optimal brew window.
+Stale beans lose aroma, acidity, and complexity. Even flawless technique can't do much with a tired bag. Adding your beans to the shelf in an app like Percolate lets it show each bag's freshness state and flag when a bag is starting to fade.
 
 ---
 
@@ -107,7 +105,7 @@ Cold brew is especially prone to cloudiness because the long steep time produces
 
 The fix is usually process control, not fancy equipment. The most effective approach is a two-stage filter: first pass through mesh or cloth to remove large solids, let the brew rest five minutes so micro-sediment can settle, then do a second pass through a paper filter at a controlled pour speed.
 
-Metal mesh holes are typically 100-200 microns, meaning coffee fines pass right through. Mesh alone works as a good first stage but not as the only filter. Also, don't shake the brew container before pouring into the filter. Decant the top liquid first and leave the sediment layer at the bottom behind.
+Metal mesh holes are typically 100-200 microns, meaning coffee fines pass right through. Mesh alone works as a good first stage but not as the only filter. Don't shake the brew container before pouring into the filter. Decant the top liquid first and leave the sediment layer at the bottom behind.
 
 ---
 
@@ -116,13 +114,13 @@ Metal mesh holes are typically 100-200 microns, meaning coffee fines pass right 
 Work through these in order. Most people solve the problem by step 3.
 
 1. **Coarsen your grind** -- move two or three steps coarser than your current setting and brew again before changing anything else.
-2. **Switch to a burr grinder** -- this is the single most effective change you can make for reducing sediment.
+2. **Switch to a burr grinder** -- this is the most effective change you can make for reducing sediment.
 3. **Check and reseat your filter** -- look for tears, gaps, or warping; replace a worn metal mesh screen (typically under $10).
 4. **Slow down your agitation** -- pour gently, press slowly, and wait 30-60 seconds before serving.
 5. **Don't drain the last centimetre** -- that pause lets fines settle into a compact layer at the bottom. Leave them there.
 6. **Clean your equipment** -- residue builds up over time and will eventually slip into your drink.
 
-If you want to go further, Percolate's cupping-note log lets you score and track clarity brew-by-brew alongside your grind settings, which is genuinely useful when you're iterating through variables and want a record of what actually changed the cup.
+If you want to go further, Percolate's cupping log lets you score and track cups brew-by-brew alongside a note and brew method, which is useful when you're iterating through variables and want a record of what actually changed the cup.
 
 ---
 
@@ -141,4 +139,4 @@ Dark roasts are more brittle than lighter roasts and shatter more easily during 
 Yes. Stale beans break down unevenly during grinding, producing more fines and off-flavors. Freshly roasted beans ground just before brewing produce more uniform particles and cleaner cups.
 
 **Will a blade grinder always give me muddy coffee?**
-Not every single brew, but blade grinders chop beans unevenly, producing a wide range of particle sizes including a lot of very fine dust. Those fines bypass most filters. Upgrading to a burr grinder is the most reliable single change you can make for clarity across every brew method.
+Not every brew, but blade grinders chop beans unevenly, producing a wide range of particle sizes including a lot of very fine dust. Those fines bypass most filters. Upgrading to a burr grinder is the most reliable single change you can make for clarity across every brew method.

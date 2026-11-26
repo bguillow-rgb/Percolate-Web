@@ -21,11 +21,11 @@ faqs:
   - q: "What is grind retention in a coffee grinder?"
     a: "Grind retention is the amount of ground coffee that remains inside a grinder, in the burr chamber, chute, and dosing mechanism, after you finish grinding a dose. Even a fraction of a gram left behind can go stale and mix into your next brew."
   - q: "How much grind retention is acceptable?"
-    a: "For single-dose home grinders, less than 0.5g is ideal, with the best designs achieving under 0.1g. Standard home conical burr grinders typically retain 0.2, 1.5g, while flat burr home models may hold 0.5, 3g. Commercial grinders often retain 5, 15g, which is manageable at high volumes."
+    a: "For single-dose home grinders, less than 0.5g is ideal, with the best designs achieving under 0.1g. Standard home conical burr grinders typically retain 0.2-1.5g, while flat burr home models may hold 0.5-3g. Commercial grinders often retain 5-15g, which is manageable at high volumes."
   - q: "Does grind retention actually affect the taste of coffee?"
-    a: "Yes. Retained grounds oxidize within 15, 30 minutes of air exposure, losing aromatic compounds and turning flat or bitter. When they mix into your fresh dose, the result is a muddier flavor, especially noticeable in espresso and delicate light roasts."
+    a: "Yes. Retained grounds oxidize within 15-30 minutes of air exposure, losing aromatic compounds and turning flat or bitter. When they mix into your fresh dose, the result is a muddier flavor, especially noticeable in espresso and delicate light roasts."
   - q: "What is a grinder purge and when should I do one?"
-    a: "A purge is a short burst of grinding, typically 1, 3 seconds with a hopper-fed grinder, that flushes stale retained grounds before your real dose. Purge at the start of each day's first brew, and always after changing grind size or switching to a new bag of coffee."
+    a: "A purge is a short burst of grinding, typically 1-3 seconds with a hopper-fed grinder, that flushes stale retained grounds before your real dose. Purge at the start of each day's first brew, and always after changing grind size or switching to a new bag of coffee."
   - q: "Do conical or flat burrs have more grind retention?"
     a: "Flat burrs generally retain more grounds than conical burrs because they force coffee sideways through the chamber rather than letting gravity help expel it. Conical burr designs tend to have more vertical grind paths, which reduces retention, though chute design and chamber size matter just as much."
   - q: "What is the RDT technique and does it reduce retention?"
@@ -33,13 +33,13 @@ faqs:
 published: true
 ---
 
-Every specialty coffee drinker eventually hits the same puzzling morning: you dial in a beautiful shot one evening, wake up the next day, pull what should be an identical shot, and it tastes flat, muddy, or just *wrong*. You haven't changed anything. The culprit is almost always sitting right inside your grinder, completely invisible: stale retained grounds from the day before. Understanding grind retention is one of those small things that makes a disproportionate difference to every cup you pull.
+You dial in a beautiful shot one evening, wake up the next day, pull what should be an identical shot, and it tastes flat, muddy, or just *wrong*. You haven't changed anything. The culprit is almost always sitting right inside your grinder, completely invisible: stale retained grounds from the day before.
 
 ## Okay, but what exactly *is* grind retention?
 
 Grind retention is the coffee grounds that stay in the grinder after you grind a dose. More precisely, it's everything left behind between the burrs, in the burr chamber, and at the end of the chute. No grinder is perfectly efficient. Some particles always get left behind in crevices you can't see or reach. When you grind 18 grams of fresh beans and only 17 grams come out, that missing gram is your grinder's retention.
 
-It doesn't vanish. It just sits there, waiting for the next grind cycle. The problem starts almost immediately: exposed to oxygen, the delicate oils and aromatic compounds in those grounds begin degrading through oxidation. The coffee goes stale.
+It doesn't vanish. It just sits there, waiting for the next grind cycle. Exposed to oxygen, the delicate oils and aromatic compounds in those grounds begin degrading through oxidation. The coffee goes stale.
 
 Retained grounds oxidize within 15-30 minutes of air exposure. For a home brewer grinding once in the morning and once in the evening, or skipping a day entirely, that means the first thing pushed out by your next fresh dose is a slug of yesterday's oxidized coffee.
 
@@ -47,19 +47,19 @@ Retained grounds oxidize within 15-30 minutes of air exposure. For a home brewer
 
 *A question we hear often:* is this a design flaw, or is some retention unavoidable?
 
-It's a bit of both. Friction, static electricity, and the simple adhesion of particles to surfaces are unavoidable. Static, at least, can be reduced with techniques like RDT (the Ross Droplet Technique, covered below).
+It's a bit of both. Friction, static electricity, and the adhesion of particles to surfaces are unavoidable. Static, at least, can be reduced with techniques like RDT (the Ross Droplet Technique, covered below).
 
-The physical layout of the grinder matters a lot. Flat burrs retain more ground coffee than conical burrs because of how they work. In flat burrs, coffee is ground between two horizontal surfaces that force freshly ground coffee *sideways* into the inner chamber. In conical burrs, the top burr sits inside the bottom one, so gravity pulls the grounds through the chamber and chute. Fewer particles get stranded.
+The physical layout of the grinder matters. Flat burrs retain more ground coffee than conical burrs because of how they work. In flat burrs, coffee is ground between two horizontal surfaces that force freshly ground coffee *sideways* into the inner chamber. In conical burrs, the top burr sits inside the bottom one, so gravity pulls the grounds through the chamber and chute. Fewer particles get stranded.
 
-Chute geometry makes things worse. Finer espresso grinds in the 200-400 micron range retain more than coarse grinds because of their greater surface area and higher static charge, and the bimodal distribution of espresso grinds produces fine particles that lodge in every crevice they can find. That's why espresso grinders are more sensitive to retention than a pour-over or French press setup, though all brew methods are affected to some degree.
+Chute geometry makes things worse. Finer espresso grinds in the 200-400 micron range retain more than coarse grinds because of their greater surface area and higher static charge. The bimodal distribution of espresso grinds produces fine particles that lodge in every crevice they can find. That's why espresso grinders are more sensitive to retention than a pour-over or French press setup, though all brew methods are affected to some degree.
 
 ## How much grind retention is actually too much?
 
 *This one comes up a lot:* home baristas see wildly different specs on grinder product pages and aren't sure which numbers matter.
 
-Retention varies quite a bit by grinder type. Home conical burr grinders typically retain 0.2-1.5 grams. Flat burr home models may hold 0.5-3 grams. Commercial grinders often retain 5-15 grams because of their larger size and more complex internal pathways.
+Retention varies by grinder type. Home conical burr grinders typically retain 0.2-1.5 grams. Flat burr home models may hold 0.5-3 grams. Commercial grinders often retain 5-15 grams because of their larger size and more complex internal pathways.
 
-Single-dose grinders are built specifically to minimize retention, with the best achieving under 0.1 grams. A hopper grinder that stores a large supply of beans doses automatically, which is fast, but grounds get trapped inside the burr chamber and stale coffee mixes into every fresh shot.
+Single-dose grinders are built to minimize retention, with the best achieving under 0.1 grams. A hopper grinder that stores a large supply of beans doses automatically, which is fast, but grounds get trapped inside the burr chamber and stale coffee mixes into every fresh shot.
 
 Here's a quick reference for what to expect across grinder categories:
 
@@ -79,17 +79,17 @@ Yes, and the effect is more dramatic than most people expect. When you grind fre
 
 Espresso is the most sensitive to this. Stale retained grounds contaminate fresh coffee and cause inconsistent extraction and off-flavors. Pour-over and French press show less sensitivity because of longer extraction times and coarser grinds, but flavor clarity still suffers when you're working with a delicate single-origin or a high-scoring light roast.
 
-There's a second, subtler effect: when you adjust grind size, the change doesn't show up immediately, because particles from the previous setting are still working their way through. So when you're dialing in a new bag, you can spend frustrating minutes chasing a target that's being obscured by old grounds at the wrong size. If you use Percolate to log cupping notes across multiple bags, keeping your grinder's retention low is what makes those comparisons actually meaningful. You're tasting the *new* bean, not a blend of it and last week's.
+There's a second, subtler effect: when you adjust grind size, the change doesn't show up immediately, because particles from the previous setting are still working their way through. So when you're dialing in a new bag, you can spend frustrating minutes chasing a target that's being obscured by old grounds at the wrong size. If you use Percolate to log tasting notes across multiple bags, keeping your grinder's retention low is what makes those comparisons meaningful. You're tasting the *new* bean, not a blend of it and last week's.
 
 ## What's the difference between single-dose and hopper-fed grinders here?
 
 *Readers frequently ask:* if single-dose grinding is better for retention, does that mean hopper-fed grinders are just worse?
 
-Not exactly. It's a tradeoff between workflow and precision. A hopper grinder stores a large supply of beans and doses automatically, fast and hands-off, but grounds get trapped inside the burr chamber and stale coffee mixes into fresh shots. A single-dose grinder takes only the beans you weigh out for one shot and clears nearly everything, retaining under a gram in the best designs. Fresher coffee, less waste, better dose consistency, and the freedom to switch beans without a lengthy purge.
+It's a tradeoff between workflow and precision. A hopper grinder stores a large supply of beans and doses automatically, fast and hands-off, but grounds get trapped inside the burr chamber and stale coffee mixes into fresh shots. A single-dose grinder takes only the beans you weigh out for one shot and clears nearly everything, retaining under a gram in the best designs. That means fresher coffee, less waste, better dose consistency, and the freedom to switch beans without a lengthy purge.
 
 Single-dose grinders typically use a bellows or a tilted base to push retained grounds out. Hopper-fed grinders don't need those features because a bit of retention doesn't matter much at high volume. For a cafe pulling hundreds of shots per day, 6 grams of retention normalizes quickly. For someone pulling two shots at home with a different bean every week, it's a real problem.
 
-Single-dose grinding adds roughly 30-45 seconds to your routine. For most specialty coffee drinkers, that trade is completely worth it.
+Single-dose grinding adds roughly 30-45 seconds to your routine. For most specialty coffee drinkers, that trade is worth it.
 
 ## How do I reduce grind retention with the grinder I already have?
 
@@ -107,7 +107,7 @@ You don't need to buy a new grinder. These steps handle the vast majority of the
 
 It does, and this matters when you switch between brew methods. Finer espresso grinds in the 200-400 micron range retain more than coarser grinds because of their greater surface area and static charge. Swap from espresso to a coarser pour-over setting and your grinder will purge a surprising amount of fine espresso dust on the first run. The reverse is equally true.
 
-This is also why grind-size changes take longer to show up in the cup than you'd expect. Two things happen: stale particles affect flavor, and the response to a size adjustment is delayed because the old grind is still working its way out. Once you account for that mentally, you'll stop second-guessing adjustments that just haven't flushed through yet.
+Grind-size changes take longer to show up in the cup than you'd expect. Stale particles affect flavor, and the response to a size adjustment is delayed because the old grind is still working its way out. Once you account for that, you'll stop second-guessing adjustments that just haven't flushed through yet.
 
 ---
 

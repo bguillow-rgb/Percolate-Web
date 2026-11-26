@@ -32,7 +32,7 @@ faqs:
 published: true
 ---
 
-Whether you brew on a V60, a Kalita Wave, or an everyday drip machine, the shape of the filter basket beneath your coffee grounds is quietly shaping what ends up in your cup. Most home brewers spend time dialing in grind size and water temperature but give zero thought to basket geometry. Yet UC Davis research showed that basket shape can hit flavor harder than grind size alone. Here's what that means for your morning brew.
+Whether you brew on a V60, a Kalita Wave, or an everyday drip machine, the shape of the filter basket beneath your coffee grounds is shaping what ends up in your cup. Most home brewers spend time dialing in grind size and water temperature but give zero thought to basket geometry. UC Davis research showed that basket shape can hit flavor harder than grind size alone.
 
 ## What exactly is the difference between a flat bottom and a conical filter?
 
@@ -44,9 +44,9 @@ Professor William Ristenpart, director of the UC Davis Coffee Center, notes that
 
 *A question we hear often:* does something as simple as the angle of a filter basket really move the needle on flavor?
 
-The answer, backed by published research, is yes. Researchers at the UC Davis Coffee Center, working with the Specialty Coffee Association, ran controlled tests using identical coffee, grind size, and water temperature with filter shape as the only variable, and tasters could consistently tell the difference between brews made with different types of filters.
+Backed by published research, yes. Researchers at the UC Davis Coffee Center, working with the Specialty Coffee Association, ran controlled tests using identical coffee, grind size, and water temperature with filter shape as the only variable. Tasters could consistently tell the difference between brews made with different types of filters.
 
-What's more striking is *how much* it mattered. Basket shape made a more pronounced sensory impact than grind size. The only factor tasters found more impactful than basket shape was roast level. That's a remarkable finding for something most brewers treat as an afterthought. If you're already obsessing over grind settings but have never experimented with basket geometry, you may have been optimizing around the wrong variable.
+Basket shape made a more pronounced sensory impact than grind size. The only factor tasters found more impactful than basket shape was roast level. If you've been obsessing over grind settings but have never experimented with basket geometry, you may have been optimizing around the wrong variable.
 
 ## What does a conical filter actually taste like compared to flat bottom?
 
@@ -54,9 +54,9 @@ What's more striking is *how much* it mattered. Basket shape made a more pronoun
 
 UC Davis Coffee Center researchers found very different flavor profiles when an expert panel evaluated identical coffees brewed with flat-bottomed versus conical baskets. The panel noted more tea-like and floral flavors from conical baskets, and more smoky, tobacco-y, roasty flavors from flat-bottomed ones.
 
-The TDS numbers support this. Cone filters produced slightly higher total dissolved solids, meaning stronger extraction, while flat bottom filters brewed coffee with lower TDS and a smoother, rounder taste. In plain terms: a conical filter concentrates extraction in a focused column of water, pulling out volatile aromatics and high-toned fruit notes more aggressively. A flat bottom spreads the water load across a wider, shallower bed, producing more even saturation and, in many cases, a softer, sweeter result.
+The TDS numbers support this. Cone filters produced slightly higher total dissolved solids, meaning stronger extraction, while flat bottom filters brewed coffee with lower TDS and a smoother, rounder taste. A conical filter concentrates extraction in a focused column of water, pulling out volatile aromatics and high-toned fruit notes more aggressively. A flat bottom spreads the water load across a wider, shallower bed, producing more even saturation and, in many cases, a softer, sweeter result.
 
-For dark roasts specifically, the flat bottom boosted chocolate, cocoa, and woody flavors, whereas bitterness intensified with the semi-conical shape.
+For dark roasts, the flat bottom boosted chocolate, cocoa, and woody flavors, whereas bitterness intensified with the semi-conical shape.
 
 ## Which shape should I choose for my brewing style and taste preferences?
 
@@ -64,7 +64,7 @@ For dark roasts specifically, the flat bottom boosted chocolate, cocoa, and wood
 |---|---|---|
 | **TDS / Strength** | Higher | Lower |
 | **Flavor character** | Bright, tea-like, floral, fruit-forward | Smoother, sweeter, rounder, chocolatey |
-| **Forgiving of technique?** | Less forgiving -- pour matters a lot | More forgiving -- wider bed equalizes flow |
+| **Forgiving of technique?** | Less forgiving - pour matters a lot | More forgiving - wider bed equalizes flow |
 | **Best roast level** | Light to medium | Medium to dark |
 | **Grind sweet spot** | Medium-fine | Medium to coarser medium |
 | **Water flow speed** | Faster through single exit point | Slower, spread across wider bed |
@@ -78,7 +78,7 @@ If you're brewing a washed Ethiopian or a Gesha and want to chase floral aromati
 
 *Readers frequently ask:* do I need to regrind my beans if I switch basket shapes?
 
-Yes, at least to dial in. A slightly finer grind generally works better for conical and semi-conical filter baskets than flat baskets: medium-fine for the former, medium for the latter. The reason is hydraulic. A conical filter exits through a single point, so water velocity through the bed is higher than in a flat bottom. To slow that flow and maintain contact time, you grind finer. A flat bottom's multiple exit holes and wider bed geometry naturally slow the flow, so a coarser grind still achieves adequate extraction time.
+Yes, at least to dial in. A slightly finer grind generally works better for conical and semi-conical filter baskets than flat baskets: medium-fine for the former, medium for the latter. A conical filter exits through a single point, so water velocity through the bed is higher than in a flat bottom. To slow that flow and maintain contact time, you grind finer. A flat bottom's multiple exit holes and wider bed geometry naturally slow the flow, so a coarser grind still achieves adequate extraction time.
 
 Water tends to flow more quickly through conically-shaped filter baskets than flat ones. Conical baskets therefore need coffee ground finer, to increase the flavor the water picks up. Flat-bottomed baskets, through which water flows more slowly, need a coarser grind because the water already spends more time in contact with the grounds.
 
@@ -86,11 +86,11 @@ As a practical rule: if you switch from a V60 to a Kalita Wave using the same co
 
 ## Should I buy a brewer based on basket shape, or does it matter less than I think?
 
-Researchers declined to declare one shape necessarily "better" than another, given all the subjective factors related to taste and preference. The key takeaway is that when coffee, water, temperature, and flow rate all remain the same, the flavor profile of brewed coffee changes in a perceptible way based on filter basket geometry.
+Researchers declined to declare one shape necessarily "better" than another, given all the subjective factors related to taste and preference. When coffee, water, temperature, and flow rate all remain the same, the flavor profile of brewed coffee changes in a perceptible way based on filter basket geometry.
 
 Basket shape is a real variable, but it's a preference lever, not a quality hierarchy. Neither is objectively superior. Cone filters encourage deeper, focused extraction while flat filters promote a more even flow. It's a subtle difference, not one you'll notice in every cup, but enough that once you recognize it, you can use it to shape your preferred flavor.
 
-The most practical move is to use basket geometry as one more data point in your brewing decisions: match the shape to the flavor profile you're chasing from a given bean, rather than picking a side and ignoring the other. If you log your brews in an app like [Percolate](https://www.percolateapp.com), noting the brewer alongside your cupping notes makes it easy to spot patterns in what you actually enjoy across multiple bags. That's the fastest way to figure out whether you're naturally a cone person or a flat bottom person.
+If you log your cups in an app like [Percolate](https://www.percolateapp.com), noting the brew method alongside your tasting log entries makes it easy to spot patterns in what you enjoy across multiple bags. That's the fastest way to figure out whether you're naturally a cone person or a flat bottom person.
 
 ## What about pour technique -- does that override basket shape?
 
@@ -103,7 +103,7 @@ This is why many baristas find conical pour-overs more expressive but demanding.
 ## FAQs
 
 **Does filter basket shape actually change the taste of my coffee?**
-Yes, measurably so. A controlled UC Davis Coffee Center study -- using the same coffee, grind size, and water temperature with only basket shape changed -- found that even inexperienced tasters could consistently detect a difference between conical and flat bottom brews.
+Yes, measurably so. A controlled UC Davis Coffee Center study, using the same coffee, grind size, and water temperature with only basket shape changed, found that even inexperienced tasters could consistently detect a difference between conical and flat bottom brews.
 
 **Which filter shape is better for light roast coffee?**
 Conical filters tend to highlight the brighter, more tea-like and floral notes that light roasts express. If you're brewing a washed Ethiopian or a floral Gesha, a V60-style cone often gives more aromatic clarity. That said, a flat bottom can be more forgiving if your technique or pour is inconsistent.
@@ -112,7 +112,7 @@ Conical filters tend to highlight the brighter, more tea-like and floral notes t
 UC Davis research found that flat bottom baskets boosted chocolate, cocoa, and woody flavors in dark roasts, while semi-conical shapes tended to intensify bitterness. For a smoother, sweeter dark roast experience, flat bottom is usually the better fit.
 
 **Should I use a different grind size for flat bottom vs conical filters?**
-Generally yes. Conical filters have a steeper angle and single exit point, so water flows through a deeper bed more quickly -- a medium-fine grind is typical. Flat bottom filters slow the flow by spreading it across a wider bed, so they're more tolerant of a slightly coarser grind or varied grind settings.
+Generally yes. Conical filters have a steeper angle and single exit point, so water flows through a deeper bed more quickly, a medium-fine grind is typical. Flat bottom filters slow the flow by spreading it across a wider bed, so they're more tolerant of a slightly coarser grind or varied grind settings.
 
 **What pour-over brewers use flat bottom vs conical filters?**
 The Kalita Wave and most automatic drip coffee makers use flat bottom baskets. The Hario V60, Chemex, and Origami use conical or semi-conical shapes. The AeroPress uses a flat bottom basket as well, though its inverted immersion dynamic makes the comparison less direct.

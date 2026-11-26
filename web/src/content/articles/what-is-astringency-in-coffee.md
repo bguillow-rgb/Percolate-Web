@@ -1,6 +1,6 @@
 ---
 title: "What Is Astringency in Coffee? The Dry, Puckering Sensation Explained"
-description: "Astringency in coffee is a dry, puckering mouthfeel — not a taste. Learn what causes it, how to identify it while tasting, and how to reduce it in your brew."
+description: "Astringency in coffee is a dry, puckering mouthfeel, not a taste. Learn what causes it, how to identify it while tasting, and how to reduce it in your brew."
 tier: "detail"
 targetQuery: "what is astringency in coffee"
 relatedQueries:
@@ -31,25 +31,25 @@ faqs:
 published: true
 ---
 
-Specialty coffee has no shortage of vocabulary for taste: acidity, sweetness, body, finish. But one sensation regularly trips people up. It's that dry, rough, puckering feeling that coats your mouth after a sip and doesn't quite let go. That's astringency. It's one of the most commonly experienced yet least understood sensory attributes in coffee, and knowing what it is and what causes it will measurably sharpen your ability to evaluate every cup you brew.
+Specialty coffee has plenty of vocabulary for taste: acidity, sweetness, body, finish. But one sensation regularly trips people up. It's that dry, rough, puckering feeling that coats your mouth after a sip and doesn't quite let go. That's astringency. It's one of the most commonly experienced and least understood sensory attributes in coffee, and knowing what it is and what causes it will sharpen your ability to evaluate every cup you brew.
 
 ## Wait, is "astringency" really different from bitterness? They feel similar to me.
 
-*A question we hear often:* this confusion is completely understandable, because both sensations can co-occur in a poorly brewed cup. But they're different in both origin and character.
+*A question we hear often:* both sensations can show up together in a poorly brewed cup, so the confusion makes sense. But they're different in both origin and character.
 
-Astringency is a dry, puckering sensation in the mouth, similar to the feeling after eating an unripe fruit. Bitterness is a sharp, harsh taste primarily caused by compounds such as caffeine and certain polyphenols. Bitterness is easier to pin down because it hits your taste buds directly, creating an immediate and distinct harsh taste. Astringency, by contrast, affects the mouth's texture: a dry, rough feeling that's about mouthfeel rather than flavor.
+Astringency is a dry, puckering sensation in the mouth, similar to the feeling after eating an unripe fruit. Bitterness is a sharp, harsh taste caused by compounds such as caffeine and certain polyphenols. Bitterness hits your taste buds directly, creating an immediate harsh taste. Astringency affects the mouth's texture: a dry, rough feeling that's about mouthfeel rather than flavor.
 
 The best single test: swallow a sip, then wait five seconds and take stock of what you feel. Bitterness fades quickly and lives on the tongue. Astringency lingers. It's that dry, cotton-mouthed, grip-like sensation on your gums, cheeks, and the roof of your mouth that keeps building after you've already swallowed.
 
-Understanding the difference is central to tasting coffee accurately. If you're working through the [SCA Coffee Flavor Wheel](https://www.percolateapp.com/blog/how-to-use-the-coffee-flavor-wheel) and struggling to place a sensation, astringency sits in the mouthfeel dimension, not on the flavor axis at all.
+The difference matters for tasting coffee accurately. If you're working through the [SCA Coffee Flavor Wheel](https://www.percolateapp.com/blog/how-to-use-the-coffee-flavor-wheel) and struggling to place a sensation, astringency sits in the mouthfeel dimension, not on the flavor axis at all.
 
 ---
 
 ## So what exactly is happening in my mouth when I taste astringency?
 
-Astringency is a tactile sensory sensation: dryness, roughness, puckering, or a tightening feeling in the mouth after drinking coffee. The mechanism is biochemical. Polyphenols, particularly tannins, bind with proteins in saliva, causing tissues in the mouth to contract and producing that uncomfortable dry, rough sensation.
+Astringency is a tactile sensation: dryness, roughness, puckering, or a tightening feeling in the mouth after drinking coffee. The mechanism is biochemical. Polyphenols, particularly tannins, bind with proteins in saliva, causing tissues in the mouth to contract and producing that dry, rough sensation.
 
-Unlike sweetness, bitterness, sourness, or saltiness, astringency is purely a mouthfeel phenomenon. It's most noticeable on the tongue, gums, cheeks, and roof of the mouth, where it shows up as something drying, chalky, coarse, or slightly abrasive.
+Unlike sweetness, bitterness, sourness, or saltiness, astringency is a mouthfeel phenomenon. It's most noticeable on the tongue, gums, cheeks, and roof of the mouth, where it shows up as something drying, chalky, coarse, or slightly abrasive.
 
 Saliva contains mucin proteins whose job is partly lubrication. When polyphenols bind to and precipitate those proteins, the lubricating layer is stripped away, and what you feel is the raw, uncoated surface of your oral tissue. That's why the sensation is tactile rather than gustatory.
 
@@ -65,9 +65,9 @@ Astringency in coffee is mainly caused by polyphenols, including chlorogenic aci
 
 **Roast underdevelopment.** A coffee roasted light to preserve brightness but not given sufficient development time will retain more CGAs than a properly developed roast. This is sometimes confused with desirable high acidity, but the two sensations feel different once you learn to distinguish them.
 
-**Over-extraction during brewing.** Excessive astringency is generally a sign of over-extraction, poor-quality green coffee, roast defects, or undesirable processing. When water extracts beyond the sweet spot, pulling out bitter and astringent compounds last, the cup turns rough and dry.
+**Over-extraction during brewing.** Excessive astringency is a sign of over-extraction, poor-quality green coffee, roast defects, or undesirable processing. When water extracts beyond the sweet spot, pulling out bitter and astringent compounds last, the cup turns rough and dry.
 
-**Grind and channeling.** Too fine a grind can cause channeling and partial over-extraction; too coarse a grind can lead to under-extraction. Channeling in espresso is a particularly common source of localized over-extraction that shows up as astringency even when the overall brew ratio looks correct.
+**Grind and channeling.** Too fine a grind can cause channeling and partial over-extraction; too coarse a grind can lead to under-extraction. Channeling in espresso is a common source of localized over-extraction that shows up as astringency even when the overall brew ratio looks correct.
 
 ---
 
@@ -82,7 +82,7 @@ Astringency in coffee is mainly caused by polyphenols, including chlorogenic aci
 | AeroPress | Low | Lower pressure limits polyphenol release |
 | Cold brew | Very low | Long extraction at cold temp suppresses polyphenol extraction |
 
-The pattern is clear: astringency is more common in percolation brews like pour-overs because of potential channeling, while immersion brews like French press tend to run cleaner. If you're dialing in a new pour-over and the cup feels dry, your first troubleshooting move should be to coarsen your grind, not just adjust the ratio.
+Astringency is more common in percolation brews like pour-overs because of potential channeling, while immersion brews like French press tend to run cleaner. If you're dialing in a new pour-over and the cup feels dry, your first troubleshooting move should be to coarsen your grind, not just adjust the ratio.
 
 ---
 
@@ -90,11 +90,11 @@ The pattern is clear: astringency is more common in percolation brews like pour-
 
 *Readers frequently ask* this when they encounter specialty coffees described positively as "structured" or "grippy" and wonder if what they're tasting is a feature or a bug.
 
-In coffee evaluation, mild astringency can contribute to structure and perceived intensity, particularly in some darker roasts and traditional brewing styles. It can add complexity and balance, but it shouldn't overpower the cup or obscure other flavor notes.
+Mild astringency can contribute to structure and perceived intensity, particularly in some darker roasts and traditional brewing styles. It can add complexity and balance, but it shouldn't overpower the cup or obscure other flavor notes.
 
-Think of it like tannins in wine. A Barolo with firm tannins is celebrated, not condemned. The question is whether the drying sensation is balanced by sweetness, acidity, and body, or whether it overwhelms everything else. When you're logging tasting notes in Percolate, a useful habit is to note astringency on a scale (absent / mild / noticeable / excessive), which over time reveals patterns in which roasters, origins, or brew parameters keep triggering it.
+Think of it like tannins in wine. A Barolo with firm tannins is celebrated, not condemned. The question is whether the drying sensation is balanced by sweetness, acidity, and body, or whether it overwhelms everything else. When you're logging a cup in Percolate, a useful habit is to note astringency in your tasting note (absent / mild / noticeable / excessive), which over time reveals patterns in which roasters, origins, or brew methods keep triggering it.
 
-The SCA cupping protocol formally tracks mouthfeel as part of the overall score, and excessive astringency pulls down both the texture score and the overall impression. According to SCA data, coffees scoring 85+ points virtually never present excessive astringency. The quality floor that gets a coffee to specialty grade tends to filter out the worst culprits.
+The SCA cupping protocol formally tracks mouthfeel as part of the overall score, and excessive astringency pulls down both the texture score and the overall impression. According to SCA data, coffees scoring 85+ points rarely present excessive astringency. The quality floor that gets a coffee to specialty grade tends to filter out the worst culprits.
 
 ---
 
@@ -104,7 +104,7 @@ The SCA cupping protocol formally tracks mouthfeel as part of the overall score,
 
 There are four practical adjustments, roughly in order of impact.
 
-**1. Coarsen your grind first.** Too-fine a grind, especially on pour-over or espresso, is the single most common homebrew cause. A finer grind increases surface area and slows flow, both of which drive over-extraction of late-stage polyphenol compounds.
+**1. Coarsen your grind first.** Too-fine a grind, especially on pour-over or espresso, is the most common homebrew cause. A finer grind increases surface area and slows flow, both of which drive over-extraction of late-stage polyphenol compounds.
 
 **2. Lower your water temperature slightly.** Water above 96 degrees C (205 degrees F) extracts more aggressively. Dropping to 92-94 degrees C (197-201 degrees F) is often enough to soften astringency without losing brightness. Our [water temperature guide](https://www.percolateapp.com/blog/brew-water-temperature-guide) covers the full range by method.
 
@@ -116,11 +116,11 @@ There are four practical adjustments, roughly in order of impact.
 
 ## How does astringency fit into the bigger picture of coffee tasting?
 
-Astringency is one of several mouthfeel attributes worth tracking alongside [coffee body](https://www.percolateapp.com/blog/what-is-coffee-body-mouthfeel). Body refers to the physical weight of the liquid in the mouth. Mouthfeel captures that intensity alongside the qualitative character of the sensation: a low-body coffee might be "tea-like" or "silky," while a high-body coffee reads as "creamy" or "velvety." Astringency is the rougher, contracting end of that smoothness scale.
+Astringency is one of several mouthfeel attributes worth tracking alongside [coffee body](https://www.percolateapp.com/blog/what-is-coffee-body-mouthfeel). Body refers to the physical weight of the liquid in the mouth. Mouthfeel captures the qualitative character of the sensation alongside that weight: a low-body coffee might be "tea-like" or "silky," while a high-body coffee reads as "creamy" or "velvety." Astringency is the rougher, contracting end of that smoothness scale.
 
 Mouthfeel has a direct effect on the quality and overall impression of a cup, especially in specialty coffee. Learning to articulate it, separate from bitterness, separate from body, separate from [aftertaste](https://www.percolateapp.com/blog/what-is-coffee-aftertaste-finish), is a real step up in tasting ability.
 
-Keeping structured records is where improvement compounds. When you use Percolate to log cupping notes on a bag, capturing mouthfeel attributes like astringency alongside flavor notes and acidity gives you a personal dataset that shows which origins or processes tend to run rough in your setup, and which ones pour like silk.
+Keeping structured records is where improvement compounds. When you use Percolate to log cupping notes on a bag, capturing a note alongside your overall star rating, how you served it and the brew method gives you a personal dataset that shows which origins or processes tend to run rough in your setup, and which ones pour clean.
 
 ---
 

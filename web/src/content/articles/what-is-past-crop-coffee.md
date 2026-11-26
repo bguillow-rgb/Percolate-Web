@@ -31,21 +31,21 @@ faqs:
 published: true
 ---
 
-Think of green coffee the way you think of seasonal produce. A strawberry picked in June and a strawberry that sat in cold storage through October are technically the same fruit, but they are not the same experience. Past crop coffee is the specialty industry's shorthand for that gap between peak and fade. If you've ever bitten into a bag that tasted flat despite a recent roast date, past-crop green beans may be the culprit hiding behind that label.
+Green coffee behaves a lot like seasonal produce. A strawberry picked in June and one that sat in cold storage through October are technically the same fruit, but they are not the same experience. Past crop coffee is the specialty industry's shorthand for that gap between peak and fade. If a bag has tasted flat despite a recent roast date, past-crop green beans may be behind it.
 
 ## What does "past crop" actually mean?
 
 *A question we hear often:* The terminology can feel like roaster jargon at first.
 
-By the time the next year's harvest arrives, the previous year's coffee is known as "past crop." It's still useable, but it's from a different season, a different year. In practical terms, the clock starts from the point the green coffee is processed and ready for export at origin. Most specialty roasters consider green coffee fresh for six to twelve months; once that year mark has passed and the next harvest lands, the coffee becomes "past crop," a label generally associated with cereal or aged flavor notes.
+By the time the next year's harvest arrives, the previous year's coffee is known as "past crop." The clock starts from the point the green coffee is processed and ready for export at origin. Most specialty roasters consider green coffee fresh for six to twelve months. Once that mark has passed and the next harvest lands, the coffee becomes "past crop," a label generally associated with cereal or aged flavor notes.
 
-It is worth being clear about what "past crop" describes: the *green*, unroasted bean, not the roasted coffee in your bag. By the time you open a bag at home, the beans have already moved through harvest, processing, export, import, warehouse storage, and the roast itself, a pipeline that can take anywhere from three months to well over a year. The roast date printed on the bag tells you when the roaster fired the beans, not how old the green coffee was when it went in.
+"Past crop" describes the *green*, unroasted bean, not the roasted coffee in your bag. By the time you open a bag at home, the beans have already moved through harvest, processing, export, import, warehouse storage, and the roast itself, a pipeline that can take anywhere from three months to well over a year. The roast date on the bag tells you when the roaster fired the beans, not how old the green coffee was going in.
 
 ## What does past crop coffee actually taste like in the cup?
 
-For specialty roasters, freshness is tied to nuanced flavor characteristics that do not last forever. Bright citrusy acidity, sweet sugar-browning notes, lush ripe-berry flavors, and floral aromas all fade over time. Stale or past-crop coffees can taste papery, woody, or even faintly cucumber-like.
+Bright citrusy acidity, sweet sugar-browning notes, ripe-berry flavors, and floral aromas all fade over time. Stale or past-crop coffees can taste papery, woody, or faintly cucumber-like.
 
-In general, older past-crop coffee has less sweetness, less acidity, and less body than fresher coffee. That's not a subtle difference for a specialty drinker. Sweetness, acidity, and body are the pillars the SCA cupping form is built around, and when those fade, you're left with a cup that tastes dull regardless of how carefully you brew it. Even a perfect setup with a great grinder and flawless technique produces a flat result if the beans have nothing worth extracting. The variable most home brewers underestimate is the bean itself.
+Older past-crop coffee has less sweetness, less acidity, and less body than fresher coffee. Sweetness, acidity, and body are what the SCA cupping form is built around. When those fade, the cup tastes dull regardless of how carefully you brew it. Even a good grinder and clean technique produce a flat result if the beans have nothing worth extracting. The bean itself is the variable most home brewers underestimate.
 
 ## How is past crop different from "new crop" or "fresh crop"?
 
@@ -59,25 +59,25 @@ In general, older past-crop coffee has less sweetness, less acidity, and less bo
 | **Old crop** | Beans two or more harvests back | 24+ months |
 | **Aged coffee** (intentional) | Deliberately held and conditioned -- e.g., Monsoon Malabar | Varies; done on purpose |
 
-Fresh-crop coffee's flavor is bright, the color is vivid, and it is at its peak. Over the coming months, those properties fade. A washed coffee moves from vivid grey-green to pale beige. Flavors mute, aromas become less lively, and the coffee seems less exciting overall.
+Fresh-crop coffee is bright in flavor and vivid in color. Over the coming months, those properties fade. A washed coffee moves from vivid grey-green to pale beige. Flavors mute, aromas become less lively, and the coffee seems less exciting overall.
 
-Aged coffee, the intentional category at the bottom of that table, is a different concept entirely. Some coffees, such as Monsoon Malabar and Old Java, are past crop by definition. The harvested beans are aged by exposing them to monsoon rain and winds for up to four months, which causes them to swell and lose their original acidity, resulting in a flavor profile with a neutral pH balance. That's a deliberate choice for a specific style. It is not the same thing as coffee that quietly aged in a warehouse.
+Aged coffee, the intentional category at the bottom of that table, is a different concept. Some coffees, such as Monsoon Malabar and Old Java, are past crop by definition. The harvested beans are aged by exposing them to monsoon rain and winds for up to four months, which causes them to swell and lose their original acidity, resulting in a neutral pH balance. That is a deliberate choice for a specific style, not the same thing as coffee that quietly aged in a warehouse.
 
-Percolate's guide to [new crop coffee](https://www.percolateapp.com/articles/what-is-new-crop-coffee) explains the supply-chain timeline in more detail. It's the natural companion piece if you want to understand what "fresh crop" actually signals on a roaster's website.
+Percolate's guide to [new crop coffee](https://www.percolateapp.com/articles/what-is-new-crop-coffee) explains the supply-chain timeline in more detail. It's the natural companion piece if you want to understand what "fresh crop" signals on a roaster's website.
 
 ## Is past crop coffee always worse?
 
 *Readers frequently ask:* whether it's worth avoiding, or whether "past crop" is just a scare label.
 
-The honest answer is that it depends on how the green coffee was stored. Cool, dry environments help preserve a green coffee's freshness, and deep-freezing very nearly suspends its aging altogether. Packaging in special plastic or mylar bags helps too, likely by excluding oxygen. Specialty roasters spend significant money on climate control, specialized packaging, and careful inventory management to hold on to that fresh-crop character.
+It depends on how the green coffee was stored. Cool, dry environments help preserve freshness, and deep-freezing very nearly suspends aging altogether. Packaging in mylar or specialized plastic bags helps by excluding oxygen. Specialty roasters spend significant money on climate control, packaging, and inventory management to hold on to fresh-crop character.
 
-A growing number of people within the industry believe past-crop coffees can still be specialty. A coffee that scored in the mid-eighties when fresh may hold that quality for up to 12 months if stored correctly. Cupped a year later, it may perform just as well, or even better in some respects. Providing the coffee has retained enough of its flavor and aromatic compounds, it can still produce a great roast.
+A growing number of people in the industry believe past-crop coffees can still be specialty. A coffee that scored in the mid-eighties when fresh may hold that quality for up to 12 months if stored correctly. Cupped a year later, it may perform just as well, or better in some respects. If the coffee has retained enough of its flavor and aromatic compounds, it can still produce a good roast.
 
-So the question to ask is not only "is this past crop?" but "how was it stored, and what did it score when it was fresh?" A mid-eighty-scoring coffee held in a climate-controlled warehouse in hermetic GrainPro bags is likely in better shape than a high-scoring coffee left in burlap in a warm, humid environment for eight months.
+The question to ask is not only "is this past crop?" but "how was it stored, and what did it score when it was fresh?" A mid-eighty-scoring coffee held in a climate-controlled warehouse in hermetic GrainPro bags is likely in better shape than a high-scoring coffee left in burlap in a warm, humid environment for eight months.
 
 ## How can I spot past crop coffee as a home buyer?
 
-Most bags give you very little to go on. Here's what to actually look for.
+Most bags give you very little to go on.
 
 **Roast date alone is not enough.** A roast date tells you when the coffee was roasted, not how old the green beans were when the roaster bought them. A bag roasted last Tuesday could have been made from green coffee harvested 16 months ago.
 
@@ -87,13 +87,13 @@ Most bags give you very little to go on. Here's what to actually look for.
 
 **Ask.** Most specialty roasters are happy to tell you the crop year of a specific lot. The generally accepted window for green coffee to be considered fresh is one year from processing and shipping, as long as it's packed in hermetic packaging. Heat, light, moisture, insects, and air are the main factors that degrade green coffee. A roaster who can't answer those questions probably isn't tracking crop year at all.
 
-If you're logging bags in Percolate, the Notes field is a natural place to record crop year alongside roast date. That pairing gives you a much more complete picture of what you're drinking than roast date alone.
+If you're logging bags in Percolate, the Notes field is a good place to record crop year alongside roast date. That pairing gives you a more complete picture of what you're drinking than roast date alone.
 
 ## Does the roast level mask past-crop flavor?
 
-To a degree, and this matters for how you interpret your cup. Lighter roasts preserve more acidity and brightness. Darker roasts lower the acidity and bring out heavier body and roastier sweetness. A past-crop bean roasted dark can taste reasonably full and chocolatey because the roast-driven flavors cover the loss of origin brightness. The same bean roasted light will expose the faded acidity and flat sweetness far more clearly, since light roasting relies on the origin character to carry the cup.
+To a degree, and this matters for how you read your cup. Lighter roasts preserve more acidity and brightness. Darker roasts lower the acidity and bring out heavier body and roasty sweetness. A past-crop bean roasted dark can taste reasonably full and chocolatey because the roast-driven flavors cover the loss of origin brightness. The same bean roasted light will expose the faded acidity and flat sweetness far more clearly, since light roasting relies on origin character to carry the cup.
 
-This is one reason past-crop coffees show up more often in dark-roasted blends than in single-origin light roasts. The roast does some of the hiding. If you primarily drink light or medium-light roasts from single origins, you're especially likely to notice the difference between fresh-crop and past-crop green beans, and especially likely to benefit from buying from roasters who publish crop-year data.
+This is one reason past-crop coffees show up more often in dark-roasted blends than in single-origin light roasts. The roast does some of the hiding. If you drink light or medium-light roasts from single origins, you're more likely to notice the difference between fresh-crop and past-crop green beans, and more likely to benefit from buying from roasters who publish crop-year data.
 
 ## FAQs
 

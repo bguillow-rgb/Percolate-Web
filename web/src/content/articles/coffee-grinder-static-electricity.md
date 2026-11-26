@@ -9,7 +9,7 @@ relatedQueries:
   - "coffee grinder static worse in winter"
   - "how to reduce static in burr grinder"
   - "does coffee grinder static affect taste"
-quickAnswer: "Coffee grinder static is caused by the triboelectric effect, friction between dry beans and metal burrs strips electrons from coffee particles, giving grounds an electrical charge that makes them cling to plastic and fly out of the chute. The fastest fix is the Ross Droplet Technique: add 2, 3 drops of water to your beans before grinding."
+quickAnswer: "Coffee grinder static is caused by the triboelectric effect: friction between dry beans and metal burrs strips electrons from coffee particles, giving grounds an electrical charge that makes them cling to plastic and fly out of the chute. The fastest fix is the Ross Droplet Technique: add 2-3 drops of water to your beans before grinding."
 publishedAt: "2026-09-30"
 author: "Percolate"
 relatedSlugs:
@@ -23,7 +23,7 @@ faqs:
   - q: "Will adding water to my beans damage my grinder?"
     a: "No, the tiny amount used in RDT (around 0.1 g per 18 g dose) is far less moisture than grinders already handle from bean moisture content and ambient humidity. Just don't soak your beans or spray water directly into the burr chamber."
   - q: "Why is my grinder suddenly producing more static than usual?"
-    a: "The most common cause is a seasonal drop in humidity. When indoor heating kicks on in winter, relative humidity often falls below 30, 40%, dramatically worsening static. A new bag of very light-roasted or freshly roasted beans can also spike static temporarily."
+    a: "The most common cause is a seasonal drop in humidity. When indoor heating kicks on in winter, relative humidity often falls below 30-40%, dramatically worsening static. A new bag of very light-roasted or freshly roasted beans can also spike static temporarily."
   - q: "Do anti-static grinders actually work?"
     a: "Grinders with ionizers or grounded metal exit chutes genuinely reduce static at the source. They don't eliminate it entirely, but combined with metal dosing cups they perform noticeably better than plastic-chute grinders in dry conditions."
   - q: "Does grind size affect how much static builds up?"
@@ -31,19 +31,19 @@ faqs:
 published: true
 ---
 
-Every home brewer has done it: you grind a dose of beans, pop the catch cup off, and watch a small blizzard of coffee grounds erupt across the counter. It feels random. It isn't. Coffee grinder static is a predictable physical phenomenon, and once you understand what's driving it, the fixes take about five seconds per morning session. Here's what's actually happening inside your grinder and exactly how to stop it.
+You grind a dose of beans, pull off the catch cup, and watch coffee grounds erupt across the counter. It feels random. It isn't. Coffee grinder static is a predictable physical phenomenon, and once you know what's driving it, the fixes take about five seconds per morning session.
 
 ---
 
 ## Why does my grinder fling coffee grounds everywhere?
 
-The culprit is a physics concept called the triboelectric effect. When two materials come into contact and then separate, like a coffee bean being crushed against a burr, electrons transfer from one surface to the other. One surface gains a positive charge, the other gains a negative charge.
+The culprit is the triboelectric effect. When two materials come into contact and then separate - like a coffee bean being crushed against a burr - electrons transfer from one surface to the other. One surface gains a positive charge, the other gains a negative charge.
 
-Those charged particles then repel each other and attract themselves to any nearby surface. That's why grounds spray out of the chute, cling to the inside of the catch cup, and refuse to fall neatly into your portafilter.
+Those charged particles repel each other and attract themselves to any nearby surface. That's why grounds spray out of the chute, cling to the inside of the catch cup, and refuse to fall neatly into your portafilter.
 
-Roasted coffee beans are extremely dry, usually containing less than 2% moisture. If your kitchen air is also dry (common in winter or air-conditioned homes) that electrical charge has nowhere to go. It sits on the surface of each coffee particle, looking for the nearest oppositely charged surface to cling to. Usually, that surface is the plastic wall of your catch cup.
+Roasted coffee beans are dry, usually containing less than 2% moisture. If your kitchen air is also dry - common in winter or air-conditioned homes - that electrical charge has nowhere to go. It sits on the surface of each coffee particle and latches onto the nearest oppositely charged surface. Usually that's the plastic wall of your catch cup.
 
-This problem gets worse when the catch chamber is plastic, because plastic conducts electrical charge very poorly. Metal, by contrast, bleeds the charge away before it can build up.
+Plastic conducts electrical charge poorly, so the problem gets worse when the catch chamber is plastic. Metal bleeds the charge away before it can build up.
 
 ---
 
@@ -64,30 +64,30 @@ Several variables stack on top of each other:
 
 Darker roasts are more brittle and contain less internal moisture than light roasts, so they shatter into more fragments and generate more friction. Freshly roasted beans (roughly 3-10 days off roast) also tend to produce more static than older beans, possibly because CO2 still degassing from very fresh beans contributes to the effect.
 
-If grounds stay in the chute or spray around the catch cup, the amount of coffee that actually reaches your portafilter can shift. For espresso, even a small dose difference can change puck resistance and shot behavior. So this isn't just a cleaning annoyance. It's a consistency problem.
+When grounds stay in the chute or spray around the catch cup, the amount of coffee that reaches your portafilter shifts. For espresso, even a small dose difference can change puck resistance and shot behavior. This is a consistency problem, not just a cleaning annoyance.
 
 ---
 
-## What is the Ross Droplet Technique, and does it actually work?
+## What is the Ross Droplet Technique, and does it work?
 
 *This one comes up a lot.* The RDT is the most-cited solution in home brewing circles, and the science backs it up.
 
-The technique was introduced in 2005 by David Ross on the Home-Barista forum and has since been refined as scientific studies on the subject have been published. The method itself is disarmingly simple: spray beans with a tiny amount of water before grinding to eliminate static. The moisture prevents charge buildup on coffee particles, reducing mess and improving grind distribution.
+David Ross introduced the technique in 2005 on the Home-Barista forum. It has since been refined as studies on the subject were published. The method is straightforward: spray beans with a tiny amount of water before grinding. The moisture prevents charge buildup on coffee particles, reducing mess and improving grind distribution.
 
-When you add minuscule amounts of water during grinding, two things happen: the surface of the beans becomes lightly conductive, meaning the charges that would otherwise have built up via triboelectrification can now dissipate instead.
+When you add small amounts of water during grinding, the surface of the beans becomes lightly conductive. Charges that would otherwise have built up via triboelectrification dissipate instead.
 
-How to do RDT correctly:
+How to do RDT:
 
 1. Weigh your dose of whole beans into a dosing cup or small bowl.
 2. Add 2-3 drops of water. A fine-mist spray bottle gives more even coverage.
 3. Shake the container slightly to distribute the water over the beans.
 4. Grind immediately. Don't wait more than 30 seconds after applying the water, as it can begin dissolving aromatics on contact.
 
-How much is enough? Studies show that 0.1-0.2 g of water per 18 g of coffee significantly reduces static charge. Less coffee stays stuck in the grinder, and the ground coffee distributes more evenly.
+Studies show that 0.1-0.2 g of water per 18 g of coffee reduces static charge. Less coffee stays stuck in the grinder, and the ground coffee distributes more evenly.
 
-Too much water and the burrs can clog with soggy grounds, which is exactly why only the tiniest amount is needed. If you live somewhere particularly humid, RDT may not be worth the effort at all, since your beans likely already carry enough surface moisture.
+Too much water and the burrs can clog with soggy grounds, which is why only the smallest amount is needed. If you live somewhere humid, RDT may not be worth the effort - your beans likely already carry enough surface moisture.
 
-One bonus effect many brewers notice: RDT also reduces particle clumping, which can slow espresso flow rates and push yields higher. A nice side effect for something that takes two seconds.
+One bonus many brewers notice: RDT also reduces particle clumping, which can slow espresso flow rates and push yields higher.
 
 ---
 
@@ -95,7 +95,7 @@ One bonus effect many brewers notice: RDT also reduces particle clumping, which 
 
 *Readers frequently ask* whether there are hardware or environmental solutions that work without touching the beans at all, especially for pour-over setups where dose consistency matters differently than for espresso.
 
-Yes, and several work well on their own or alongside RDT.
+Several work well on their own or alongside RDT.
 
 **Switch to a metal dosing cup.** Grinding directly into a portafilter or metal container is one of the most effective no-cost swaps you can make. Metal conducts charge away from the grounds rather than holding it. A plastic bag or open bowl will make things worse.
 
@@ -109,27 +109,27 @@ Yes, and several work well on their own or alongside RDT.
 
 ## Why is my grinder so much worse in winter?
 
-Winter air is dry, especially once you're running the heat indoors. Dry air can't conduct electricity away from your coffee grounds, so all those charges just build up with nowhere to go. When indoor humidity drops below 30-40%, static can get dramatically worse.
+Winter air is dry, especially once you're running the heat indoors. Dry air can't conduct electricity away from your coffee grounds, so charges build up with nowhere to go. When indoor humidity drops below 30-40%, static can get dramatically worse.
 
-This is also why the same beans that grind cleanly in August can coat your counter by January. The beans haven't changed. The air has.
+The same beans that grind cleanly in August can coat your counter by January. The beans haven't changed. The air has.
 
-The simplest fix: spritz your beans with a little water before grinding, or run a small humidifier near your coffee station during cold months. It's worth adjusting your approach by season rather than assuming something is wrong with your grinder.
+The simplest fix: spritz your beans with a little water before grinding, or run a small humidifier near your coffee station during cold months. Adjusting your approach by season makes more sense than assuming something is wrong with your grinder.
 
 ---
 
 ## Does static affect my coffee's flavor, or is it just a mess issue?
 
-More than a mess issue. Static separates the fines (tiny coffee dust) from the coarser particles, and the fines are what stick to the grinder walls. Since fines extract much faster than coarser particles, losing them means your cup is running at a different extraction than you dialed in, typically under-extracted and thinner than expected.
+It's more than a mess issue. Static separates the fines - tiny coffee dust - from the coarser particles, and the fines are what stick to the grinder walls. Fines extract much faster than coarser particles, so losing them means your cup runs at a different extraction than you dialed in: typically under-extracted and thinner than expected.
 
-Static also encourages stale buildup: fines that cling where they shouldn't tend to stay longer, mix into the next dose, and make the grinder feel dirtier faster. Static, grind retention, and cleaning frequency all end up connected in real use.
+Static also encourages stale buildup. Fines that cling where they shouldn't tend to stay longer, mix into the next dose, and make the grinder feel dirtier faster. Static, grind retention, and cleaning frequency are all connected in real use.
 
-For anyone tracking their brews in Percolate, this is worth noting in your tasting logs. If a bag of very fresh light-roast beans is producing noticeably thinner or more bitter cups than expected, static-related dose loss is a plausible variable worth ruling out before you start adjusting grind size.
+For anyone logging cups in Percolate, this is worth noting in your tasting logs. If a bag of very fresh light-roast beans is producing noticeably thinner or more bitter cups than expected, static-related dose loss is a plausible variable worth ruling out before you start adjusting grind size.
 
 ---
 
 ## Quick-reference: which fix should I try first?
 
-| Problem | Best First Fix | Also Try |
+| Problem | Best first fix | Also try |
 |---|---|---|
 | Grounds flying everywhere | RDT (2-3 drops before grinding) | Metal dosing cup |
 | Grounds clinging inside chute | Metal portafilter or cup | Anti-static brush |

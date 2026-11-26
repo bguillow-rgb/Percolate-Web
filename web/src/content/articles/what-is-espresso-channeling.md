@@ -33,34 +33,34 @@ faqs:
 published: true
 ---
 
-Every home espresso drinker eventually pulls a shot that looks wrong, tastes wrong, or sprays sideways off a bottomless portafilter. Nine times out of ten, the culprit is channeling, and understanding it changes how you approach puck prep entirely.
+Channeling is one of the most common reasons home espresso goes wrong. Once you understand what it is, puck prep starts to make a lot more sense.
 
 ## So what actually is espresso channeling?
 
-Channeling is when water finds a specific narrow path through the puck of coffee instead of flowing through the entire bed evenly. Water under pressure always takes the path of least resistance, and if your coffee bed has any weak spots, clumps, voids, or uneven density, water finds that weak point, starts eroding the bed, creates a channel, and then lets more water through, making the flow increasingly uneven.
+Channeling is when water finds a narrow path through the puck instead of flowing through the entire bed evenly. Water under pressure takes the path of least resistance. If your coffee bed has weak spots, clumps, voids, or uneven density, water finds that weak point, starts eroding the bed, creates a channel, and lets more water through, making flow increasingly uneven.
 
-The consequences are predictable. The coffee near the channel becomes over-extracted while the rest of the puck stays under-extracted, giving you espresso that manages to be acidic and bitter at the same time. That combination, sour and harsh in the same cup, is the most reliable sign that channeling is happening, even when you can't see it.
+The coffee near the channel becomes over-extracted while the rest of the puck stays under-extracted, giving you espresso that is acidic and bitter at the same time. That combination, sour and harsh in the same cup, is the most reliable sign that channeling is happening, even when you can't see it.
 
 ## How does channeling affect the flavor of my shot?
 
 *A question we hear often:* home brewers frequently blame their beans when their espresso tastes flat or off-balance. But the beans are often fine. The puck is the problem.
 
-Grounds in a channeled path have more soluble materials extracted from them than the rest of the puck, contributing unbalanced flavors to the final shot and ruining the clarity of flavor in your espresso. Think of it this way: you're brewing two different concentrations of coffee at once and blending them in the cup. The channel zone produces harsh, over-extracted bitterness; the neglected zone produces weak, sour under-extraction. No amount of milk or dilution fixes this cleanly, you need to stop it at the source.
+Grounds in a channeled path have more soluble materials extracted from them than the rest of the puck. You're brewing two different concentrations of coffee at once and blending them in the cup. The channel zone produces harsh, over-extracted bitterness; the neglected zone produces weak, sour under-extraction. No amount of milk or dilution fixes this cleanly, you need to stop it at the source.
 
-Channeling produces several compounding problems: sour and bitter flavors simultaneously, weak body, inconsistent shot times, and messy extractions that can spray from the portafilter. If your shot timing varies by more than 5 seconds from pull to pull on the same grind setting, channeling is the likely explanation.
+Channeling produces sour and bitter flavors simultaneously, weak body, inconsistent shot times, and messy extractions that can spray from the portafilter. If your shot timing varies by more than 5 seconds from pull to pull on the same grind setting, channeling is the likely explanation.
 
 ## How can I spot channeling before I taste the shot?
 
 *This one comes up a lot:* once you know the visual clues, you can diagnose a shot in real time instead of only after the fact.
 
-The most powerful diagnostic tool is a bottomless (naked) portafilter. A bottomless portafilter is a diagnostic tool to help you learn how to improve your technique, if you're seeing channeling and spurting, the tool is giving you feedback that you have extraction issues happening inside your filter basket. With the basket exposed, you can watch the extraction unfold:
+The most useful diagnostic tool is a bottomless (naked) portafilter. It lets you watch the extraction unfold with the basket exposed. If you're seeing channeling and spurting, the tool is giving you feedback that you have extraction issues happening inside your filter basket.
 
-- **Spraying or jetting**: some instances of channeling can cause a tiny, or not-so-tiny, jet of water to shoot from the underside of the filter.
+- **Spraying or jetting**: some instances of channeling can cause a jet of water to shoot from the underside of the filter.
 - **Off-center flow**: espresso pouring heavily to one side points to an uneven tamp or uneven distribution.
-- **Blank spots**: spots on the filter where no espresso appears to be coming through are another sure sign of channeling.
-- **Spent puck holes**: after pulling the shot, holes or cracks in the spent coffee grounds can be a sign that channeling has occurred.
+- **Blank spots**: spots on the filter where no espresso appears are a sign of channeling.
+- **Spent puck holes**: after pulling the shot, holes or cracks in the spent grounds can indicate channeling occurred.
 
-If you don't have a bottomless portafilter, inspect the puck after pulling. A wet, mushy puck usually indicates channeling, water found paths through the puck rather than extracting evenly. A properly extracted puck should be firm and dry.
+If you don't have a bottomless portafilter, inspect the puck after pulling. A wet, mushy puck usually indicates channeling. A properly extracted puck should be firm and dry.
 
 ## What causes channeling in the first place?
 
@@ -79,46 +79,44 @@ Usually all three, and they stack. Here are the primary causes:
 | Dirty group head | Clogged shower screen distributes water unevenly | Backflush and clean regularly |
 | Stale beans | Degassed grounds don't absorb evenly | Use beans within 2-4 weeks of roast date |
 
-Grind size significantly impacts how water flows through the coffee puck: if the grind is too coarse, water flows too quickly, leading to under-extraction and channeling; if the grind is too fine, it can result in over-extraction and channeling as water struggles to pass through the puck and ends up finding weak points. This is why grind adjustment can feel counterintuitive, both directions can produce the same symptom.
+Grind size affects how water flows through the puck. Too coarse and water flows too quickly, leading to under-extraction and channeling. Too fine and water struggles to pass through, finds weak points, and channels anyway. This is why grind adjustment can feel counterintuitive: both directions can produce the same symptom.
 
-Bean age is an often-overlooked factor. Old or stale coffee beans can cause channeling, as they may not absorb water evenly; freshly roasted beans allow for consistent extraction because they still contain oils and gases that contribute to a stable coffee puck. If you're logging your bags in Percolate, checking the roast date before dialing in is a good habit, older beans in your shelf rotation may need a slightly finer grind and more careful puck prep to compensate.
+Bean age is an often-overlooked factor. Old or stale beans may not absorb water evenly. Freshly roasted beans still contain oils and gases that contribute to a stable puck. If you're tracking your bags on the Percolate shelf, checking the freshness state before dialing in is a good habit. Older beans may need a slightly finer grind and more careful puck prep to compensate.
 
-## What is the WDT tool and why is it the biggest game-changer for home espresso?
+## What is the WDT tool and why does it matter for home espresso?
 
-The Weiss Distribution Technique (WDT) is a distribution method for espresso making: using a fine needle or similar tool, the barista stirs the coffee while it sits in the portafilter, with a funnel placed above to prevent spills. The stirring action breaks up any clumps and evens out the density of coffee within the puck, resulting in reduced channeling and higher, more even extractions.
+The Weiss Distribution Technique (WDT) uses a fine needle or similar tool to stir the coffee while it sits in the portafilter, with a funnel placed above to prevent spills. The stirring breaks up clumps and evens out the density of the coffee bed, which reduces channeling and produces more even extractions.
 
-The WDT is named for John Weiss, who developed the technique back in 2005 as a way to compensate for grinders, especially smaller home grinders, that produced excessive clumps. What started as coffee forum advice has become the single most recommended intervention in home espresso technique. The evidence is compelling: "The most compelling evidence for the efficacy of WDT is reduction in channeling. When you use WDT well, you cannot only see a decrease in channeling but all else being equal, your shots should flow a little slower", a side effect of the decreased channeling itself.
+WDT is named for John Weiss, who developed the technique in 2005 as a way to compensate for grinders, especially smaller home grinders, that produced excessive clumps. The evidence for it is straightforward: "The most compelling evidence for the efficacy of WDT is reduction in channeling. When you use WDT well, you cannot only see a decrease in channeling but all else being equal, your shots should flow a little slower," a side effect of the decreased channeling itself.
 
-For home grinders with burr sets 55 mm and smaller, the benefit is especially pronounced. Grinders with burrs 55 mm and below benefit significantly from using WDT, leading to a conclusion that in general, WDT is most helpful in smaller home grinders and significantly reduces channeling and produces more even water flow through the puck.
+For home grinders with burr sets 55 mm and smaller, the benefit is especially pronounced. Grinders with burrs 55 mm and below benefit significantly from WDT, which reduces channeling and produces more even water flow through the puck.
 
-You don't need to spend $200 on a machined WDT tool to get started. A DIY WDT can be made by inserting several acupuncture needles (0.3-0.4 mm) into a wine cork or 3D-printed handle. Multiple thin needles matter because a single toothpick provides insufficient coverage, multiple thin needles (4-8) are needed for effective clump breakdown. Once you've practiced, a well-practiced WDT technique should only add about 30 seconds or less to your shot prep time, and the results in the cup are definitely worth it.
+You don't need to spend $200 on a machined WDT tool to get started. A DIY version can be made by inserting several acupuncture needles (0.3-0.4 mm) into a wine cork or 3D-printed handle. Multiple thin needles matter because a single toothpick provides insufficient coverage. Four to eight needles are needed for effective clump breakdown. A well-practiced WDT technique should add about 30 seconds or less to your shot prep time.
 
 ## What does proper puck prep look like, step by step?
 
-The sequence matters as much as the individual steps. Distribution must come before tamping, clumps locked in by the tamper cause channeling, and no amount of pressure fixes an uneven bed after the fact.
+The sequence matters as much as the individual steps. Distribution must come before tamping. Clumps locked in by the tamper cause channeling, and no amount of pressure fixes an uneven bed after the fact.
 
-Here's the workflow that addresses channeling at every stage:
-
-**1. Dose accurately.** Weigh your grounds to within ±0.1 g of your target dose. Your basket is designed for a specific range: too little coffee means the puck doesn't offer enough resistance and water finds weak spots; too much and the puck can press against the shower screen, leading to cracks as pressure builds, both situations can lead to channeling.
+**1. Dose accurately.** Weigh your grounds to within ±0.1 g of your target dose. Your basket is designed for a specific range: too little coffee means the puck doesn't offer enough resistance and water finds weak spots; too much and the puck can press against the shower screen, leading to cracks as pressure builds. Both situations can lead to channeling.
 
 **2. WDT, stir from bottom to top.** To ensure an even distribution of coffee throughout the basket from the bottom to the top layer, start at the bottom and lift the needles higher as you go. The goal is to break up clumps and homogenize particle density so the entire bed resists water equally.
 
-**3. Level the surface.** After WDT, the bed will be fluffy but not perfectly flat. WDT breaks up clumps but doesn't perfectly level the bed, a distribution tool or Stockfleth's move (finger leveling) after WDT ensures a flat surface before tamping, and both steps together produce more consistent results than either alone.
+**3. Level the surface.** After WDT, the bed will be fluffy but not perfectly flat. WDT breaks up clumps but doesn't perfectly level the bed. A distribution tool or Stockfleth's move (finger leveling) after WDT ensures a flat surface before tamping. Both steps together produce more consistent results than either alone.
 
-**4. Tamp straight and consistently.** The most important part of tamping isn't how hard you press, it's making sure the tamper is perfectly level and that you apply the same pressure every single time. A standard target of around 25-30 lbs (roughly 11-14 kg) is widely cited, but levelness is what actually prevents channeling. An angled tamp is the single most common cause of channeling, uneven crema, and shots that run fast on one side.
+**4. Tamp straight and consistently.** The most important part of tamping is making sure the tamper is perfectly level and that you apply the same pressure every time. A standard target of around 25-30 lbs (roughly 11-14 kg) is widely cited, but levelness is what prevents channeling. An angled tamp is a common cause of channeling, uneven crema, and shots that run fast on one side.
 
-**5. Consider a puck screen (optional).** A metal mesh filter on top of the puck is uniform in composition, meaning water will have a tough time finding pockets of inconsistencies to penetrate, it evenly distributes pressurized water coming out of the group head to help reduce channeling and improve even puck saturation.
+**5. Consider a puck screen (optional).** A metal mesh filter on top of the puck evenly distributes pressurized water coming out of the group head. It helps reduce channeling and improves even puck saturation.
 
-**6. Lock in immediately and pull.** Don't let the portafilter sit, humidity and gravity can shift the puck in the few minutes between tamping and extraction.
+**6. Lock in immediately and pull.** Don't let the portafilter sit. Humidity and gravity can shift the puck in the minutes between tamping and extraction.
 
 ## My shot is still channeling after I fixed distribution and tamp, what am I missing?
 
 *A question we hear often:* once the obvious puck-prep variables are dialed in, a handful of less-obvious culprits remain.
 
-**Machine pressure.** Most commercial machines apply around 9 bars of pressure during extraction, which tends to be the sweet spot. Some home machines, however, push upwards of 14-15 bars, a higher pressure output that tends to exploit inconsistencies in the prepared coffee grounds. If your machine is running high pressure, puck prep has to be exceptionally clean.
+**Machine pressure.** Most commercial machines apply around 9 bars of pressure during extraction. Some home machines push 14-15 bars, and higher pressure tends to exploit inconsistencies in the prepared grounds. If your machine is running high pressure, puck prep has to be exceptionally clean.
 
-**A dirty group head.** A dirty or clogged machine can contribute to channeling, the shower screen and group head should allow for even water distribution, and if they're clogged with coffee oils or grounds, water will not distribute evenly over the puck. Backflushing with water after every session is the minimum; a weekly cleaning with detergent is better.
+**A dirty group head.** A dirty or clogged shower screen and group head will not distribute water evenly over the puck. Backflushing with water after every session is the minimum; a weekly cleaning with detergent is better.
 
-**Grind consistency, not just size.** When your grind size is uneven, some parts of the puck slow the water down while others speed it up, that imbalance creates pressure differences which leads to channeling. You might think your grind is "fine enough," but the real issue is consistency, not just size. If you're working with an entry-level grinder, WDT becomes even more important to compensate.
+**Grind consistency, not just size.** When your grind size is uneven, some parts of the puck slow the water down while others speed it up. That imbalance creates pressure differences which leads to channeling. If you're working with an entry-level grinder, WDT becomes more important to compensate.
 
-Change one variable at a time. Adjusting grind, dose, and tamp pressure simultaneously makes it nearly impossible to isolate the cause. Pull three shots, change one thing, and evaluate, that's how you actually close in on a channeling-free routine.
+Change one variable at a time. Adjusting grind, dose, and tamp pressure simultaneously makes it nearly impossible to isolate the cause. Pull three shots, change one thing, and evaluate. That's how you close in on a channeling-free routine.

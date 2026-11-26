@@ -31,7 +31,7 @@ faqs:
 published: true
 ---
 
-Sumatran coffee is one of the most distinctive and polarizing origins in the specialty world, and understanding why it tastes the way it does completely changes how you drink it. If you've cracked open a bag labeled "Mandheling," "Lintong," or simply "Sumatra" and found yourself tasting something wild, complex, and nothing like your usual Ethiopian or Colombian, this guide will tell you exactly what's going on.
+Sumatran coffee is one of the most distinctive and polarizing origins in the specialty world. If you've opened a bag labeled "Mandheling," "Lintong," or simply "Sumatra" and found yourself tasting something wild, complex, and nothing like your usual Ethiopian or Colombian, here's what's going on.
 
 ## "Why does Sumatran coffee taste so earthy and heavy?"
 
@@ -39,15 +39,15 @@ Sumatran coffee is one of the most distinctive and polarizing origins in the spe
 
 Yes, intentionally so. Sumatran coffee is known for bold body, low acidity, and distinctive earthy flavors, with notes of dark chocolate, cedar, warm spices, herbs, and caramelized sweetness. That profile isn't an accident or a roasting artifact. It's the direct result of how coffee is grown and processed on the island.
 
-The key driver is a method called **wet-hulling** (known locally as *giling basah*), practiced almost exclusively in Indonesia. The beans stay moist far longer than they would under most other processing methods. Removing the parchment layer while moisture content is still high creates a more porous cellular structure, one that readily absorbs environmental flavor compounds during drying. That's where the rustic, almost savory notes come from, the ones no other region consistently produces. You can read more in our [what is wet hulled coffee](https://www.percolateapp.com/articles/what-is-wet-hulled-coffee) article.
+The key driver is a method called **wet-hulling** (known locally as *giling basah*), practiced almost exclusively in Indonesia. The beans stay moist far longer than they would under most other processing methods. Removing the parchment layer while moisture content is still high creates a more porous cellular structure, one that readily absorbs environmental flavor compounds during drying. That's where the rustic, savory notes come from, the ones no other region consistently produces. You can read more in our [what is wet hulled coffee](https://www.percolateapp.com/articles/what-is-wet-hulled-coffee) article.
 
 Add nutrient-rich volcanic soil, and you have a terroir unlike almost anywhere else in the coffee-growing world.
 
 ## "What tasting notes should I actually expect in the cup?"
 
-Sumatran coffee is full-bodied with a smooth, low-acidity finish. Where Central and South American coffees tend toward bright citrus, Sumatran coffee trades all that brightness for depth and earthy complexity.
+Sumatran coffee is full-bodied with a smooth, low-acidity finish. Where Central and South American coffees tend toward bright citrus, Sumatran coffee trades that brightness for depth and earthy complexity.
 
-In practical terms, here's what you're likely to encounter across different Sumatran lots:
+Here's what you're likely to encounter across different Sumatran lots:
 
 - Dark chocolate: the most consistent note across roast levels
 - Cedar and raw wood: especially prominent in the aroma
@@ -56,7 +56,7 @@ In practical terms, here's what you're likely to encounter across different Suma
 - Caramelized sweetness: syrupy rather than sharp
 - Dried fruit: subtle, more common in medium roasts
 
-People compare the intensity to high-end Scotch, and that's a fair analogy. There's a peat-like depth, a savory complexity, and a finish that lingers in ways fruit-forward coffees simply don't. The texture is thick, and the low acidity means it holds up well without added sugar or milk.
+People compare the intensity to high-end Scotch, and that's a fair comparison. There's a peat-like depth, a savory complexity, and a finish that lingers in ways fruit-forward coffees don't. The texture is thick, and the low acidity means it holds up well without added sugar or milk.
 
 ## "How do the different Sumatran growing regions taste different from each other?"
 
@@ -71,45 +71,45 @@ Here's a quick breakdown of the main named regions you'll see on specialty bags:
 | Mandheling | Very heavy | Very low | Dark chocolate, syrup, tobacco | Medium-dark |
 | Lintong | Medium-heavy | Low | Cedar, herbs, earthy | Medium |
 | Gayo (Aceh) | Full | Low-medium | Complex fruit, spice, clean finish | Light-medium |
-| Lake Toba | Medium | Low | Almonds, brown sugar, cedar |Medium |
+| Lake Toba | Medium | Low | Almonds, brown sugar, cedar | Medium |
 | Ankola | Medium | Low | Sweetness-forward, mild earth | Medium |
 
-Growing regions span Aceh, Lintong, the Southwest Region, and Lampung, with most Sumatran coffee grown at 800-1,500 meters above sea level. Gayo-area coffees from Aceh are generally the cleanest and most nuanced, a good entry point if you're new to Indonesian coffees and want less of the "wild" character.
+Growing regions span Aceh, Lintong, the Southwest Region, and Lampung, with most Sumatran coffee grown at 800-1,500 meters above sea level. Gayo-area coffees from Aceh are the cleanest and most nuanced. They're a good entry point if you're new to Indonesian coffees and want less of the wild character.
 
 ## "Is Sumatran coffee right for me if I usually drink Ethiopian or Colombian?"
 
 *Readers frequently ask:* I love the brightness of a washed Ethiopian. Will I actually enjoy a Sumatran?
 
-Honestly, maybe not right away, and that's useful information. Sumatran coffee is one of the more divisive beans around. As light-roasted Latin American coffees have grown in popularity, the heavier, earthier character of Indonesian beans has fallen out of favor with some drinkers.
+Honestly, maybe not right away, and that's useful information. Sumatran coffee is one of the more divisive origins around. As light-roasted Latin American coffees have grown in popularity, the heavier, earthier character of Indonesian beans has fallen out of favor with some drinkers.
 
-That said, the gap between "never tried it" and "love it" is often just one well-brewed cup with the right expectations. If you normally drink Ethiopian light roasts, Sumatran will feel like a completely different beverage: heavier, less sparkly, more savory. Think of the difference between a Sauvignon Blanc and a full-bodied Shiraz. Neither is wrong; they're serving different moods.
+That said, the gap between "never tried it" and "love it" is often just one well-brewed cup with the right expectations. If you drink Ethiopian light roasts, Sumatran will feel like a completely different beverage: heavier, less bright, more savory. Think of the difference between a Sauvignon Blanc and a full-bodied Shiraz. Neither is wrong; they're serving different moods.
 
-The drinkers who tend to fall hardest for Sumatran are those who brew with milk or cream (the earthy sweetness holds up beautifully), or who prefer dark roast character without the burnt edge that bad dark roasts produce. It's also worth knowing that Sumatran coffee pairs well with sweet, creamy desserts: cheesecake, creme brulee, banana bread, or anything involving cinnamon or maple syrup.
+Drinkers who tend to fall hardest for Sumatran are those who brew with milk or cream, where the earthy sweetness holds up well, or who prefer dark roast character without the burnt edge that bad dark roasts produce. Sumatran coffee pairs well with sweet, creamy desserts: cheesecake, creme brulee, banana bread, or anything involving cinnamon or maple syrup.
 
 If you use [Percolate](https://www.percolateapp.com) to log your bags, take the flavor quiz first. It's a good way to see whether your existing taste profile leans earthy and full-bodied before committing to a whole bag.
 
 ## "What roast level should I buy for Sumatran coffee?"
 
-Dark roasting Sumatran coffee amplifies its full body, sweetness, and chocolatey earthiness, and counteracts some of the wet-hulling character by adding smoky, toasted depth. That's why you'll most often see Sumatran coffees marketed at medium-dark to dark, roasters have historically leaned into the boldness rather than fought it.
+Dark roasting Sumatran coffee amplifies its full body, sweetness, and chocolatey earthiness, and counteracts some of the wet-hulling character by adding smoky, toasted depth. That's why you'll most often see Sumatran coffees marketed at medium-dark to dark; roasters have historically leaned into the boldness rather than fought it.
 
-Medium roasts can bring out the chocolate, leather, and nut notes while keeping the herbal and earthy qualities in check. In our experience, this is the range worth recommending for most specialty-oriented drinkers: you get the signature body and earthiness without losing the nuance that distinguishes a well-sourced Mandheling from a generic dark blend.
+Medium roasts can bring out the chocolate, leather, and nut notes while keeping the herbal and earthy qualities in check. For most specialty-oriented drinkers, medium roast is worth trying first: you get the signature body and earthiness without losing the nuance that distinguishes a well-sourced Mandheling from a generic dark blend.
 
-Light-roasted Sumatran coffees do exist, particularly from Gayo and Aceh producers experimenting with washed or honey processing, and they can be revelatory. Approach them knowing they're a very different experience from what most bags labeled "Sumatra" deliver.
+Light-roasted Sumatran coffees do exist, particularly from Gayo and Aceh producers experimenting with washed or honey processing, and they can be very good. Approach them knowing they're a very different experience from what most bags labeled "Sumatra" deliver.
 
 ## "How should I brew Sumatran coffee to get the best results?"
 
 *A question we hear often:* Do I need to change anything about my usual pour-over routine?
 
-A few adjustments make a real difference. Because of its low density (a common trait in wet-hulled coffees), Sumatran coffee tends to be forgiving on grind size but can tip into over-extraction quickly if your water is too hot or your contact time too long.
+A few adjustments make a real difference. Because of its low density, a common trait in wet-hulled coffees, Sumatran coffee tends to be forgiving on grind size but can tip into over-extraction quickly if your water is too hot or your contact time too long.
 
 Practical starting points:
 
 - Grind size: medium-coarse for pour-over; medium for drip. Go slightly coarser than you would for an Ethiopian of similar roast level.
 - Water temperature: 92-96°C (198-205°F). The lower end works well for very dark roasts.
-- Brew method: French press and batch brew suit Sumatran coffees especially well. Full immersion amplifies body and rounds out harsh edges. Pour-over works too, but use a slower, more controlled pour.
+- Brew method: French press and batch brew suit Sumatran coffees well. Full immersion amplifies body and rounds out harsh edges. Pour-over works too, but use a slower, more controlled pour.
 - Bloom: always bloom for 30-45 seconds. Wet-hulled beans retain residual CO2 unevenly and benefit from a solid pre-infusion.
 
-Specialty coffee industry data puts the ideal extraction yield for filter coffee at 18-22%, with a strength of 1.15%-1.35% considered typical in North America. Sumatran coffees generally taste best at the lower end of the strength window, where body shines without tipping into bitter astringency.
+Specialty coffee industry data puts the ideal extraction yield for filter coffee at 18-22%, with a strength of 1.15%-1.35% considered typical in North America. Sumatran coffees tend to taste best at the lower end of the strength window, where body shines without tipping into bitter astringency.
 
 ## "What makes Sumatran coffee different from other Indonesian coffees?"
 
@@ -117,7 +117,7 @@ Indonesia produces coffee across many islands, Java, Sulawesi (Celebes), Flores,
 
 Sulawesi (Toraja or Kalosi) shares some of Sumatra's body and low acidity but tends to be cleaner, with more cocoa and dried cherry character. Java, home to some of the oldest coffee cultivation in the world, often yields a more balanced, less rustic cup than Sumatra, partly because more Java lots use washed processing. Wet-hulled Sumatran coffees have lower acidity and a more nutty, vegetative flavor profile compared to coffees from Ethiopia or El Salvador, which lean sour and fruity.
 
-If you're building a coffee shelf that represents the full range of what origin can do, Sumatra earns a slot as the boldest, most earthbound counterpoint to your bright African lots. Logging both side-by-side in Percolate's cupping notes, acidity, body, finish, makes that contrast concrete and memorable.
+If you're building a coffee shelf that represents the full range of what origin can do, Sumatra earns a slot as the boldest, most earthbound counterpoint to your bright African lots. Logging both side-by-side in Percolate's cupping log, with your overall rating, a note, and brew method, makes that contrast concrete and memorable.
 
 ---
 

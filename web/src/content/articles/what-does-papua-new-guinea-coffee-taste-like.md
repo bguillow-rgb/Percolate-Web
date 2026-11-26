@@ -1,6 +1,6 @@
 ---
 title: "What Does Papua New Guinea Coffee Taste Like?"
-description: "Papua New Guinea coffee is clean, balanced, and fruity — tropical fruit, red berry, brown sugar, and chocolate from high-altitude Typica. Full flavor guide inside."
+description: "Papua New Guinea coffee is clean, balanced, and fruity, tropical fruit, red berry, brown sugar, and chocolate from high-altitude Typica. Full flavor guide inside."
 tier: "detail"
 targetQuery: "what does Papua New Guinea coffee taste like"
 relatedQueries:
@@ -25,15 +25,15 @@ faqs:
   - q: "What varieties of coffee are grown in Papua New Guinea?"
     a: "PNG grows predominantly Typica and Bourbon, the same heritage varieties that arrived via Jamaican Blue Mountain seedlings. Arusha, a local Typica mutation, is also found in highland lots and contributes to the origin's distinctive character."
   - q: "What SCA score does Papua New Guinea specialty coffee typically achieve?"
-    a: "Well-processed PNG estate lots regularly score 85, 87 on the SCA 100-point scale, qualifying as specialty grade. Top micro-lot selections from the Highlands can push higher when processing is tightly controlled."
+    a: "Well-processed PNG estate lots regularly score 85-87 on the SCA 100-point scale, qualifying as specialty grade. Top micro-lot selections from the Highlands can push higher when processing is tightly controlled."
   - q: "What is the best brewing method for Papua New Guinea coffee?"
-    a: "Pour-over (V60, Kalita Wave, or Chemex) is the most recommended method, it highlights PNG's citrus brightness and clean sweetness without the muddiness that can suppress delicate fruit notes. Cold brew also works well with darker-roasted PNG beans."
+    a: "Pour-over (V60, Kalita Wave, or Chemex) is the most recommended method. It highlights PNG's citrus brightness and clean sweetness without the muddiness that can suppress delicate fruit notes. Cold brew also works well with darker-roasted PNG beans."
 published: true
 ---
 
-Papua New Guinea sits at an unusual crossroads in the specialty coffee world. Geographically, it belongs to the same Pacific archipelago as Sumatra and Sulawesi, but its coffee tastes nothing like its famous neighbors.
+Papua New Guinea sits at an unusual crossroads in the specialty coffee world. Geographically it belongs to the same Pacific archipelago as Sumatra and Sulawesi, but its coffee tastes nothing like its famous neighbors.
 
-The PNG signature is clean and balanced rather than loud, with a body that usually sits medium to full, acidity that is bright but moderate rather than sharp, and flavors that lean toward tropical and red fruit, citrus, brown sugar, and chocolate. If you have been sleeping on this origin, this guide will tell you exactly what to expect in the cup, and why it deserves a spot on your coffee shelf.
+The PNG signature is clean and balanced, with a body that usually sits medium to full, acidity that is bright but moderate rather than sharp, and flavors that lean toward tropical and red fruit, citrus, brown sugar, and chocolate.
 
 ---
 
@@ -41,7 +41,7 @@ The PNG signature is clean and balanced rather than loud, with a body that usual
 
 *A question we hear often:* Papua New Guinea coffee is one of the more misunderstood origins in specialty. People expect something earthy and heavy, like a Sumatran, and get pleasantly blindsided instead.
 
-PNG coffee is known for its bright fruitiness, balanced acidity, and an undertone of earthiness that adds depth without muddying the cup. Many compare it to Ethiopian coffee in complexity, but with a fuller body. In practice, the cup is gentler than a Yirgacheffe but far livelier than a Sumatra. There is also a mellow, apple-winy quality that sets it apart from the earthier Sumatrans and Sulawesians.
+PNG coffee is known for its bright fruitiness, balanced acidity, and an undertone of earthiness that adds depth without muddying the cup. Many compare it to Ethiopian coffee in complexity, but with a fuller body. The cup is gentler than a Yirgacheffe but far livelier than a Sumatra. There is also a mellow, apple-winy quality that sets it apart from the earthier Sumatrans and Sulawesians.
 
 Common tasting notes across specialty PNG lots include:
 
@@ -51,7 +51,7 @@ Common tasting notes across specialty PNG lots include:
 - **Floral hints** -- jasmine, light rose (more pronounced in lighter roasts)
 - **Subtle earthiness** -- present, but clean rather than funky
 
-PNG Highlands coffee, including lots from Sigri Estate, is grown at elevations of roughly 1,200-1,900 MASL. That altitude matters: slow cherry development at elevation concentrates sugars and acidity in a way that tropical lowland coffees simply cannot replicate.
+PNG Highlands coffee, including lots from Sigri Estate, is grown at elevations of roughly 1,200-1,900 MASL. Slow cherry development at that altitude concentrates sugars and acidity in a way that tropical lowland coffees cannot replicate.
 
 ---
 
@@ -59,11 +59,9 @@ PNG Highlands coffee, including lots from Sigri Estate, is grown at elevations o
 
 *This one comes up a lot.* The Pacific geography is misleading. PNG and Indonesia share a land border on the island of New Guinea, so it seems reasonable to assume the coffees are similar. They are not.
 
-Much Indonesian coffee is wet-hulled, which tends toward an earthy, full-bodied, low-acidity profile. PNG coffee is mostly washed, clean, and bright, built on preserved Typica. Wet-hulling (called *giling basah* in Sumatra) removes the parchment from the bean while it is still moist, which is what creates that distinctive musty, tobacco-and-wood character Sumatran fans love. PNG producers skip that step entirely.
+Much Indonesian coffee is wet-hulled, which tends toward an earthy, full-bodied, low-acidity profile. PNG coffee is mostly washed, clean, and bright, built on preserved Typica. Wet-hulling (called *giling basah* in Sumatra) removes the parchment from the bean while it is still moist, creating that distinctive musty, tobacco-and-wood character Sumatran fans love. PNG producers skip that step entirely.
 
-Despite sitting in the same general part of the world, PNG stands out in practically every way. The most noticeable distinction is that Papua New Guinea coffee is wet-processed rather than wet-hulled.
-
-The result: if you enjoy clean East African coffees but find them too thin-bodied, PNG often hits a satisfying middle ground, the brightness of a washed Ethiopian with more weight behind it.
+The most noticeable distinction is that Papua New Guinea coffee is wet-processed rather than wet-hulled. If you enjoy clean East African coffees but find them too thin-bodied, PNG often hits a satisfying middle ground: the brightness of a washed Ethiopian with more weight behind it.
 
 ---
 
@@ -90,15 +88,15 @@ PNG also produces a significant volume of "garden coffee," smallholder-grown bea
 
 When coffee first officially arrived in Papua New Guinea, beans from Jamaican Blue Mountain plants were used. Those Jamaican Typica seedlings took root in the Highlands in the 1920s and have been propagating in relative isolation ever since, meaning PNG is one of the rare origins where old-school heirloom Typica genetics remain largely intact.
 
-PNG grows primarily Arabica, specifically Bourbon, Typica, and Arusha. Arusha is essentially a local Typica mutation with its own subtle character. The practical takeaway for the home brewer: Typica tends to be a lower-yielding, more delicate variety that rewards careful processing, which is part of why top PNG lots can achieve remarkable clarity in the cup. Well-processed estate lots score 85 or above on the SCA scale, and the best Highland micro-lots push meaningfully higher.
+PNG grows primarily Arabica, specifically Bourbon, Typica, and Arusha. Arusha is a local Typica mutation with its own subtle character. Typica tends to be a lower-yielding, more delicate variety that rewards careful processing, which is part of why top PNG lots can achieve remarkable clarity in the cup. Well-processed estate lots score 85 or above on the SCA scale, and the best Highland micro-lots push meaningfully higher.
 
 ---
 
 ## "What roast works best, and how should I brew it?"
 
-*A question we hear often:* Medium roast is the near-universal recommendation from specialty roasters working with PNG, and for good reason. Pour-over is the best fit for the citrusy flavors PNG offers. It brightens the acidity of a medium-roast bean without muting the lighter floral notes.
+*A question we hear often:* Medium roast is the near-universal recommendation from specialty roasters working with PNG. Pour-over is the best fit for the citrusy flavors PNG offers. It brightens the acidity of a medium-roast bean without muting the lighter floral notes.
 
-Going darker is a trade-off. You gain body and a more pronounced chocolate note, but the tropical fruit and the delicate apple-winy brightness tend to disappear behind roast character. Pushing too dark risks losing the origin character that makes PNG worth buying in the first place.
+Going darker is a trade-off. You gain body and a more pronounced chocolate note, but the tropical fruit and the delicate apple-winy brightness tend to disappear behind roast character. Pushing too dark risks losing the origin character that makes PNG worth buying.
 
 For brewing:
 
@@ -113,11 +111,11 @@ Use a grind appropriate to your method and brew at 92-94 degrees C for filter me
 
 ## "Is PNG coffee a good choice for someone new to specialty coffee?"
 
-Genuinely, yes. The flavor profile is distinctive without being an acquired taste, and many casual coffee drinkers enjoy PNG on first try. That combination of character and approachability is rare.
+Yes. The flavor profile is distinctive without being an acquired taste, and many casual coffee drinkers enjoy PNG on first try. That combination of character and approachability is rare.
 
 It sits in a comfortable middle ground: more interesting than a generic Central American blend, but less polarizing than a heavily natural-processed Ethiopian or an earthy Sumatran. The chocolate-and-fruit combination reads as familiar even to drinkers who have never explored single-origin coffee before.
 
-If you use the [Percolate](https://www.percolateapp.com) app to build your coffee shelf, logging a PNG bag alongside a washed Ethiopian and a Sumatran is a genuinely revealing exercise. The contrast in body, acidity, and processing character is one of the clearest illustrations of how much origin and method shape what ends up in your cup. Percolate's flavor quiz can also confirm whether that clean-but-fruity profile matches your personal taste history before you commit to a bag.
+If you use the [Percolate](https://www.percolateapp.com) app to build your coffee shelf, logging a PNG bag alongside a washed Ethiopian and a Sumatran is a revealing exercise. The contrast in body, acidity, and processing character shows clearly how much origin and method shape what ends up in your cup. Percolate's flavor quiz can also confirm whether that clean-but-fruity profile matches your personal taste history before you commit to a bag.
 
 ---
 
@@ -131,7 +129,7 @@ If you use the [Percolate](https://www.percolateapp.com) app to build your coffe
 | Colombia | Medium | Medium-High | Red apple, caramel, hazelnut | Washed |
 | Jamaica Blue Mountain | Medium | Low-Medium | Mild, clean, sweet, mild floral | Washed |
 
-PNG bridges South American chocolate-and-balance with East African brightness. That is a useful shorthand: if you like Colombian coffees but wish they had more fruit, or enjoy Ethiopian coffees but want more body, PNG often lands exactly in that gap.
+PNG bridges South American chocolate-and-balance with East African brightness. If you like Colombian coffees but wish they had more fruit, or enjoy Ethiopian coffees but want more body, PNG often lands in that gap.
 
 ---
 

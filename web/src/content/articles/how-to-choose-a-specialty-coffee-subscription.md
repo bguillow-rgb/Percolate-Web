@@ -31,7 +31,7 @@ faqs:
 published: true
 ---
 
-Specialty coffee subscriptions have exploded alongside the home-brewing boom. The shift toward brewing at home earlier in the decade has permanently changed how people consume specialty coffee, and roasters increasingly design their offerings with home extraction in mind. But with dozens of subscription services competing for your doorstep, the real question isn't "which one is best?" It's "which one fits how you actually brew and taste?"
+Dozens of specialty coffee subscriptions are competing for your doorstep. The question isn't which one is best. It's which one fits how you actually brew and taste.
 
 ---
 
@@ -41,27 +41,27 @@ A specialty coffee subscription is a recurring delivery of freshly roasted beans
 
 What separates a real specialty subscription from a supermarket bag is traceability and timing. The best services are transparent about roast dates and maintain genuine quality control. When you're paying for specialty coffee, you're not paying for the bean alone.
 
-The freshness window matters more than most people realize. Coffee roasted within 3 to 21 days shows the strongest bloom; the fresher the roast, the more gas remains trapped, and that has a measurable impact on extraction quality. If a subscription can't tell you when your beans were roasted, that's a meaningful gap.
+The freshness window matters. Coffee roasted within 3-21 days shows the strongest bloom; the fresher the roast, the more gas remains trapped, and that has a measurable impact on extraction quality. If a subscription can't tell you when your beans were roasted, that's a meaningful gap.
 
 ---
 
 ## How do I figure out which roast style and origin to subscribe to?
 
-*A question we hear often:* people sign up for a subscription before they've really mapped their own taste preferences, and then feel stuck with bags they're not excited about.
+*A question we hear often:* people sign up for a subscription before they've mapped their own taste preferences, and then feel stuck with bags they're not excited about.
 
-Start by being honest about where you are on the roast spectrum. Light roasts reward brewers who want clarity, brightness, and origin character. Dark roasts deliver the bold, low-acid comfort that many everyday drinkers prefer. Lighter roast profiles now dominate specialty shelves, with the focus having shifted to solubility, balance, and brew-friendliness rather than raw acidity.
+Start by being honest about where you are on the roast spectrum. Light roasts reward brewers who want clarity, brightness, and origin character. Dark roasts deliver bold, low-acid comfort. Lighter roast profiles now dominate specialty shelves, with the focus having shifted to solubility, balance, and brew-friendliness.
 
-Origin style matters just as much. If you've had an Ethiopian washed coffee and loved the tea-like floral notes, you'll likely want a subscription that leans toward East African single origins. If you gravitate toward chocolate and caramel, Colombian and Brazilian lots usually deliver. Processing method shapes the cup dramatically too: a natural-process coffee tastes fruit-forward and winey, while a washed coffee reads clean and crisp. Knowing where your palate lands before subscribing will spare you months of "fine but not exciting" deliveries.
+Origin style matters just as much. If you've had an Ethiopian washed coffee and loved the tea-like floral notes, you'll likely want a subscription that leans toward East African single origins. If you gravitate toward chocolate and caramel, Colombian and Brazilian lots usually deliver. Processing method shapes the cup too: a natural-process coffee tastes fruit-forward and winey, while a washed coffee reads clean and crisp. Knowing where your palate lands before subscribing will spare you months of underwhelming deliveries.
 
-Tools like Percolate's taste profile quiz can speed up this self-knowledge considerably. Log the bags you already own, note what you liked and didn't, and patterns emerge surprisingly fast.
+Tools like Percolate's taste profile quiz can speed up this self-knowledge. Add the bags you already own to your shelf, rate cups and leave notes in the cupping log, and patterns emerge fast.
 
 ---
 
 ## Does my brew method change which subscription I should pick?
 
-Yes, and this is one of the most overlooked filters when choosing a subscription. If you have a home espresso machine, look for espresso subscriptions or roasters who indicate their single origins do well on espresso. If you prefer a Chemex, a roaster's-choice single-origin subscription lets you try new coffees and actually experience those tasting notes.
+Yes, and this is one of the most overlooked filters when choosing a subscription. If you have a home espresso machine, look for espresso subscriptions or roasters who indicate their single origins do well on espresso. If you prefer a Chemex, a roaster's-choice single-origin subscription lets you try new coffees and experience those tasting notes.
 
-Espresso brewing compresses extraction into 25-35 seconds at high pressure, amplifying acidity and sweetness in ways that can make a very light washed coffee taste sharp or sour. Pour-over and French press are far more forgiving across the roast range. They give light roasts room to express fruit and floral notes without the intensity penalty.
+Espresso brewing compresses extraction into 25-35 seconds at high pressure, amplifying acidity and sweetness in ways that can make a very light washed coffee taste sharp or sour. Pour-over and French press are more forgiving across the roast range. They give light roasts room to express fruit and floral notes without the intensity penalty.
 
 ---
 
@@ -75,7 +75,7 @@ Espresso brewing compresses extraction into 25-35 seconds at high pressure, ampl
 | **Rotating Multi-Roaster** | Third-party curator | Coffees from different roasters each cycle | Exploring the broader market |
 | **Fixed Selection** | You | Same coffee, same roaster, repeatedly | Consistency seekers, espresso dialing-in |
 
-Consumers are increasingly selective. Rigid or generic subscriptions see declining retention, while curated, story-driven subscriptions hold their audience. If you're still building your palate, a single-origin tier teaches you the most: each bag isolates variables (country, process, variety) so you can trace what you tasted back to specific decisions made at the farm.
+Rigid or generic subscriptions see declining retention, while curated, story-driven subscriptions hold their audience. If you're still building your palate, a single-origin tier teaches you the most: each bag isolates variables (country, process, variety) so you can trace what you tasted back to specific decisions made at the farm.
 
 ---
 
@@ -83,7 +83,7 @@ Consumers are increasingly selective. Rigid or generic subscriptions see declini
 
 *This one comes up a lot:* freshness claims are easy to make and hard to verify, until the bag arrives and there's no roast date on it.
 
-A trustworthy specialty subscription prints the roast date, not just a "best by" date, on every bag. Most specialty subscription services promise freshness, but few deliver on it with the transparency that specialty enthusiasts actually deserve.
+A trustworthy specialty subscription prints the roast date, not just a "best by" date, on every bag. Most specialty subscription services promise freshness, but few deliver on it with real transparency.
 
 Delivery frequency is the other freshness lever. A 250g bag used at 15g per brew is roughly 16-17 cups, about 10-14 days for a daily brewer. A two-week delivery cadence is often the sweet spot: beans arrive before the previous bag is stale, but not so frequently that you're opening a second bag before the first is gone. Pricing for specialty subscriptions typically ranges from around $10 to $30 per shipment depending on quality, quantity, and shipping, with premium coffees and larger quantities pushing costs higher.
 
@@ -93,25 +93,25 @@ Delivery frequency is the other freshness lever. A 250g bag used at 15g per brew
 
 *Readers frequently ask:* whether loyalty to one roaster or variety across many is the smarter path.
 
-Single-roaster subscriptions build depth. You learn one team's sourcing philosophy, their preferred processing styles, and what their house character feels like. Roasters like Onyx release between 70 and 100 single-origin offerings per year, meaning subscribers can expect something genuinely new every month without leaving that roaster.
+Single-roaster subscriptions build depth. You learn one team's sourcing philosophy, their preferred processing styles, and what their house character feels like. Roasters like Onyx release between 70 and 100 single-origin offerings per year, meaning subscribers can expect something new every month without leaving that roaster.
 
-Multi-roaster subscriptions build breadth. Services like Bean Box deliver freshly roasted specialty coffee from dozens of independent local roasters across the country, giving subscribers access to hundreds of curated coffees. If you're in an early phase of calibrating your taste, figuring out whether you prefer a Kenyan AA to a Colombian Gesha, or a natural Ethiopian to a washed Guatemalan, variety is the better teacher. Once your preferences sharpen, a single roaster whose sourcing aligns with your taste becomes more efficient.
+Multi-roaster subscriptions build breadth. Services like Bean Box deliver freshly roasted specialty coffee from dozens of independent local roasters across the country, giving subscribers access to hundreds of curated coffees. If you're calibrating your taste -- figuring out whether you prefer a Kenyan AA to a Colombian Gesha, or a natural Ethiopian to a washed Guatemalan -- variety is the better teacher. Once your preferences sharpen, a single roaster whose sourcing aligns with your taste becomes more efficient.
 
 ---
 
 ## What flexibility should I insist on before subscribing?
 
-At minimum, a quality specialty subscription should let you pause deliveries (travel happens), skip individual shipments, change bag size, swap roast profile, and cancel without penalty. A good subscription fits your lifestyle, not the other way around. After the first shipment, you should have full flexibility to change your coffee, frequency, or cancel at any time.
+At minimum, a quality specialty subscription should let you pause deliveries, skip individual shipments, change bag size, swap roast profile, and cancel without penalty. A good subscription fits your lifestyle, not the other way around. After the first shipment, you should have full flexibility to change your coffee, frequency, or cancel at any time.
 
-Worth looking for as a bonus: access to small or limited lots that don't appear on the public menu, tasting notes with each bag, and brewing parameters matched to the specific coffee. Some subscriptions also throw in complementary accessories, which is a nice touch but shouldn't be the deciding factor.
+Worth looking for as a bonus: access to small or limited lots that don't appear on the public menu, tasting notes with each bag, and brewing parameters matched to the specific coffee. Some subscriptions also include complementary accessories, which is a nice touch but shouldn't be the deciding factor.
 
 ---
 
 ## How do I actually track what I like across multiple subscription bags?
 
-This is where a dedicated coffee shelf app pays dividends. When you're rotating through two or three new bags a month, it becomes very hard to remember which Burundian natural you loved six weeks ago, or why a particular Colombian lot tasted flat with your usual brew parameters.
+When you're rotating through two or three new bags a month, it becomes hard to remember which Burundian natural you loved six weeks ago, or why a particular Colombian lot tasted flat with your usual brew parameters.
 
-Logging each bag in [Percolate](https://www.percolateapp.com) lets you record the roaster, origin, process, roast date, and your cupping impressions in a structured format. Over time, your logged shelf becomes a map of your own taste. You'll see patterns, maybe that you consistently rate washed East Africans higher than naturals, or that you prefer farms above 1,800m MASL, that make every future subscription decision sharper. The clearest shift in how specialty coffee drinkers engage right now is practical: more people want flavor language they can actually use. A personal log gives you exactly that.
+Logging each bag in [Percolate](https://www.percolateapp.com) lets you record your cupping impressions, how you served it, and the brew method in a structured format. Over time, your logged shelf becomes a map of your own taste. You'll see patterns -- maybe that you consistently rate washed East Africans higher than naturals, or that you prefer farms above 1,800m MASL -- that make every future subscription decision sharper. More specialty coffee drinkers want flavor language they can use. A personal log gives you exactly that.
 
 ---
 
