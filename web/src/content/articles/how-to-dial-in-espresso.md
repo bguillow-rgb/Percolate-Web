@@ -9,7 +9,7 @@ relatedQueries:
   - "espresso dose and yield for beginners"
   - "why does my espresso taste sour or bitter"
   - "how many shots to dial in espresso"
-quickAnswer: "Dialing in espresso means adjusting grind size, dose, and yield until shots taste balanced and pull in roughly 25-30 seconds at a 1:2 ratio (e.g., 18g in, 36g out). Always change one variable at a time, start with grind, and let taste -- not the clock -- be the final judge."
+quickAnswer: "Dialing in espresso means adjusting grind size, dose, and yield until shots taste balanced and pull in roughly 25-30 seconds at a 1:2 ratio (e.g., 18g in, 36g out). Always change one variable at a time, start with grind, and let taste, not the clock, be the final judge."
 publishedAt: "2026-08-01"
 author: "Percolate"
 relatedSlugs:
@@ -24,7 +24,7 @@ faqs:
     a: "Yes. Even the same coffee from the same roaster will behave differently bag to bag, and the roast date changes how the beans degas and extract. Always start fresh with each new bag."
   - q: "Should I adjust grind size or dose first?"
     a: "Grind size first, always. It has the biggest impact on extraction speed and flavor. Lock your dose, hit your target yield, then use grind to dial in shot time and taste."
-  - q: "My shot tastes sour -- what do I change?"
+  - q: "My shot tastes sour, what do I change?"
     a: "A sour shot is almost always under-extracted. Grind finer to slow the water down, extract more soluble compounds, and bring sweetness and balance into the cup."
   - q: "Can I dial in espresso without a kitchen scale?"
     a: "Not reliably. Measuring dose and yield by weight (in grams) is the only way to repeat a successful recipe. A basic espresso scale costs around $20-$40 and is the single highest-return investment in your espresso setup."

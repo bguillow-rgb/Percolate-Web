@@ -96,15 +96,15 @@ This doesn't mean you should abandon your V60. It means channeling prevention ma
 
 Work through this in order. Most channeling is solved by step two or three.
 
-**Step 1 -- Level the bed before you bloom.** After loading grounds, give the brewer a gentle shake or tap to settle the bed flat. A Stockfleth's move (a flat finger drawn across the top of the basket) works well on wide flat-bottom brewers.
+**Step 1. Level the bed before you bloom.** After loading grounds, give the brewer a gentle shake or tap to settle the bed flat. A Stockfleth's move (a flat finger drawn across the top of the basket) works well on wide flat-bottom brewers.
 
-**Step 2 -- Adjust your grind coarser.** If your drawdown consistently finishes faster than expected in one spot, your grind is likely too fine for that brewer. Move one to two steps coarser, keep your dose and ratio constant, and watch whether flow becomes more uniform. Most V60 recipes target roughly 3:00-3:30 for a 15 g dose; times under 2:30 often point to either too coarse a grind or active channeling.
+**Step 2. Adjust your grind coarser.** If your drawdown consistently finishes faster than expected in one spot, your grind is likely too fine for that brewer. Move one to two steps coarser, keep your dose and ratio constant, and watch whether flow becomes more uniform. Most V60 recipes target roughly 3:00-3:30 for a 15 g dose; times under 2:30 often point to either too coarse a grind or active channeling.
 
-**Step 3 -- Pour gently and stay centered.** A gooseneck kettle helps. The narrow spout gives you precise flow control. Start your bloom pour from low height, working in slow, tight circles. Keep subsequent pours centered and slow. Too much aggressive spinning can push water out to the sides and increase bypass rather than prevent it.
+**Step 3. Pour gently and stay centered.** A gooseneck kettle helps. The narrow spout gives you precise flow control. Start your bloom pour from low height, working in slow, tight circles. Keep subsequent pours centered and slow. Too much aggressive spinning can push water out to the sides and increase bypass rather than prevent it.
 
-**Step 4 -- Check your grinder.** Blade grinders produce inconsistent particle sizes and large quantities of fines that migrate and clog the filter. Upgrading to a burr grinder, even an entry-level flat or conical burr model, is the highest-leverage equipment change for reducing channeling. According to specialty coffee industry data, particle size distribution from a burr grinder is typically three to five times more uniform than that of a blade grinder.
+**Step 4. Check your grinder.** Blade grinders produce inconsistent particle sizes and large quantities of fines that migrate and clog the filter. Upgrading to a burr grinder, even an entry-level flat or conical burr model, is the highest-leverage equipment change for reducing channeling. According to specialty coffee industry data, particle size distribution from a burr grinder is typically three to five times more uniform than that of a blade grinder.
 
-**Step 5 -- Consider your filter.** Paper filters generally restrict bypass better than metal mesh filters, which have larger openings. If you're brewing on a metal filter and struggling with channeling, try a paper filter for one session to isolate the variable.
+**Step 5. Consider your filter.** Paper filters generally restrict bypass better than metal mesh filters, which have larger openings. If you're brewing on a metal filter and struggling with channeling, try a paper filter for one session to isolate the variable.
 
 If you log your cups in Percolate, you can add a note and an overall star rating to each entry. That's useful for spotting patterns across different origins and roast levels.
 

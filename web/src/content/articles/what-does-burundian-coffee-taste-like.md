@@ -78,7 +78,7 @@ Kayanza, in Burundi's north, is the origin's most celebrated sub-region. Its hig
 
 Ngozi sits directly south of Kayanza in the northern highland belt. Where Kayanza has the altitude ceiling and the florality that comes with it, Ngozi brings depth: a slightly fuller body, richer stone-fruit sweetness (peach, apricot, plum), and caramel with softer integrated acidity. It's more immediately approachable than Kayanza's bright, floral profile, and one of East Africa's most consistent and under-appreciated washed origins.
 
-## What about the "potato defect" -- should I be worried?
+## What about the "potato defect", should I be worried?
 
 *Readers frequently ask:*
 

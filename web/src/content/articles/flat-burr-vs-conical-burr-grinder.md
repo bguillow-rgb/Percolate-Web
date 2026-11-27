@@ -19,15 +19,15 @@ relatedSlugs:
   - "ethiopian-vs-colombian-coffee"
 faqs:
   - q: "Does burr shape actually change how my coffee tastes?"
-    a: "Yes, measurably. Flat burrs produce tighter particle uniformity, so individual flavor notes -- floral, fruity, bright -- are easier to distinguish in the cup. Conical burrs create a bimodal mix of particle sizes that blends flavors into a rounder, fuller profile with more perceived sweetness and body. The difference is most noticeable in espresso and pour-over."
+    a: "Yes, measurably. Flat burrs produce tighter particle uniformity, so individual flavor notes, floral, fruity, bright, are easier to distinguish in the cup. Conical burrs create a bimodal mix of particle sizes that blends flavors into a rounder, fuller profile with more perceived sweetness and body. The difference is most noticeable in espresso and pour-over."
   - q: "Are flat burr grinders always louder than conical ones?"
-    a: "Generally yes. Flat burrs spin at roughly 1,400-1,800 RPM in home models, producing 75-82 dB, while conical burrs run at 400-600 RPM and measure closer to 70-75 dB at one meter. That said, motor quality and sound-dampening enclosures affect noise more than burr shape alone -- a well-engineered flat burr grinder can be quieter than a cheap conical."
+    a: "Generally yes. Flat burrs spin at roughly 1,400-1,800 RPM in home models, producing 75-82 dB, while conical burrs run at 400-600 RPM and measure closer to 70-75 dB at one meter. That said, motor quality and sound-dampening enclosures affect noise more than burr shape alone, a well-engineered flat burr grinder can be quieter than a cheap conical."
   - q: "Which burr type is better for single-origin light roasts?"
     a: "Flat burrs are generally preferred for light roasts and single-origin coffees because their unimodal grind distribution highlights nuance and origin character. Conical clarity suits darker roasts and milk-based drinks where a fuller, blended flavor profile holds up better."
   - q: "Do conical burrs really retain less coffee than flat burrs?"
-    a: "Typically yes. Conical grinders retain roughly 0.3-0.8 g in the grinding chamber, while flat burr grinders retain 0.8-2.0 g due to their horizontal chamber design and static buildup from higher RPM. If you single-dose expensive beans, lower retention matters -- though a bellows or purge dose solves most of the flat burr retention problem."
+    a: "Typically yes. Conical grinders retain roughly 0.3-0.8 g in the grinding chamber, while flat burr grinders retain 0.8-2.0 g due to their horizontal chamber design and static buildup from higher RPM. If you single-dose expensive beans, lower retention matters, though a bellows or purge dose solves most of the flat burr retention problem."
   - q: "Can I use a conical burr grinder for espresso?"
-    a: "Absolutely. Many celebrated espresso grinders -- including the Niche Zero -- use conical burrs. The bimodal grind produces rich crema and a traditional espresso body. Flat burrs offer more shot-to-shot consistency thanks to tighter particle uniformity, which can make dialing in slightly easier, but a quality conical pulls excellent espresso."
+    a: "Absolutely. Many celebrated espresso grinders, including the Niche Zero, use conical burrs. The bimodal grind produces rich crema and a traditional espresso body. Flat burrs offer more shot-to-shot consistency thanks to tighter particle uniformity, which can make dialing in slightly easier, but a quality conical pulls excellent espresso."
 published: true
 ---
 
@@ -35,7 +35,7 @@ If you've already upgraded from a blade grinder to a burr grinder (see our [burr
 
 ---
 
-## Wait -- how is a flat burr even different from a conical one?
+## Wait, how is a flat burr even different from a conical one?
 
 Inside every burr grinder are two abrasive surfaces with a fixed gap between them. Beans feed in, get crushed to a consistent size, and exit.
 
@@ -51,7 +51,7 @@ That mechanical difference shapes everything downstream: particle distribution, 
 
 *A question we hear often:* does grinder geometry affect taste, or is it just spec-sheet noise?
 
-It affects taste, and the mechanism is particle size distribution. When you brew coffee, finer particles extract faster than coarser ones. Flat burrs produce a unimodal grind -- particles close to uniform in size, extracting at roughly the same rate -- which gives you a cleaner, more defined cup where individual flavor notes are easier to pick out.
+It affects taste, and the mechanism is particle size distribution. When you brew coffee, finer particles extract faster than coarser ones. Flat burrs produce a unimodal grind, particles close to uniform in size, extracting at roughly the same rate, which gives you a cleaner, more defined cup where individual flavor notes are easier to pick out.
 
 Conical burrs tend to produce 15%-20% more micro-fines. Those fines create a denser, more textured body in espresso, contributing to richer crema. If you prefer a traditional, chocolatey profile with real mouthfeel, that bimodal mix works in your favor.
 
@@ -67,17 +67,17 @@ The speed gap is substantial. Flat burr grinders typically spin at 1,400-1,800 R
 
 Conical burrs produce a low-frequency grinding sound around 70-75 dB measured one meter away. Flat burrs at higher RPM land at 75-82 dB with more high-frequency content, which is noticeable in an open-plan home.
 
-Excessive heat can drive off volatile aromatics before brewing, but most home grinders finish a dose in seconds, so heat exposure is brief. Grinding large batches back to back is where it becomes relevant; for single doses, the impact is minimal. Premium flat burr models address this with low-RPM motors (400-600 RPM), active cooling fans, or larger burr diameters that reduce RPM requirements -- though those solutions add cost.
+Excessive heat can drive off volatile aromatics before brewing, but most home grinders finish a dose in seconds, so heat exposure is brief. Grinding large batches back to back is where it becomes relevant; for single doses, the impact is minimal. Premium flat burr models address this with low-RPM motors (400-600 RPM), active cooling fans, or larger burr diameters that reduce RPM requirements, though those solutions add cost.
 
 ---
 
-## What about grind retention -- does it matter for my workflow?
+## What about grind retention, does it matter for my workflow?
 
 *Readers frequently ask:* "How much coffee actually stays behind in the grinder, and should I care?"
 
 Retention is the stale grounds left in the grinding chamber after each dose. Conical grinders retain roughly 0.3-0.8 g; yesterday's coffee mixes with today's unless you purge between doses. Flat burr grinders retain 0.8-2.0 g due to their horizontal chamber design and static buildup from higher RPM, so single-dosing workflows require a bellows or a purge dose to clear things out.
 
-For most home brewers running a hopper with the same bag day after day, retention is a minor concern. The retained grounds get pushed out when you grind the next dose. Where it matters is when you're rotating between multiple bags -- exactly the kind of multi-bean shelf that Percolate is built around. If you're regularly switching between a washed Ethiopian and a natural Brazilian, lower retention (plus a quick purge dose) keeps your tasting notes honest.
+For most home brewers running a hopper with the same bag day after day, retention is a minor concern. The retained grounds get pushed out when you grind the next dose. Where it matters is when you're rotating between multiple bags, exactly the kind of multi-bean shelf that Percolate is built around. If you're regularly switching between a washed Ethiopian and a natural Brazilian, lower retention (plus a quick purge dose) keeps your tasting notes honest.
 
 Higher RPM generates more static electricity, which causes grinds to cling to the burrs and raises retention. Manufacturers have started designing around this in recent years, so it's less of a given than it used to be.
 
@@ -104,9 +104,9 @@ Espresso is where this debate gets loudest.
 
 For espresso, where extraction happens quickly under pressure, tighter particle uniformity makes dialing in easier and improves consistency shot to shot. For home espresso enthusiasts willing to spend $500 or more, flat burrs deliver measurably better results in precision and repeatability.
 
-The conical case is strong, though. Many of the most beloved home espresso grinders -- including the Niche Zero -- run conical burrs. The fines restrict water flow, creating texture and body; if you love a traditional, chocolatey espresso with thick crema, that bimodal profile works in your favor. Both burr types pull excellent espresso at their respective price points. What flat burrs give you is more shot-to-shot predictability, which matters more when you're dialing in a new bag than when you've already locked in your recipe.
+The conical case is strong, though. Many of the most beloved home espresso grinders, including the Niche Zero, run conical burrs. The fines restrict water flow, creating texture and body; if you love a traditional, chocolatey espresso with thick crema, that bimodal profile works in your favor. Both burr types pull excellent espresso at their respective price points. What flat burrs give you is more shot-to-shot predictability, which matters more when you're dialing in a new bag than when you've already locked in your recipe.
 
-If you regularly log your espresso parameters -- dose, yield, time, tasting impressions -- Percolate's cupping log lets you rate each cup, add a note and record the brew method, making it easy to spot when your tasting impressions are improving or drifting from your target flavor.
+If you regularly log your espresso parameters, dose, yield, time, tasting impressions. Percolate's cupping log lets you rate each cup, add a note and record the brew method, making it easy to spot when your tasting impressions are improving or drifting from your target flavor.
 
 ---
 
@@ -114,7 +114,7 @@ If you regularly log your espresso parameters -- dose, yield, time, tasting impr
 
 *Readers frequently ask:* whether any of this matters once you move away from espresso.
 
-At filter brewing's longer contact times and lower pressure, the bimodal particle mix from a conical burr doesn't cause the same dialing-in sensitivity it can with espresso. A quality conical handles V60, Chemex, and Kalita Wave well -- and at a lower noise level, which matters at 6 a.m.
+At filter brewing's longer contact times and lower pressure, the bimodal particle mix from a conical burr doesn't cause the same dialing-in sensitivity it can with espresso. A quality conical handles V60, Chemex, and Kalita Wave well, and at a lower noise level, which matters at 6 a.m.
 
 Flat burrs tend to produce a cleaner, clearer cup, most likely because tighter grind consistency leaves fewer fines to muddy the brew. If you buy light roasts for their floral and fruit-forward brightness, flat burr clarity rewards that investment more than a conical will.
 
@@ -126,25 +126,25 @@ Match the burr type to your priorities.
 
 For manual brewing methods, versatile daily use, quieter operation, and better value at entry price points, a conical burr grinder is the stronger default. If you pull espresso, chase clarity in light roasts, and are willing to spend more for a flat burr model with proper heat management, the investment pays off in cup quality and consistency.
 
-A note on long-term costs: burr wear shows as slower grinding, a coarser grind at the same setting, and less aromatic retention. Replacing burrs costs $50-150 depending on size and material -- factor that in when two grinders look similarly priced at the point of purchase.
+A note on long-term costs: burr wear shows as slower grinding, a coarser grind at the same setting, and less aromatic retention. Replacing burrs costs $50-150 depending on size and material, factor that in when two grinders look similarly priced at the point of purchase.
 
-A practical entry-level path: conical grinders in the $150-300 range -- such as the Baratza Encore ESP or Eureka Mignon Notte -- deliver acceptable espresso quality while covering every filter method competently. Step up to a flat burr model when you want more extraction precision and you're already tracking your brews closely enough to use it.
+A practical entry-level path: conical grinders in the $150-300 range, such as the Baratza Encore ESP or Eureka Mignon Notte, deliver acceptable espresso quality while covering every filter method competently. Step up to a flat burr model when you want more extraction precision and you're already tracking your brews closely enough to use it.
 
 ---
 
 ## FAQs
 
 **Does burr shape actually change how my coffee tastes?**
-Yes, measurably. Flat burrs produce tighter particle uniformity, so individual flavor notes -- floral, fruity, bright -- are easier to distinguish in the cup. Conical burrs create a bimodal mix of particle sizes that blends flavors into a rounder, fuller profile with more perceived sweetness and body. The difference is most noticeable in espresso and pour-over.
+Yes, measurably. Flat burrs produce tighter particle uniformity, so individual flavor notes, floral, fruity, bright, are easier to distinguish in the cup. Conical burrs create a bimodal mix of particle sizes that blends flavors into a rounder, fuller profile with more perceived sweetness and body. The difference is most noticeable in espresso and pour-over.
 
 **Are flat burr grinders always louder than conical ones?**
-Generally yes. Flat burrs spin at roughly 1,400-1,800 RPM in home models, producing 75-82 dB, while conical burrs run at 400-600 RPM and measure closer to 70-75 dB at one meter. Motor quality and sound-dampening enclosures affect noise more than burr shape alone -- a well-engineered flat burr grinder can be quieter than a cheap conical.
+Generally yes. Flat burrs spin at roughly 1,400-1,800 RPM in home models, producing 75-82 dB, while conical burrs run at 400-600 RPM and measure closer to 70-75 dB at one meter. Motor quality and sound-dampening enclosures affect noise more than burr shape alone, a well-engineered flat burr grinder can be quieter than a cheap conical.
 
 **Which burr type is better for single-origin light roasts?**
 Flat burrs are generally preferred for light roasts and single-origin coffees because their unimodal grind distribution highlights nuance and origin character. Conicals suit darker roasts and milk-based drinks where a fuller, blended flavor profile holds up better.
 
 **Do conical burrs really retain less coffee than flat burrs?**
-Typically yes. Conical grinders retain roughly 0.3-0.8 g in the grinding chamber, while flat burr grinders retain 0.8-2.0 g due to horizontal chamber design and static buildup. If you single-dose expensive beans, lower retention matters -- though a bellows or purge dose solves most flat burr retention problems.
+Typically yes. Conical grinders retain roughly 0.3-0.8 g in the grinding chamber, while flat burr grinders retain 0.8-2.0 g due to horizontal chamber design and static buildup. If you single-dose expensive beans, lower retention matters, though a bellows or purge dose solves most flat burr retention problems.
 
 **Can I use a conical burr grinder for espresso?**
-Absolutely. Many celebrated espresso grinders use conical burrs. The bimodal grind produces rich crema and a traditional espresso body. Flat burrs offer more shot-to-shot consistency thanks to tighter particle uniformity, which can make dialing in slightly easier -- but a quality conical pulls excellent espresso.
+Absolutely. Many celebrated espresso grinders use conical burrs. The bimodal grind produces rich crema and a traditional espresso body. Flat burrs offer more shot-to-shot consistency thanks to tighter particle uniformity, which can make dialing in slightly easier, but a quality conical pulls excellent espresso.

@@ -89,10 +89,10 @@ Low acid coffee has the same caffeine content as regular coffee. Acidity and caf
 
 Low-acid friendly regions to prioritize on your shelf:
 
-- **Brazil** -- The world's largest producer grows predominantly low-altitude beans that are naturally mild in acidity. Expect chocolate, nuts, and caramel rather than citrus brightness. One of the easiest daily drivers for sensitive drinkers.
-- **Sumatra (Indonesia)** -- Wet-hulled processing and low elevation create an earthy, full-bodied cup with very low perceived acidity. Strong, distinctive character.
-- **Peru** -- Grown at moderate altitude with gentle organic acid profiles. Softer than East African coffees, with a clean, mild sweetness.
-- **Nicaragua** -- Tends toward a balanced, medium-acid cup compared to higher-grown neighbors. Check out our [Nicaraguan coffee flavor guide](/what-does-nicaraguan-coffee-taste-like) for specifics.
+- **Brazil**. The world's largest producer grows predominantly low-altitude beans that are naturally mild in acidity. Expect chocolate, nuts, and caramel rather than citrus brightness. One of the easiest daily drivers for sensitive drinkers.
+- **Sumatra (Indonesia)**. Wet-hulled processing and low elevation create an earthy, full-bodied cup with very low perceived acidity. Strong, distinctive character.
+- **Peru**. Grown at moderate altitude with gentle organic acid profiles. Softer than East African coffees, with a clean, mild sweetness.
+- **Nicaragua**. Tends toward a balanced, medium-acid cup compared to higher-grown neighbors. Check out our [Nicaraguan coffee flavor guide](/what-does-nicaraguan-coffee-taste-like) for specifics.
 
 Origins to approach more carefully if you're acid-sensitive: Kenya (known for its vivid blackcurrant acidity), Ethiopia washed (bright citrus and floral), and high-grown Guatemala or Costa Rica.
 
@@ -106,7 +106,7 @@ For hot brewing, a few tweaks reduce acidity without requiring a different bag. 
 
 Drink your coffee fresh. Reheated or heat-plate coffee accumulates quinic acid as the brew sits, making older coffee harsher on the stomach regardless of origin.
 
-## What about additives -- salt, baking soda, eggshells?
+## What about additives, salt, baking soda, eggshells?
 
 Some brands and folk remedies add alkaline substances to buffer coffee's pH. Adding baking soda or calcium carbonate temporarily buffers acidity but doesn't remove acid compounds from the coffee. A small pinch of salt (around 1/4 tsp per litre of brew water) suppresses bitter and sour perception, which can make the cup feel smoother without pushing the pH into alkaline territory. Our [guide on salty coffee](/why-does-coffee-taste-salty) covers how sodium interacts with your taste receptors in depth. It's a legitimate technique, though not a substitute for starting with the right bean.
 

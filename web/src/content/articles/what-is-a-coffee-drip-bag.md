@@ -85,7 +85,7 @@ Each drip bag typically holds 11-13 g of ground coffee, which at a standard 1:13
 | Brew ratio control | Limited (water volume varies) | Precise |
 | Portability | Excellent | Poor |
 | Cup quality ceiling | Good to very good | Very good to exceptional |
-| Cleanup | Zero -- compost the bag | Rinsing and drying required |
+| Cleanup | Zero, compost the bag | Rinsing and drying required |
 
 A drip bag will not outperform freshly ground whole beans brewed on well-dialed gear. Grinding fresh is one of the biggest levers in specialty coffee, and a drip bag surrenders that lever to the roaster. But the gap is smaller than most people expect when the roaster seals the bag promptly and the grind is calibrated well. For travel, the office, hotel rooms, or gifting, the quality-to-effort ratio is hard to beat.
 

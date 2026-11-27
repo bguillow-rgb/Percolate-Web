@@ -21,17 +21,17 @@ faqs:
   - q: "How much water should I use for the coffee bloom?"
     a: "Use 2-3 times the weight of your dry coffee. For 15 g of coffee, pour 30-45 g of bloom water. Enough to fully saturate every ground without flooding the bed."
   - q: "How long should I let my coffee bloom?"
-    a: "30-45 seconds covers most situations. Very fresh beans (within 1-2 weeks of roast) may need closer to 45 seconds; older beans or dark roasts are usually ready in 30. Let the visual cues -- slowing bubbles, a settling bed -- guide you more than the clock."
+    a: "30-45 seconds covers most situations. Very fresh beans (within 1-2 weeks of roast) may need closer to 45 seconds; older beans or dark roasts are usually ready in 30. Let the visual cues, slowing bubbles, a settling bed, guide you more than the clock."
   - q: "Should I stir, swirl, or leave the bloom alone?"
-    a: "All three work. A gentle swirl after pouring evens out saturation without pushing fines into the filter. Stirring is more aggressive and boosts extraction; leaving it alone keeps things simple. Choose based on how even your pour is -- a good spiral pour often needs no agitation at all."
+    a: "All three work. A gentle swirl after pouring evens out saturation without pushing fines into the filter. Stirring is more aggressive and boosts extraction; leaving it alone keeps things simple. Choose based on how even your pour is, a good spiral pour often needs no agitation at all."
   - q: "Does the coffee bloom matter for French press and AeroPress?"
     a: "Yes, though the effect is less dramatic than in pour over. For French press, add enough hot water to just saturate the grounds, wait 30 seconds, then add the rest. For AeroPress, add water to cover the grounds and wait 30 seconds before completing your recipe."
-  - q: "What if my coffee isn't blooming much -- is it stale?"
+  - q: "What if my coffee isn't blooming much, is it stale?"
     a: "Not necessarily. Light roasts and dense beans always show a subtler bloom than dark roasts, even when perfectly fresh. A weak dome on a light roast simply reflects its denser cell structure. A flat bloom combined with a dull, papery taste is a stronger sign of staleness."
 published: true
 ---
 
-If you already understand *why* the bloom exists -- the CO2 release, the extraction physics -- this guide focuses on the practical decisions you make every morning: how much water to pour, how long to wait, whether to touch the grounds at all, and how to adjust for the specific beans in your grinder. All of that lives in a 30-to-45-second window that shapes the entire cup.
+If you already understand *why* the bloom exists, the CO2 release, the extraction physics, this guide focuses on the practical decisions you make every morning: how much water to pour, how long to wait, whether to touch the grounds at all, and how to adjust for the specific beans in your grinder. All of that lives in a 30-to-45-second window that shapes the entire cup.
 
 ## What's the actual difference between blooming and just starting the pour?
 
@@ -39,7 +39,7 @@ If you already understand *why* the bloom exists -- the CO2 release, the extract
 
 The short pre-wet phase vents carbon dioxide generated during roasting. If that CO2 escapes only after the main pour begins, it can disrupt flow paths, causing channeling and uneven extraction. Grounds on one side of the bed may be over-extracted while dry pockets on the other side are barely touched.
 
-CO2 is hydrophobic -- it resists water moving through the grounds to extract the solubles that make up your cup. The bloom opens the grounds and lets that gas vent first. Letting it vent before the main pour lets water fully penetrate the bed, which makes extraction more balanced.
+CO2 is hydrophobic, it resists water moving through the grounds to extract the solubles that make up your cup. The bloom opens the grounds and lets that gas vent first. Letting it vent before the main pour lets water fully penetrate the bed, which makes extraction more balanced.
 
 ## How much water do I actually pour for the bloom?
 
@@ -51,7 +51,7 @@ The most common ratio is 2:1 water to coffee, though some baristas and competito
 
 One informal experiment found that a brew using 2x the dose tasted best, with 3x coming in a close second. The practical gap between 2:1 and 3:1 is small. The gap between blooming at all and skipping it is not.
 
-## How long should I actually wait -- and how do I know when it's done?
+## How long should I actually wait, and how do I know when it's done?
 
 *This one comes up a lot:* the 30-second rule is a starting point, not a law.
 
@@ -77,11 +77,11 @@ More national and World Brewers Cup Championship competitors are moving away fro
 
 Yes.
 
-Darker roasts bloom more dramatically. Longer roasting breaks down more of the bean's cell structure, making it more porous and faster to release gas. Lighter roasts are denser -- their bloom is subtler, but that doesn't mean the coffee is stale. It reflects the bean's density.
+Darker roasts bloom more dramatically. Longer roasting breaks down more of the bean's cell structure, making it more porous and faster to release gas. Lighter roasts are denser, their bloom is subtler, but that doesn't mean the coffee is stale. It reflects the bean's density.
 
 Dark roasts have a more fragile structure and release gas quickly, so they often need a shorter bloom. Light roasts vent more slowly and usually benefit from the full 45 seconds to fully wet and degas.
 
-Water temperature is worth adjusting too. Go a touch hotter for light roasts; slightly cooler for dark roasts -- around 88-92 degrees C / 190-198 degrees F -- to avoid harshness. Bloom doesn't exist in isolation from those variables, which is worth keeping in mind alongside the [coffee roast levels guide](/coffee-roast-levels-explained) and the [brew water temperature guide](/brew-water-temperature-guide).
+Water temperature is worth adjusting too. Go a touch hotter for light roasts; slightly cooler for dark roasts, around 88-92 degrees C / 190-198 degrees F, to avoid harshness. Bloom doesn't exist in isolation from those variables, which is worth keeping in mind alongside the [coffee roast levels guide](/coffee-roast-levels-explained) and the [brew water temperature guide](/brew-water-temperature-guide).
 
 ## Bloom timing and technique by brew method
 
@@ -97,21 +97,21 @@ Not every method treats the bloom the same way.
 
 Pour over and Chemex benefit the most because the brewer relies entirely on your pour to control water distribution. French press and AeroPress can still benefit, just with less dramatic results.
 
-Many commercial brewers and some high-end consumer machines offer a "pre-wet" setting. Rather than expressing bloom water as a ratio, these machines use a "pre-wet percentage." If your machine has this feature, use it -- it's doing the same job.
+Many commercial brewers and some high-end consumer machines offer a "pre-wet" setting. Rather than expressing bloom water as a ratio, these machines use a "pre-wet percentage." If your machine has this feature, use it, it's doing the same job.
 
 ## How does bean freshness change what I should do?
 
 Freshly roasted beans retain more CO2 and usually swell and bubble more. Older beans or pre-ground coffee have already vented some gas and won't dome as much.
 
-Coffee roasted within 1-2 weeks may benefit from closer to 45 seconds as more gas escapes. Older coffee, 3-4 weeks post-roast, is usually ready in 30. Darker roasts often bloom faster regardless of age -- watch the visual cues rather than the clock.
+Coffee roasted within 1-2 weeks may benefit from closer to 45 seconds as more gas escapes. Older coffee, 3-4 weeks post-roast, is usually ready in 30. Darker roasts often bloom faster regardless of age, watch the visual cues rather than the clock.
 
-Right after roasting, beans release CO2 for weeks. For the best bloom and flavor, brew between day 3 and day 21 post-roast. Before day 3, there's so much CO2 that the bloom can be turbulent and extraction unpredictable. After day 21, the bloom becomes quieter and the window for peak flavor starts to narrow -- though the coffee is still drinkable for longer.
+Right after roasting, beans release CO2 for weeks. For the best bloom and flavor, brew between day 3 and day 21 post-roast. Before day 3, there's so much CO2 that the bloom can be turbulent and extraction unpredictable. After day 21, the bloom becomes quieter and the window for peak flavor starts to narrow, though the coffee is still drinkable for longer.
 
 If you're tracking roast dates across multiple bags, <a href="https://www.percolateapp.com">Percolate's coffee shelf</a> shows each owned bag's freshness state (Fresh, Peak, or Fading) worked out from its roast date when the app knows it, so you can see where a coffee sits in its freshness window before you reach for the kettle.
 
-## What does a healthy bloom look like -- and what are the warning signs?
+## What does a healthy bloom look like, and what are the warning signs?
 
-You'll know your coffee is blooming when you see a foaming and bubbling action on the surface. The grounds dome upward as CO2 pushes out from the interior. The dome slowly relaxes and the bubbling slows -- that's your cue to proceed.
+You'll know your coffee is blooming when you see a foaming and bubbling action on the surface. The grounds dome upward as CO2 pushes out from the interior. The dome slowly relaxes and the bubbling slows, that's your cue to proceed.
 
 Once bubbling slows and the grounds begin to flatten slightly, start your main pour. The bed should look even and fully saturated.
 
@@ -129,13 +129,13 @@ Warning signs to watch for:
 Use 2-3 times the weight of your dry coffee. For 15 g of coffee, pour 30-45 g of bloom water. Enough to fully saturate every ground without flooding the bed.
 
 **How long should I let my coffee bloom?**
-30-45 seconds covers most situations. Very fresh beans (within 1-2 weeks of roast) may need closer to 45 seconds; older beans or dark roasts are usually ready in 30. Let the visual cues -- slowing bubbles, a settling bed -- guide you more than the clock.
+30-45 seconds covers most situations. Very fresh beans (within 1-2 weeks of roast) may need closer to 45 seconds; older beans or dark roasts are usually ready in 30. Let the visual cues, slowing bubbles, a settling bed, guide you more than the clock.
 
 **Should I stir, swirl, or leave the bloom alone?**
-All three work. A gentle swirl after pouring evens out saturation without pushing fines into the filter. Stirring is more aggressive and boosts extraction; leaving it alone keeps things simple. Choose based on how even your pour is -- a good spiral pour often needs no agitation at all.
+All three work. A gentle swirl after pouring evens out saturation without pushing fines into the filter. Stirring is more aggressive and boosts extraction; leaving it alone keeps things simple. Choose based on how even your pour is, a good spiral pour often needs no agitation at all.
 
 **Does the coffee bloom matter for French press and AeroPress?**
 Yes, though the effect is less dramatic than in pour over. For French press, add enough hot water to just saturate the grounds, wait 30 seconds, then add the rest. For AeroPress, add water to cover the grounds and wait 30 seconds before completing your recipe.
 
-**What if my coffee isn't blooming much -- is it stale?**
+**What if my coffee isn't blooming much, is it stale?**
 Not necessarily. Light roasts and dense beans always show a subtler bloom than dark roasts, even when perfectly fresh. A weak dome on a light roast simply reflects its denser cell structure. A flat bloom combined with a dull, papery taste is a stronger sign of staleness.

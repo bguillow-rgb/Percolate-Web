@@ -92,7 +92,7 @@ Basket shape is a real variable, but it's a preference lever, not a quality hier
 
 If you log your cups in an app like [Percolate](https://www.percolateapp.com), noting the brew method alongside your tasting log entries makes it easy to spot patterns in what you enjoy across multiple bags. That's the fastest way to figure out whether you're naturally a cone person or a flat bottom person.
 
-## What about pour technique -- does that override basket shape?
+## What about pour technique, does that override basket shape?
 
 To a degree. Pouring technique on a cone brewer has an outsized effect because the single exit point makes the bed sensitive to where water hits and how aggressively it flows. With a flat-bottomed basket, water hits the center, spreads out radially, and exits through holes in the middle. That flow pattern differs from a semi-conical shape where water hits the center but doesn't spread as much radially.
 

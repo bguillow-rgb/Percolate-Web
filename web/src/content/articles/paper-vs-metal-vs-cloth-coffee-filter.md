@@ -33,7 +33,7 @@ published: true
 
 Your coffee filter is doing more work than you think. Most home brewers pick one and never revisit it, but the filter is the last gatekeeper before your cup, deciding which compounds make it through. Change the filter and you change the coffee, even with the exact same beans, grind, and water.
 
-## "Wait -- my filter actually changes how the coffee tastes?"
+## "Wait, my filter actually changes how the coffee tastes?"
 
 *A question we hear often:* yes, and more than most people expect.
 
@@ -43,7 +43,7 @@ The two main things your filter is deciding about are coffee oils (primarily a c
 
 ## What does a paper coffee filter actually do to my brew?
 
-Paper filters trap coffee oils and fine particles as the brewed coffee passes through, producing a clean, clear cup with light body, bright acidity, and no sediment. This is why paper is the default for pour-over methods like the V60 and Chemex -- those brewers are built to showcase a coffee's origin character, and oil-free clarity is the tool for that job.
+Paper filters trap coffee oils and fine particles as the brewed coffee passes through, producing a clean, clear cup with light body, bright acidity, and no sediment. This is why paper is the default for pour-over methods like the V60 and Chemex, those brewers are built to showcase a coffee's origin character, and oil-free clarity is the tool for that job.
 
 If you're brewing a washed Ethiopian Yirgacheffe or a Kenyan AA and you want every floral and citrus note to come through clearly, paper is doing active work on your behalf.
 
@@ -57,7 +57,7 @@ There's also a health dimension. Paper absorbs the oils that carry cafestol, a c
 
 *This one comes up a lot:* specialty drinkers discover reusable metal filters and wonder if they're compromising quality or finding something new. It depends entirely on what you want from the cup.
 
-Metal filters are stainless steel or fine metal mesh, built to last for years. The flavor profile is bold and full-bodied, close to French press. You'll notice more mouthfeel and a slightly heavier finish. Sometimes a thin layer of micro-ground sediment settles at the bottom of your mug -- harmless and flavor-packed, though you don't have to drink it if the texture bothers you.
+Metal filters are stainless steel or fine metal mesh, built to last for years. The flavor profile is bold and full-bodied, close to French press. You'll notice more mouthfeel and a slightly heavier finish. Sometimes a thin layer of micro-ground sediment settles at the bottom of your mug, harmless and flavor-packed, though you don't have to drink it if the texture bothers you.
 
 The oils that paper removes also carry a lot of aromatic intensity and perceived sweetness, so metal-filtered coffee can taste richer and more syrupy on the back palate. Those qualities suit medium-to-dark roasts and chocolatey or earthy origins like Brazilian naturals or Indonesian Sumatra. Metal underperforms with very delicate light roasts: paper lets brightness and acidity stand out clearly, while metal softens those tones into something rounder. That rounding can blur exactly what you paid for in a high-scoring single origin.
 
@@ -65,7 +65,7 @@ Maintenance matters here. Trapped oils turn rancid and taint the next brew, so a
 
 ---
 
-## What about cloth filters -- are they worth the effort?
+## What about cloth filters, are they worth the effort?
 
 *Readers frequently ask:* cloth filters are less common in North America, but they have a loyal following for a specific reason.
 
@@ -79,7 +79,7 @@ The trade-off is upkeep. After each use, the filter needs a thorough rinse to re
 
 | Property | Paper | Metal | Cloth |
 |---|---|---|---|
-| **Cup clarity** | High -- bright and clean | Lower -- heavier, oilier | Medium -- clean but silky |
+| **Cup clarity** | High, bright and clean | Lower, heavier, oilier | Medium, clean but silky |
 | **Body** | Light | Full | Medium-full |
 | **Sediment** | None | Some micro-fines | None |
 | **Cafestol in cup** | Minimal (paper absorbs it) | High (oils pass through) | Medium |
@@ -94,9 +94,9 @@ The trade-off is upkeep. After each use, the filter needs a thorough rinse to re
 
 *A question we hear often:* yes, and this is where it gets useful for home shelves. Your filter choice and your bean choice are linked variables.
 
-Paper suits lightly roasted beans with fruity or floral character. If you keep a shelf of single-origin light roasts -- Ethiopian naturals, Kenyan washed, Guatemalan washed -- paper lets that origin character come through clearly. Logging your cups in Percolate's cupping log is a good way to track how the same bag tastes across filter types; the contrast between a paper and metal brew on the same bean is worth recording.
+Paper suits lightly roasted beans with fruity or floral character. If you keep a shelf of single-origin light roasts. Ethiopian naturals, Kenyan washed, Guatemalan washed, paper lets that origin character come through clearly. Logging your cups in Percolate's cupping log is a good way to track how the same bag tastes across filter types; the contrast between a paper and metal brew on the same bean is worth recording.
 
-Darker roasts tend to be fuller-bodied, lower in acid, and earthier or chocolate-forward -- think some Brazilian, Sumatran, or blend components. Those are also the roasts that benefit most from metal filtration, since the extra oil and body complement the roast's natural profile rather than amplifying thinness or astringency.
+Darker roasts tend to be fuller-bodied, lower in acid, and earthier or chocolate-forward, think some Brazilian, Sumatran, or blend components. Those are also the roasts that benefit most from metal filtration, since the extra oil and body complement the roast's natural profile rather than amplifying thinness or astringency.
 
 For drinkers who rotate frequently between origins and roast levels, having both a paper and a metal filter option at home gives you more tuning range without changing any other variable. It's a small investment that expands what your brewer can do.
 
@@ -104,14 +104,14 @@ For drinkers who rotate frequently between origins and roast levels, having both
 
 ## Does rinsing a paper filter remove the papery taste completely?
 
-Yes -- a proper rinse handles it. Bleached (white) filters produce a cleaner cup with less paper flavor to begin with; unbleached brown filters have a slightly more papery taste out of the box. Most specialty cafes use white; home users vary by preference. Either way, a pre-brew rinse with hot water through the seated filter, with the rinse water discarded before you add grounds, takes care of most of the issue. Specialty-focused brewers consider this step non-negotiable. There are currently 32 models of automatic drip coffee makers certified by the Specialty Coffee Association for meeting "Golden Cup" standards for temperature, brewing time, and extraction quality -- and every protocol for those machines still recommends rinsing when using paper.
+Yes, a proper rinse handles it. Bleached (white) filters produce a cleaner cup with less paper flavor to begin with; unbleached brown filters have a slightly more papery taste out of the box. Most specialty cafes use white; home users vary by preference. Either way, a pre-brew rinse with hot water through the seated filter, with the rinse water discarded before you add grounds, takes care of most of the issue. Specialty-focused brewers consider this step non-negotiable. There are currently 32 models of automatic drip coffee makers certified by the Specialty Coffee Association for meeting "Golden Cup" standards for temperature, brewing time, and extraction quality, and every protocol for those machines still recommends rinsing when using paper.
 
 ---
 
 ## FAQs
 
 **Does changing my coffee filter really make a noticeable taste difference?**
-Yes -- dramatically so. Switching from paper to metal on the same beans and grind can shift the cup from light and crisp to heavy and oil-rich. The filter controls which compounds reach your cup, so it functions as a flavor dial between clarity and body.
+Yes, dramatically so. Switching from paper to metal on the same beans and grind can shift the cup from light and crisp to heavy and oil-rich. The filter controls which compounds reach your cup, so it functions as a flavor dial between clarity and body.
 
 **What is cafestol and should I be worried about it?**
 Cafestol is a fat-soluble diterpene in coffee oil. Research shows it can raise LDL cholesterol with sustained high intake of unfiltered coffee. Paper filters trap it almost entirely; metal filters let it through. If cholesterol is a health concern, paper is the lower-risk daily choice.
@@ -120,7 +120,7 @@ Cafestol is a fat-soluble diterpene in coffee oil. Research shows it can raise L
 Yes, reusable metal filters exist for the V60, Chemex, and other drippers. Expect a noticeably fuller body and slight sediment at the bottom of your cup. They suit medium-to-dark roasts better than delicate light roasts, where paper's clarity tends to shine more.
 
 **Do I need to rinse my filter before brewing?**
-Always rinse paper filters with hot water before adding coffee -- it removes papery taste and pre-heats the brewer. Cloth filters also benefit from a hot rinse. Metal filters don't need rinsing before each brew, but do require thorough cleaning after each use to prevent rancid oil buildup.
+Always rinse paper filters with hot water before adding coffee, it removes papery taste and pre-heats the brewer. Cloth filters also benefit from a hot rinse. Metal filters don't need rinsing before each brew, but do require thorough cleaning after each use to prevent rancid oil buildup.
 
 **Which filter is best for a light-roast single origin?**
 Paper is generally the right match for a delicate light roast. It highlights bright acidity, floral notes, and fruit-driven complexity by removing oils that can muddy clarity. Cloth is a reasonable alternative if you want a hint more body without losing the clean character.

@@ -37,7 +37,7 @@ When you read a coffee bag that says "full-bodied" or "tea-like body," those are
 
 *A question we hear often:*
 
-In coffee tasting, "body" refers to mouthfeel -- how the liquid feels on your palate, not its strength or flavor. Think of it as the tactile weight of the brew itself.
+In coffee tasting, "body" refers to mouthfeel, how the liquid feels on your palate, not its strength or flavor. Think of it as the tactile weight of the brew itself.
 
 Body is the tactile feeling of a coffee on the tongue. One of the most common ways it's explained to newer drinkers is through milk: skim milk has a light body, whole milk has a heavier body, and half-and-half feels heavier still. Coffee works the same way.
 
@@ -59,13 +59,13 @@ Strength is a measure of concentration: how much dissolved material is in the wa
 
 Body comes from dissolved solids, oils, proteins, and sugars that pass from the grounds into the brewed cup. How much of these compounds end up in your cup depends on four things: the processing method used on the beans, the roast level, the brewing method, and whether you use a paper or metal filter.
 
-The natural oils in coffee -- about 15-17% of Arabica beans by dry weight -- add richness and smoothness. More oils means heavier mouthfeel. Paper filters remove most of these oils, which is why pour-overs taste cleaner than French press. Polysaccharides like galactomannans and arabinogalactans dissolve partially in water and add viscosity, that subtle thickness you feel on the tongue.
+The natural oils in coffee, about 15-17% of Arabica beans by dry weight, add richness and smoothness. More oils means heavier mouthfeel. Paper filters remove most of these oils, which is why pour-overs taste cleaner than French press. Polysaccharides like galactomannans and arabinogalactans dissolve partially in water and add viscosity, that subtle thickness you feel on the tongue.
 
 The substances that create liquid coffee fit into two categories: soluble substances that dilute in water, and insoluble substances like oils, protein molecules, and coffee fibers that remain suspended. Body becomes more pronounced as the amount of insoluble substances in your cup increases.
 
 ---
 
-## "Light, medium, full body -- what does each one actually feel like in the cup?"
+## "Light, medium, full body, what does each one actually feel like in the cup?"
 
 | Body Level | Texture Analogy | Common Descriptors | Typical Examples |
 |---|---|---|---|
@@ -89,7 +89,7 @@ One reason the French press is known for body is its metal filter. Paper traps m
 
 For the heaviest body, espresso is the answer. The high coffee-to-water ratio and pressurized extraction produce significant body compared to any other common brew method.
 
-Brew the same bag of washed Guatemalan in a French press and then in a Hario V60 with a paper filter, and you will feel a tangible difference in weight and texture. The beans haven't changed. Only the filter type has. Same coffee, same grind weight, different vessels, side by side -- it's one of the most useful experiments a home brewer can run.
+Brew the same bag of washed Guatemalan in a French press and then in a Hario V60 with a paper filter, and you will feel a tangible difference in weight and texture. The beans haven't changed. Only the filter type has. Same coffee, same grind weight, different vessels, side by side, it's one of the most useful experiments a home brewer can run.
 
 | Brew Method | Filter Type | Expected Body |
 |---|---|---|
@@ -104,7 +104,7 @@ Brew the same bag of washed Guatemalan in a French press and then in a Hario V60
 
 ---
 
-## "Does processing -- washed vs. natural -- change body the same way brew method does?"
+## "Does processing, washed vs. natural, change body the same way brew method does?"
 
 *This one comes up a lot:*
 
@@ -126,17 +126,17 @@ Darker doesn't mean indefinitely heavier. Green coffee can be roasted to emphasi
 
 ## "How do I actually taste and identify body when I'm drinking coffee at home?"
 
-Discerning a coffee's body means identifying its tactile impression -- its consistency and weight -- as perceived at the back of the tongue when you swoosh the coffee around your mouth, and also after swallowing.
+Discerning a coffee's body means identifying its tactile impression, its consistency and weight, as perceived at the back of the tongue when you swoosh the coffee around your mouth, and also after swallowing.
 
 A practical three-step method:
 
-1. **Take a medium sip** -- don't gulp, don't sip like it's hot soup. Let the coffee roll across the full tongue.
-2. **Swish gently** -- move the liquid around your mouth for 2-3 seconds before swallowing. Pay attention to coating: does it cling, or does it feel like water?
-3. **Notice the finish** -- after swallowing, how long does the texture linger? A full-bodied coffee leaves a coating sensation; a light-bodied one disappears cleanly.
+1. **Take a medium sip**, don't gulp, don't sip like it's hot soup. Let the coffee roll across the full tongue.
+2. **Swish gently**, move the liquid around your mouth for 2-3 seconds before swallowing. Pay attention to coating: does it cling, or does it feel like water?
+3. **Notice the finish**, after swallowing, how long does the texture linger? A full-bodied coffee leaves a coating sensation; a light-bodied one disappears cleanly.
 
 When evaluating mouthfeel, pay attention to the finish (how long the texture lingers), the astringency (whether the coffee makes your mouth feel dry or puckery), and the texture itself (gritty, juicy, or smooth).
 
-The fastest way to train your perception is to taste two contrasting coffees side by side -- a washed Ethiopian next to a natural Brazilian, using the same brew method. The difference in body will be immediately apparent, even for a newer taster. Percolate's cupping log lets you rate each cup and add a note for every bag on your shelf, so you can build a personal data set over time and start to recognize patterns across your own taste history.
+The fastest way to train your perception is to taste two contrasting coffees side by side, a washed Ethiopian next to a natural Brazilian, using the same brew method. The difference in body will be immediately apparent, even for a newer taster. Percolate's cupping log lets you rate each cup and add a note for every bag on your shelf, so you can build a personal data set over time and start to recognize patterns across your own taste history.
 
 ---
 
@@ -144,7 +144,7 @@ The fastest way to train your perception is to taste two contrasting coffees sid
 
 A coffee's mouthfeel can make acidity feel refreshing or sharp, sweetness feel delicate or syrupy, and bitterness feel structured or harsh. It influences which brewing methods suit a coffee, which roast profile best expresses it, and which drinkers will enjoy it most. Body is one of the main reasons two coffees with similar tasting notes can feel completely different in the cup.
 
-If you love the flavor notes on a bag -- say "cherry, dark chocolate, caramel" -- but brew it through a Chemex and find the cup feels thin and unsatisfying, body is probably the gap. The same beans through a French press or moka pot might deliver exactly the richness you were looking for. Conversely, if an AeroPress extraction feels muddy or heavy, try a paper filter: same beans, lighter body.
+If you love the flavor notes on a bag, say "cherry, dark chocolate, caramel", but brew it through a Chemex and find the cup feels thin and unsatisfying, body is probably the gap. The same beans through a French press or moka pot might deliver exactly the richness you were looking for. Conversely, if an AeroPress extraction feels muddy or heavy, try a paper filter: same beans, lighter body.
 
 Body also affects how flavor lingers and unfolds. A heavier body allows flavors like chocolate or nuts to develop more fully on the tongue. A light-bodied coffee may emphasize floral or citrus notes, while a fuller-bodied one supports darker, deeper flavors. This is why light-roast, washed African coffees rarely satisfy people who want a creamy, heavy espresso shot. The body isn't there without a different origin or process.
 

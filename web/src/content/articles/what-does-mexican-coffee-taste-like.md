@@ -23,11 +23,11 @@ faqs:
   - q: "Which Mexican coffee region has the best flavor?"
     a: "Chiapas and Oaxaca produce the most complex specialty cups. Chiapas adds bright citrus and cocoa depth; Oaxaca's Sierra Norte region lends wine-like acidity and floral notes. Veracruz is milder and more approachable, with soft cinnamon and caramel sweetness."
   - q: "What roast level is best for Mexican coffee?"
-    a: "Medium roast is the sweet spot--it preserves the chocolate and nut character while keeping the mild natural sweetness intact. Dark roasts tend to flatten Mexican coffee's more subtle notes quickly."
+    a: "Medium roast is the sweet spot, it preserves the chocolate and nut character while keeping the mild natural sweetness intact. Dark roasts tend to flatten Mexican coffee's more subtle notes quickly."
   - q: "Is Mexican coffee good for espresso?"
     a: "Yes. Mexican coffee's balanced acidity, chocolate-nut base, and soft body make it an easy-drinking espresso and a reliable base for milk drinks like cappuccinos and lattes."
   - q: "How does Mexican coffee compare to Colombian or Ethiopian coffee?"
-    a: "Mexican coffee is milder and less dramatic than Ethiopian (which is floral and fruit-forward) and less bright than Colombian. It sits closer to Brazilian in approachability, but with cleaner body and softer earthiness--ideal for everyday drinking or as a blend anchor."
+    a: "Mexican coffee is milder and less dramatic than Ethiopian (which is floral and fruit-forward) and less bright than Colombian. It sits closer to Brazilian in approachability, but with cleaner body and softer earthiness, ideal for everyday drinking or as a blend anchor."
 published: true
 ---
 
@@ -115,4 +115,4 @@ Medium roast is the sweet spot. It preserves the chocolate and nut character whi
 Yes. Mexican coffee's balanced acidity, chocolate-nut base, and soft body make it an easy-drinking espresso and a reliable base for milk drinks like cappuccinos and lattes.
 
 **How does Mexican coffee compare to Colombian or Ethiopian coffee?**
-Mexican coffee is milder and less dramatic than Ethiopian (which is floral and fruit-forward) and less bright than Colombian. It sits closer to Brazilian in approachability, but with cleaner body and softer earthiness -- ideal for everyday drinking or as a blend anchor.
+Mexican coffee is milder and less dramatic than Ethiopian (which is floral and fruit-forward) and less bright than Colombian. It sits closer to Brazilian in approachability, but with cleaner body and softer earthiness, ideal for everyday drinking or as a blend anchor.

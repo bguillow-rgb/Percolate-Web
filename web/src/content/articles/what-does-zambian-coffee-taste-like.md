@@ -9,7 +9,7 @@ relatedQueries:
   - "African single origin coffee comparison"
   - "Zambia specialty coffee regions"
   - "Zambian coffee vs Kenyan coffee"
-quickAnswer: "Zambian coffee is typically sweet and full-bodied with dark fruit notes -- blackberry, dried cherry, and plum -- alongside citrus brightness and a chocolate-spice finish. It's less acidic than Kenyan coffee and less floral than Ethiopian, making it a rounded, approachable African origin that rewards both pour-over and French press brewing."
+quickAnswer: "Zambian coffee is typically sweet and full-bodied with dark fruit notes, blackberry, dried cherry, and plum, alongside citrus brightness and a chocolate-spice finish. It's less acidic than Kenyan coffee and less floral than Ethiopian, making it a rounded, approachable African origin that rewards both pour-over and French press brewing."
 publishedAt: "2026-11-06"
 author: "Percolate"
 relatedSlugs:
@@ -23,21 +23,21 @@ faqs:
   - q: "What roast level is best for Zambian coffee?"
     a: "Light-to-medium roasts preserve Zambia's natural fruit complexity and floral notes. Darker roasts push the profile toward chocolate and spice, which can be pleasant but masks the origin character that makes Zambian coffee distinctive."
   - q: "How much coffee does Zambia produce?"
-    a: "Zambia is a micro-producer, outputting roughly 53,000 bags per year -- a tiny fraction of Africa's estimated 16-17 million bags annually. This scarcity is part of why Zambian lots can be hard to find outside specialty roasters."
+    a: "Zambia is a micro-producer, outputting roughly 53,000 bags per year, a tiny fraction of Africa's estimated 16-17 million bags annually. This scarcity is part of why Zambian lots can be hard to find outside specialty roasters."
   - q: "What coffee varieties grow in Zambia?"
     a: "Zambia grows 100% arabica. The most notable variety is SL-28, originally developed in Kenya. Catimor is also cultivated for its disease resistance, though SL-28 micro-lots are what specialty buyers seek out."
   - q: "What brew method works best for Zambian coffee?"
-    a: "Pour-over (V60 or Chemex) highlights Zambia's fruit clarity and bright notes best. French press brings out more body and chocolate-spice character. Both work well -- the choice depends on which part of the flavor profile you want to amplify."
+    a: "Pour-over (V60 or Chemex) highlights Zambia's fruit clarity and bright notes best. French press brings out more body and chocolate-spice character. Both work well, the choice depends on which part of the flavor profile you want to amplify."
 published: true
 ---
 
-Zambia rarely makes the shortlist when specialty coffee drinkers think "Africa." Ethiopia gets the floral glory, Kenya gets the acidic fireworks -- and Zambia, quietly producing some of the continent's most complex and approachable arabica, stays almost entirely off the radar. That's starting to change.
+Zambia rarely makes the shortlist when specialty coffee drinkers think "Africa." Ethiopia gets the floral glory, Kenya gets the acidic fireworks, and Zambia, quietly producing some of the continent's most complex and approachable arabica, stays almost entirely off the radar. That's starting to change.
 
 ---
 
 ## What does Zambian coffee actually taste like?
 
-Zambian coffee leads with dark, ripe fruit -- blackberry, plum, and dried cherry are the notes that appear most consistently across micro-lots -- followed by a chocolate-and-spice base that becomes more pronounced as the cup cools. When first brewed it shows fruity pear and cherry, but as it cools it shifts toward smoky, spicy, chocolatey territory with hints of floral character.
+Zambian coffee leads with dark, ripe fruit, blackberry, plum, and dried cherry are the notes that appear most consistently across micro-lots, followed by a chocolate-and-spice base that becomes more pronounced as the cup cools. When first brewed it shows fruity pear and cherry, but as it cools it shifts toward smoky, spicy, chocolatey territory with hints of floral character.
 
 Zambian arabica offers a well-balanced cup with lively acidity, fruity notes, and delicate floral undertones. The beans are known for a clean finish, subtle sweetness, and fragrant aroma. The profile sits in a distinctive corner: more fruit-forward than Brazilian, less aggressively acidic than Kenyan, and less perfumed than Ethiopian Yirgacheffe.
 
@@ -49,7 +49,7 @@ If you're logging your coffees in Percolate, Zambian lots are worth noting under
 
 *A question we hear often:* specialty drinkers already familiar with Ethiopia and Kenya want to know where Zambia lands on the African flavor spectrum before committing to a bag.
 
-The profile leads with dark red fruit -- blackberry, plum, dried cherry -- rather than the citrus brightness of most Ethiopian or the wine-like currant intensity of Kenyan. Zambia is an approachable entry point to African single-origin coffee for drinkers who find Ethiopian too floral or Kenyan too acidic.
+The profile leads with dark red fruit, blackberry, plum, dried cherry, rather than the citrus brightness of most Ethiopian or the wine-like currant intensity of Kenyan. Zambia is an approachable entry point to African single-origin coffee for drinkers who find Ethiopian too floral or Kenyan too acidic.
 
 | Origin | Dominant Notes | Acidity | Body | Best For |
 |---|---|---|---|---|
@@ -67,15 +67,15 @@ Zambian beans share some similarities with Kenyan and Tanzanian coffees but are 
 
 *This one comes up a lot:* Zambia is a large country, and specialty buyers rightly wonder whether "Zambian coffee" is a coherent flavor category or a loose label.
 
-Most Zambian coffee comes from the country's mountainous Northern Province, grown at elevations between 1,300 and 1,600 metres above sea level. That altitude range sits at the lower end of what most specialty-producing regions achieve -- Ethiopia and Colombia routinely push above 1,800 m -- but Zambia grows on ancient granite plateau soils south of the East African Rift Valley, and that geology produces genuinely different cup character.
+Most Zambian coffee comes from the country's mountainous Northern Province, grown at elevations between 1,300 and 1,600 metres above sea level. That altitude range sits at the lower end of what most specialty-producing regions achieve. Ethiopia and Colombia routinely push above 1,800 m, but Zambia grows on ancient granite plateau soils south of the East African Rift Valley, and that geology produces genuinely different cup character.
 
 Regional nuance within Zambia is real:
 
-- **Northern Province** -- The core growing area. High altitudes and a temperate climate suit premium coffee well; the beans offer bright floral notes and balanced acidity, making them sought after in the specialty market.
+- **Northern Province**. The core growing area. High altitudes and a temperate climate suit premium coffee well; the beans offer bright floral notes and balanced acidity, making them sought after in the specialty market.
 
-- **Muchinga Province** -- Coffee grown here is known for sweet caramel and chocolate undertones, offering a smooth yet complex flavor profile.
+- **Muchinga Province**. Coffee grown here is known for sweet caramel and chocolate undertones, offering a smooth yet complex flavor profile.
 
-If you can find the growing region on a bag label -- and you should be able to on any specialty lot -- that detail is worth logging. Percolate's label-scanning feature identifies the coffee and opens its profile, which includes origin information that helps you build exactly this kind of regional picture over time.
+If you can find the growing region on a bag label, and you should be able to on any specialty lot, that detail is worth logging. Percolate's label-scanning feature identifies the coffee and opens its profile, which includes origin information that helps you build exactly this kind of regional picture over time.
 
 ---
 
@@ -91,7 +91,7 @@ Catimor lots tend to taste more neutral and less complex. SL-28 on the label is 
 
 ---
 
-## How much Zambian coffee exists -- and why is it so hard to find?
+## How much Zambian coffee exists, and why is it so hard to find?
 
 Scarcity is real. Zambia puts out roughly 53,000 bags per year against the continent's estimated 16,800,000 bags combined. That's less than 0.4% of Africa's output. Ethiopia produces over 7 million bags annually.
 
@@ -129,7 +129,7 @@ Yes, for the right buyer. Zambia consistently produces complex, terroir-distinct
 
 If your shelf already has an Ethiopian and a Kenyan, Zambia fills a genuine gap. It's the African origin for drinkers who want fruit-forward complexity without the intensity that can make Ethiopian or Kenyan challenging for less experienced palates. The cup also shifts as it cools, which makes it worth tasting slowly and taking notes on.
 
-According to the African Fine Coffee Association, Zambian coffees are generally full-bodied with sweet, mild acidity and pleasant flavours -- which tracks with what we see across sourcing notes and cupping reports from specialty importers.
+According to the African Fine Coffee Association, Zambian coffees are generally full-bodied with sweet, mild acidity and pleasant flavours, which tracks with what we see across sourcing notes and cupping reports from specialty importers.
 
 The low production volume means pricing reflects genuine scarcity. If the roaster lists the farm, the variety (ideally SL-28), and the processing method, that lot is worth trying at least once.
 
@@ -144,10 +144,10 @@ They share African brightness and the SL-28 variety, but Zambian coffee is softe
 Light-to-medium roasts preserve Zambia's natural fruit complexity and floral notes. Darker roasts push the profile toward chocolate and spice, which can be pleasant but masks the origin character that makes Zambian coffee distinctive.
 
 **How much coffee does Zambia produce?**
-Zambia is a micro-producer, outputting roughly 53,000 bags per year -- a tiny fraction of Africa's estimated 16-17 million bags annually. This scarcity is part of why Zambian lots can be hard to find outside specialty roasters.
+Zambia is a micro-producer, outputting roughly 53,000 bags per year, a tiny fraction of Africa's estimated 16-17 million bags annually. This scarcity is part of why Zambian lots can be hard to find outside specialty roasters.
 
 **What coffee varieties grow in Zambia?**
 Zambia grows 100% arabica. The most notable variety is SL-28, originally developed in Kenya. Catimor is also cultivated for its disease resistance, though SL-28 micro-lots are what specialty buyers seek out for the best cup quality.
 
 **What brew method works best for Zambian coffee?**
-Pour-over (V60 or Chemex) highlights Zambia's fruit clarity and bright notes best. French press brings out more body and chocolate-spice character. Both work well -- the choice depends on which part of the flavor profile you want to amplify.
+Pour-over (V60 or Chemex) highlights Zambia's fruit clarity and bright notes best. French press brings out more body and chocolate-spice character. Both work well, the choice depends on which part of the flavor profile you want to amplify.

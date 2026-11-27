@@ -69,7 +69,7 @@ The freshness arc breaks into distinct phases, and where you fall on it changes 
 |---|---|---|
 | 0-3 days | Rapid CO₂ release; extraction is chaotic | Avoid brewing |
 | 4-6 days | Degassing stabilizing; flavors muted or "roasty" | Patience rewarded |
-| 7-14 days | **Sweet spot begins** -- aromatics fully open | Pour-over, AeroPress, filter |
+| 7-14 days | **Sweet spot begins**, aromatics fully open | Pour-over, AeroPress, filter |
 | 14-21 days | Peak for most brewing methods; espresso shines | All methods |
 | 21-42 days | Gradual brightness fade; body and sweetness hold | Espresso, French press |
 | 42-60 days | Noticeable complexity loss; still drinkable | Casual brewing |
@@ -89,7 +89,7 @@ Darker roasts have less CO2 trapped in the beans after the longer roasting time,
 
 Lighter roasts retain more complex acidity and benefit from a longer rest before brewing. Their denser structure and lower oil content resist oxidation, so they can hold flavor quality for four to six weeks. Dark roasts are more fragile. Buy smaller amounts more frequently and store them in airtight containers.
 
-If you keep a coffee shelf with multiple open bags -- something Percolate's shelf-tracking feature is built around -- noting each bag's roast date and roast level lets you brew them in the right order rather than grabbing whichever is closest.
+If you keep a coffee shelf with multiple open bags, something Percolate's shelf-tracking feature is built around, noting each bag's roast date and roast level lets you brew them in the right order rather than grabbing whichever is closest.
 
 ---
 
@@ -131,7 +131,7 @@ Some roasters also flush bags with nitrogen before sealing, displacing oxygen wi
 
 The ideal window to buy coffee is typically within one to two weeks of the roast date. That gets you into the bag during peak freshness.
 
-Buy smaller, more frequent quantities. A 250g bag every two weeks beats a 1kg bag sitting open for a month. If you tend to buy multiple bags at once -- common among specialty coffee drinkers exploring different origins and roasters -- stagger your purchases and stage your opens. Finish the darker roast first, then move to the lighter one, which has more runway. Think about how much coffee you actually use. If you brew just a few cups a week, smaller bags are the smarter call.
+Buy smaller, more frequent quantities. A 250g bag every two weeks beats a 1kg bag sitting open for a month. If you tend to buy multiple bags at once, common among specialty coffee drinkers exploring different origins and roasters, stagger your purchases and stage your opens. Finish the darker roast first, then move to the lighter one, which has more runway. Think about how much coffee you actually use. If you brew just a few cups a week, smaller bags are the smarter call.
 
 In Percolate, the app works out a freshness state for each owned bag from its roast date when it knows it, otherwise estimating from when you added it. That is useful when you are juggling a light-roast single-origin alongside an espresso blend at different points in their freshness windows.
 
@@ -152,7 +152,7 @@ Not necessarily unsafe, but a missing roast date is a red flag in specialty coff
 No. Light roasts have a denser structure and lower surface oil, which slows oxidation. They can hold flavor quality slightly longer, sometimes 4-6 weeks. Dark roasts degas faster, lose aromatic oils more quickly, and are best used within 2-3 weeks of the roast date.
 
 **How can I tell if my coffee beans have gone stale?**
-Three quick checks: (1) Smell -- fresh beans smell sweet and complex; stale beans smell flat or papery. (2) The bloom test -- pour hot water over fresh grounds; lively bubbling means CO2 is still present. No bubbling means the beans are past their prime. (3) Taste -- a flat, lifeless, or cardboard-like cup is the clearest sign.
+Three quick checks: (1) Smell, fresh beans smell sweet and complex; stale beans smell flat or papery. (2) The bloom test, pour hot water over fresh grounds; lively bubbling means CO2 is still present. No bubbling means the beans are past their prime. (3) Taste, a flat, lifeless, or cardboard-like cup is the clearest sign.
 
 **Should I brew coffee on the day I open the bag?**
 Opening the bag does not reset the clock; the roast date does. What matters is where you are in the post-roast window. If the beans are 7-21 days off roast when you open the bag, brew freely. If they are already 5 weeks off roast, prioritize finishing them within a week or two and store tightly sealed between brews.

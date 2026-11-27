@@ -21,13 +21,13 @@ faqs:
   - q: "Does decaf coffee still have caffeine?"
     a: "Yes. The FDA allows coffee labeled 'decaf' to retain up to 3% of its original caffeine. In practice, most decaf cups contain 2-15 mg of caffeine, compared to 95-165 mg in a regular 8 oz cup. Swiss Water Process removes 99.9% of caffeine; solvent methods typically remove 96-98%."
   - q: "What is the Swiss Water Process?"
-    a: "Swiss Water Process is a 100% chemical-free decaffeination method that uses water, temperature, and time. Green coffee beans are soaked in Green Coffee Extract (GCE) -- water already saturated with flavor compounds -- so only caffeine migrates out of the beans, leaving origin character largely intact."
+    a: "Swiss Water Process is a 100% chemical-free decaffeination method that uses water, temperature, and time. Green coffee beans are soaked in Green Coffee Extract (GCE), water already saturated with flavor compounds, so only caffeine migrates out of the beans, leaving origin character largely intact."
   - q: "Which decaffeination method preserves the most flavor?"
     a: "CO2 decaffeination is widely considered the most flavor-precise method because liquid CO2 is highly selective for caffeine molecules and leaves flavor compounds largely untouched. Swiss Water Process is a close second and is the only certified-organic decaffeination method."
   - q: "Is ethyl acetate a natural solvent for decaf?"
     a: "Ethyl acetate (EA) occurs naturally in fruit fermentation, which is why some roasters market EA-decaf as 'naturally processed.' However, commercial-scale EA used in decaffeination is almost always synthesized, so the 'natural' label is partially misleading."
   - q: "How can I tell which decaffeination method was used on my bag of coffee?"
-    a: "Check the bag label or the roaster's website. Quality specialty roasters almost always specify the method -- look for 'Swiss Water Process,' 'CO2 decaffeinated,' or 'EA natural process.' If no method is listed, the coffee was likely processed with a chemical solvent. You can also add bags to your shelf in an app like Percolate to track decaf methods across your coffee collection."
+    a: "Check the bag label or the roaster's website. Quality specialty roasters almost always specify the method, look for 'Swiss Water Process,' 'CO2 decaffeinated,' or 'EA natural process.' If no method is listed, the coffee was likely processed with a chemical solvent. You can also add bags to your shelf in an app like Percolate to track decaf methods across your coffee collection."
 published: true
 ---
 
@@ -37,7 +37,7 @@ Decaf has a reputation for tasting like a compromise, and for most of the histor
 
 ---
 
-## Wait -- why does anyone even bother with decaf?
+## Wait, why does anyone even bother with decaf?
 
 *A question we hear often:* if you love coffee, why remove the thing that makes it coffee? More drinkers than ever want the ritual and flavor of a great cup without the caffeine load.
 
@@ -49,9 +49,9 @@ A well-sourced, well-roasted specialty decaf brewed on your best method is diffi
 
 ## So how is caffeine actually removed from coffee?
 
-*This one comes up a lot:* people picture chemicals being injected into roasted beans, which isn't quite right. Decaffeination always happens at the **green bean stage** -- before roasting -- because green beans are far more porous and receptive to caffeine extraction than roasted ones.
+*This one comes up a lot:* people picture chemicals being injected into roasted beans, which isn't quite right. Decaffeination always happens at the **green bean stage**, before roasting, because green beans are far more porous and receptive to caffeine extraction than roasted ones.
 
-Caffeine is a water-soluble alkaloid distributed throughout the green coffee bean alongside hundreds of other water-soluble flavor compounds -- the same compounds that produce the sweetness, acidity, and aromatic complexity that make specialty coffee taste the way it does. The fundamental challenge of decaffeination is selective removal: extracting caffeine while leaving the flavor compounds intact. Because caffeine and flavor compounds share similar solubility properties, any process aggressive enough to remove caffeine will also remove some flavor.
+Caffeine is a water-soluble alkaloid distributed throughout the green coffee bean alongside hundreds of other water-soluble flavor compounds, the same compounds that produce the sweetness, acidity, and aromatic complexity that make specialty coffee taste the way it does. The fundamental challenge of decaffeination is selective removal: extracting caffeine while leaving the flavor compounds intact. Because caffeine and flavor compounds share similar solubility properties, any process aggressive enough to remove caffeine will also remove some flavor.
 
 The question worth asking is: *how much* flavor is lost, and does the method leave anything behind that doesn't belong there?
 
@@ -73,7 +73,7 @@ The Swiss Water Process removes 99.9% of caffeine with minimal flavor loss and n
 
 The CO2 process uses liquid CO2 rather than Green Coffee Extract. Green beans are immersed in a sealed extraction chamber, and liquid CO2 is forced in at a pressure of around 1,000 pounds per square inch, which draws caffeine out of the green beans and dissolves it. Once extraction is complete, the caffeine-rich CO2 is transferred to a low-pressure absorption chamber where it returns to a gaseous state, leaving the caffeine behind. The CO2 is then recaptured and reused.
 
-Because CO2 at supercritical pressure has an extremely high affinity for caffeine molecules specifically, it leaves flavor compounds even more intact than Swiss Water can. The tradeoff: the CO2 method is more expensive and less common. You'll see it most often on premium single-origin decafs from roasters who want to preserve delicate floral or fruit notes -- the kind that get flattened by cruder methods.
+Because CO2 at supercritical pressure has an extremely high affinity for caffeine molecules specifically, it leaves flavor compounds even more intact than Swiss Water can. The tradeoff: the CO2 method is more expensive and less common. You'll see it most often on premium single-origin decafs from roasters who want to preserve delicate floral or fruit notes, the kind that get flattened by cruder methods.
 
 | Method | Chemical-free? | Caffeine removed | Flavor retention | Cost to roaster | Organic certified? |
 |---|---|---|---|---|---|
@@ -86,11 +86,11 @@ Because CO2 at supercritical pressure has an extremely high affinity for caffein
 
 ---
 
-## What about solvent-based methods -- are they safe?
+## What about solvent-based methods, are they safe?
 
 *A question we hear often:* a lot of people see "ethyl acetate" or "methylene chloride" on a decaf bag and immediately worry. Here's an honest answer.
 
-For decades, the dominant decaffeination method used chemical solvents -- methylene chloride or ethyl acetate -- that stripped flavor compounds along with caffeine. The result was coffee that tasted flat, papery, and hollow. "Decaf taste" became a descriptor for something unpleasant, and it stuck.
+For decades, the dominant decaffeination method used chemical solvents, methylene chloride or ethyl acetate, that stripped flavor compounds along with caffeine. The result was coffee that tasted flat, papery, and hollow. "Decaf taste" became a descriptor for something unpleasant, and it stuck.
 
 Ethyl acetate (EA) is sometimes marketed as "natural process" decaf because EA occurs in fruit fermentation. That framing is partially misleading. Commercial EA used at scale is synthesized from petrochemical sources, not fruit. Regulatory agencies in the US and EU have approved both EA and methylene chloride at residual levels considered safe after roasting, since roasting temperatures drive off almost all solvent residue. If your concern is flavor rather than a philosophical objection to solvents, EA decaf can be acceptable. It rarely competes with Swiss Water or CO2 for cup quality on a specialty-grade green, though.
 
@@ -100,7 +100,7 @@ Ethyl acetate (EA) is sometimes marketed as "natural process" decaf because EA o
 
 Yes, and the amounts are worth knowing. Decaf is not caffeine-free. The FDA allows coffee labeled "decaf" to retain up to 3% of its original caffeine. In practice, most decaf contains 2-15 mg of caffeine per 8 oz cup, compared to 95-165 mg in regular coffee. Swiss Water removes 99.9% of caffeine; solvent methods typically remove 96-98%.
 
-For most drinkers this trace amount is irrelevant. For those who are pregnant, highly caffeine-sensitive, or on medications that interact with caffeine, it's worth knowing -- and worth choosing Swiss Water decaf specifically, since it achieves the highest consistent removal rate.
+For most drinkers this trace amount is irrelevant. For those who are pregnant, highly caffeine-sensitive, or on medications that interact with caffeine, it's worth knowing, and worth choosing Swiss Water decaf specifically, since it achieves the highest consistent removal rate.
 
 ---
 
@@ -112,9 +112,9 @@ Swiss Water Process and CO2 decaffeination have improved what's in the cup. Spec
 
 Three things to look for when shopping:
 
-1. **Decaffeination method on the label** -- Swiss Water or CO2 are the signals of a roaster who cares. If the label is silent on method, assume solvent.
-2. **A roast date, not just a "best by" date** -- the same freshness rules that apply to regular coffee apply to decaf; flavor fades with time after roasting.
-3. **Origin specificity** -- a decaf that lists "Colombia" or "Ethiopia" and a processing method (washed, natural) was almost certainly built around a quality green, not a commodity filler.
+1. **Decaffeination method on the label**. Swiss Water or CO2 are the signals of a roaster who cares. If the label is silent on method, assume solvent.
+2. **A roast date, not just a "best by" date**, the same freshness rules that apply to regular coffee apply to decaf; flavor fades with time after roasting.
+3. **Origin specificity**, a decaf that lists "Colombia" or "Ethiopia" and a processing method (washed, natural) was almost certainly built around a quality green, not a commodity filler.
 
 If you're tracking multiple bags on your [coffee shelf](https://www.percolateapp.com), logging the decaffeination method alongside your cupping notes makes it easier to notice which decafs satisfy you and which ones fall flat.
 
@@ -122,7 +122,7 @@ If you're tracking multiple bags on your [coffee shelf](https://www.percolateapp
 
 ## Why does my decaf taste different from the same roaster's regular coffee?
 
-Even the best decaffeination method changes the bean's structure slightly. Green coffee that has been soaked and dried -- as both Swiss Water and solvent methods require -- has subtly different cell-wall integrity than untreated green coffee. Decaf beans often roast a little differently: they can develop color faster and may need a slightly adjusted profile to avoid over-roasting.
+Even the best decaffeination method changes the bean's structure slightly. Green coffee that has been soaked and dried, as both Swiss Water and solvent methods require, has subtly different cell-wall integrity than untreated green coffee. Decaf beans often roast a little differently: they can develop color faster and may need a slightly adjusted profile to avoid over-roasting.
 
 Specialty coffee has captured 25% of the U.S. market, and roasters competing in that space have become much better at dialing in decaf roast profiles. It still takes deliberate work, and not every roaster puts in that effort for their decaf offering.
 
@@ -145,4 +145,4 @@ CO2 decaffeination is the most molecularly selective and preserves flavor compou
 Partially. EA occurs naturally in fruit fermentation, which is why some roasters label it "natural process decaf." Commercial-scale EA used industrially is almost always synthesized from petrochemical feedstocks, so the "natural" framing is not the full picture.
 
 **How can I tell which decaffeination method was used on my bag?**
-Check the bag label or the roaster's product page. Specialty roasters who use Swiss Water or CO2 almost always say so -- it's a selling point. If the label is silent on method, assume a solvent-based process was used. Adding bags to your shelf in an app like Percolate makes it easy to compare methods across your coffee shelf over time.
+Check the bag label or the roaster's product page. Specialty roasters who use Swiss Water or CO2 almost always say so, it's a selling point. If the label is silent on method, assume a solvent-based process was used. Adding bags to your shelf in an app like Percolate makes it easy to compare methods across your coffee shelf over time.

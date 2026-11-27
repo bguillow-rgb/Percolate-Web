@@ -41,12 +41,12 @@ Full-bodied, dark, and very low in acidity. Compared to a light, floral Ethiopia
 
 "Indian coffee" covers a wide range. The two categories worth knowing are:
 
-- **Monsooned Malabar** -- the signature style, produced by wind-aging green beans on India's west coast
-- **Shade-grown Arabica** -- from highland estates in Coorg (Kodagu), Chikmagalur, and the Nilgiris
+- **Monsooned Malabar**, the signature style, produced by wind-aging green beans on India's west coast
+- **Shade-grown Arabica**, from highland estates in Coorg (Kodagu), Chikmagalur, and the Nilgiris
 
 Monsooned Malabar has one of the most recognisable flavor profiles in specialty coffee: heavy, smooth, earthy, deeply satisfying in a way that feels closer to a warm savory dessert than a bright fruit-forward lot. The acidity is almost entirely absent, putting it among the lowest in the specialty coffee world.
 
-Shade-grown Indian Arabica is a different coffee entirely -- brighter, with citrus and nut notes, closer to a mild Central American profile. Both are worth knowing.
+Shade-grown Indian Arabica is a different coffee entirely, brighter, with citrus and nut notes, closer to a mild Central American profile. Both are worth knowing.
 
 ---
 
@@ -87,9 +87,9 @@ Monsooned Malabar AA delivers earthy, chocolate, spice, and tobacco. Indian Arab
 
 India's main coffee-growing regions sit in the Western Ghats mountain range in the country's south. The three most important for specialty buyers are:
 
-- **Coorg (Kodagu), Karnataka** -- the largest coffee-producing district in India, known for shade-grown Arabica with clean, balanced flavor
-- **Chikmagalur, Karnataka** -- produces some of India's highest-scoring Arabica lots; washed processing is common here
-- **Nilgiri Hills, Tamil Nadu** -- higher altitude, cooler temperatures; yields Arabica with more acidity and florality than typical Indian profiles
+- **Coorg (Kodagu), Karnataka**, the largest coffee-producing district in India, known for shade-grown Arabica with clean, balanced flavor
+- **Chikmagalur, Karnataka**, produces some of India's highest-scoring Arabica lots; washed processing is common here
+- **Nilgiri Hills, Tamil Nadu**, higher altitude, cooler temperatures; yields Arabica with more acidity and florality than typical Indian profiles
 
 India is the 6th largest coffee producer globally. Most of that volume is Robusta grown for commercial blending, but the shade-grown estate Arabicas and GI-certified Monsooned Malabar represent a distinct and growing specialty tier.
 
@@ -99,7 +99,7 @@ India is the 6th largest coffee producer globally. Most of that volume is Robust
 
 *Readers frequently ask:*
 
-For Monsooned Malabar, light roasting can taste flat. Dark roasting builds caramelization and coaxes out the chocolate-spice notes. The bean's near-zero acidity means there's nothing for a light roast to amplify -- you need heat to develop the sweetness. Medium-dark to dark is the consensus.
+For Monsooned Malabar, light roasting can taste flat. Dark roasting builds caramelization and coaxes out the chocolate-spice notes. The bean's near-zero acidity means there's nothing for a light roast to amplify, you need heat to develop the sweetness. Medium-dark to dark is the consensus.
 
 For shade-grown Arabica from Coorg or Chikmagalur, the range is wider. A medium roast preserves any brighter citrus or floral character from washed processing. Medium-dark emphasizes the chocolatey, nutty qualities most buyers associate with Indian Arabica. Go dark and you risk losing origin nuance entirely, though the full body of Indian Arabica handles it better than more delicate origins like Ethiopian naturals.
 
@@ -111,7 +111,7 @@ A practical rule: if the bag says "Monsooned Malabar," lean dark. If it says "Co
 
 European roasters prize Monsooned Malabar because it doesn't taste like traditional Arabica. High-acid coffees can turn sour or sharp in cappuccinos and lattes; Monsoon Malabar provides body and depth without that acidity clash. That's why it's common as an espresso blend component, typically used at 10%-30% to add body without overwhelming the blend's brightness.
 
-It also works well as a single-origin in full-immersion methods. French press and siphon both suit it -- the extended contact time lets the earthy depth fully develop.
+It also works well as a single-origin in full-immersion methods. French press and siphon both suit it, the extended contact time lets the earthy depth fully develop.
 
 Shade-grown Indian Arabica is more versatile. It makes an excellent pour-over when processed washed, and holds up well in an Aeropress at medium grind.
 
@@ -131,13 +131,13 @@ If you use Percolate to track your taste preferences and your profile skews towa
 Monsooned Malabar has an intensely earthy, spicy, and chocolatey flavor with almost no acidity. The monsooning process swells the beans and strips their brightness, leaving a syrupy body, warm spice notes (clove, nutmeg), and a smooth, long finish.
 
 **Is Indian coffee high in caffeine?**
-It depends on the bean type. Indian Robusta (used in many blends and in Monsooned Malabar) can have significantly higher caffeine than Arabica -- roughly 2.7% caffeine by dry weight versus Arabica's approximately 1.5%. Shade-grown Indian Arabicas from Coorg or Chikmagalur are closer to typical Arabica caffeine levels.
+It depends on the bean type. Indian Robusta (used in many blends and in Monsooned Malabar) can have significantly higher caffeine than Arabica, roughly 2.7% caffeine by dry weight versus Arabica's approximately 1.5%. Shade-grown Indian Arabicas from Coorg or Chikmagalur are closer to typical Arabica caffeine levels.
 
 **What roast level is best for Indian coffee?**
-Medium-dark to dark roast brings out the best in Monsooned Malabar -- caramelization deepens the chocolate and spice. Light roasts can taste flat because the bean's low natural acidity leaves little brightness to work with. Shade-grown Indian Arabicas tolerate a wider range, from medium to dark.
+Medium-dark to dark roast brings out the best in Monsooned Malabar, caramelization deepens the chocolate and spice. Light roasts can taste flat because the bean's low natural acidity leaves little brightness to work with. Shade-grown Indian Arabicas tolerate a wider range, from medium to dark.
 
 **Is Monsooned Malabar a specialty coffee?**
 Monsooned Malabar is a GI-protected coffee produced by exposing natural-processed green beans to moist monsoon winds for 12-16 weeks. High-grade AA lots reach specialty quality, but some commercial-grade Monsooned Malabar is Robusta-dominant and may fall below the SCA's 80-point threshold. Check the grade on the bag.
 
 **What brewing method works best for Indian coffee?**
-Monsooned Malabar excels in espresso blends and full-immersion methods like French press or siphon. Shade-grown Arabica from Coorg or Chikmagalur works well as a pour-over or filter coffee. Match the method to the bean's body -- heavier body needs longer contact time or higher pressure to extract evenly.
+Monsooned Malabar excels in espresso blends and full-immersion methods like French press or siphon. Shade-grown Arabica from Coorg or Chikmagalur works well as a pour-over or filter coffee. Match the method to the bean's body, heavier body needs longer contact time or higher pressure to extract evenly.

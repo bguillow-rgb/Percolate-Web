@@ -69,7 +69,7 @@ Light roasts have dense, hard beans with tighter cellular structure, so they nee
 
 Pre-infusion often lets you push extraction ratios higher, 1:2.5 or beyond, while maintaining balance. More yield and more sweetness without sacrificing texture.
 
-**Pre-infusion timing by roast level -- a starting guide:**
+**Pre-infusion timing by roast level, a starting guide:**
 
 | Roast Level | Suggested Pre-Infusion | Why |
 |---|---|---|
@@ -84,7 +84,7 @@ Start in the middle of each range, taste, then adjust. One variable at a time.
 
 ## Does my machine actually do pre-infusion?
 
-*Readers frequently ask:* "The spec sheet says my machine has pre-infusion -- but does it really work?"
+*Readers frequently ask:* "The spec sheet says my machine has pre-infusion, but does it really work?"
 
 Pre-infusion is widely cited by manufacturers, but most espresso machines are built to pre-infuse. This goes back to the Faema E61, which came out in the 1960s. That machine incorporated a grouphead design that let a small amount of brewing water precede actual extraction, and most espresso machines since have followed its lead.
 

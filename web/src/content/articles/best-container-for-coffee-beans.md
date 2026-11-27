@@ -64,7 +64,7 @@ You don't need all four mechanisms in one container, but you need at minimum a s
 
 ---
 
-## Stainless steel, ceramic, glass, or plastic -- which material wins?
+## Stainless steel, ceramic, glass, or plastic, which material wins?
 
 *This one comes up a lot.* The material controls two of the four freshness enemies independently of the lid: light blocking and flavor neutrality.
 
@@ -126,7 +126,7 @@ For beans you'll finish within three to five days, the original bag is fine. Bey
 
 ---
 
-## What about vacuum-seal containers -- are they worth the extra cost?
+## What about vacuum-seal containers, are they worth the extra cost?
 
 Vacuum containers, those with a manual or battery-powered pump that actively evacuates air before sealing, offer the most aggressive oxygen removal available for home use.
 

@@ -81,9 +81,9 @@ Keep description and preference as separate steps. Describe first, then assess h
 
 For a first comparison, pick coffees that differ on a single obvious axis. Some high-contrast pairings that work well:
 
-- **Ethiopian washed vs. Brazilian natural** -- showcases how processing method changes fruit character and body. Two coffees from the same farm can taste different depending on how they're processed, which makes this pairing immediately instructive.
-- **Light roast vs. medium roast of the same origin** -- isolates roast level as the variable, letting you hear how development changes sweetness and acidity.
-- **Same roast level, two different countries** -- Colombia vs. Kenya, for example -- isolates origin character when all other parameters match.
+- **Ethiopian washed vs. Brazilian natural**, showcases how processing method changes fruit character and body. Two coffees from the same farm can taste different depending on how they're processed, which makes this pairing immediately instructive.
+- **Light roast vs. medium roast of the same origin**, isolates roast level as the variable, letting you hear how development changes sweetness and acidity.
+- **Same roast level, two different countries**. Colombia vs. Kenya, for example, isolates origin character when all other parameters match.
 
 One practical tip borrowed from professional sensory panels: read the flavor notes on the bag only after your first taste, not before. Blind first, bag label second. The comparison becomes a genuine test of perception rather than a confirmation of what you expected to find.
 
@@ -109,7 +109,7 @@ Pour-over methods like the V60 or Kalita Wave are ideal because they brew with c
 Taste at three stages: just off brew (around 70 °C/160 °F) for aroma and first impression, warm (50-60 °C/120-140 °F) for full flavor detail, and as they cool for sweetness and finish. Many tasters find the most revealing window is the warm stage.
 
 **How different should the two coffees be for a useful comparison?**
-Contrast produces faster learning. Choose coffees that differ on at least one obvious axis -- different origins, different processing methods, or different roast levels. Comparing an Ethiopian washed to a Colombian natural, for example, gives you immediately noticeable differences to describe and remember.
+Contrast produces faster learning. Choose coffees that differ on at least one obvious axis, different origins, different processing methods, or different roast levels. Comparing an Ethiopian washed to a Colombian natural, for example, gives you immediately noticeable differences to describe and remember.
 
 **Can I compare more than two coffees at once?**
 Yes, though palate fatigue sets in quickly. Three is a practical maximum for most home tasters. If you want a structured three-way comparison, look into the [coffee triangulation method](/what-is-coffee-triangulation), which is specifically designed for multi-sample evaluation.

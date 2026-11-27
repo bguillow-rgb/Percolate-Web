@@ -33,7 +33,7 @@ published: true
 
 Specialty coffee professionals are loud at the cupping table. First-timers often find it startling: a room full of aggressive, wet slurps. It looks strange. But every one of those slurps is doing precision sensory work, and once you understand the mechanics, quiet sipping feels like a waste when you're trying to taste a coffee.
 
-## "Okay but why are they slurping in the first place -- can't they just sip normally?"
+## "Okay but why are they slurping in the first place, can't they just sip normally?"
 
 *A question we hear often:* the slurp looks performative, but it's the most functional move in a cupper's toolkit.
 
@@ -41,7 +41,7 @@ Slurping is a tool. When a cupper scoops coffee with a cupping spoon and sharply
 
 That distribution matters because taste receptors are not evenly spread on the tongue. Sweetness tends to register toward the tip, bitterness toward the back, acidity on the sides. By aspirating the coffee across the palate, you hit as many of those zones as possible in a single pass. It's the same principle as aerating wine.
 
-A quiet sip delivers liquid mostly to the front of the mouth and lets it roll passively toward the throat. You'll catch some flavor, but miss plenty -- especially anything that registers at the back palate or through the nose.
+A quiet sip delivers liquid mostly to the front of the mouth and lets it roll passively toward the throat. You'll catch some flavor, but miss plenty, especially anything that registers at the back palate or through the nose.
 
 ## "What does 'retronasal' mean and why does everyone keep saying it matters for tasting?"
 
@@ -49,11 +49,11 @@ Your sense of taste is two systems working together: orthonasal smell (what you 
 
 Slurping aerates the coffee and spreads it across the palate at once, pushing aromatic compounds up into the nasal passage where most flavor perception happens. Oxygen also helps release volatile aromatic compounds more quickly, making both positive characteristics and potential defects easier to detect. A cupping is meant to give you a complete read on a coffee, not just "is this sweet or bitter?"
 
-## "How loud should a proper slurp actually be -- is louder better?"
+## "How loud should a proper slurp actually be, is louder better?"
 
 A more aggressive slurp draws in more air, which means more aerosolization and better palate coverage.
 
-There's a ceiling, though. Taking too large a spoonful makes it harder to slurp aggressively and raises the odds that you'll inhale and choke. Keep the scoop small -- roughly half to two-thirds of a standard teaspoon of liquid -- and let the airspeed do the work. The goal is a fine mist landing on every surface of the mouth, not a gulp.
+There's a ceiling, though. Taking too large a spoonful makes it harder to slurp aggressively and raises the odds that you'll inhale and choke. Keep the scoop small, roughly half to two-thirds of a standard teaspoon of liquid, and let the airspeed do the work. The goal is a fine mist landing on every surface of the mouth, not a gulp.
 
 ## "What exactly is happening in my mouth during a slurp, step by step?"
 
@@ -80,7 +80,7 @@ This is also why specialty roasters and green buyers cup the same lot multiple t
 
 Professional cuppers spit when evaluating many samples in one session to avoid caffeine overload. Home cuppers usually swallow. Neither approach affects the accuracy of your tasting.
 
-Spitting is a practical necessity in a commercial quality-control session where a single cupper might work through 20-40 samples in one morning. At home with two or three bags -- the kind of multi-bag setup that gets tracked on [Percolate's coffee shelf](https://www.percolateapp.com) -- swallowing is fine and doesn't compromise your read on the coffee.
+Spitting is a practical necessity in a commercial quality-control session where a single cupper might work through 20-40 samples in one morning. At home with two or three bags, the kind of multi-bag setup that gets tracked on [Percolate's coffee shelf](https://www.percolateapp.com), swallowing is fine and doesn't compromise your read on the coffee.
 
 One hygiene note that became standard after 2020: pouring your spoonful into a small intermediary vessel before slurping has grown more common at shared cupping tables, rather than dipping the spoon back into the communal bowl. Worth doing.
 
@@ -88,9 +88,9 @@ One hygiene note that became standard after 2020: pouring your spoonful into a s
 
 *This one comes up a lot:* the mechanics feel awkward at first, but they click quickly with repetition. Here's a simple at-home progression:
 
-1. **Start with water.** Fill a teaspoon and practice the slurp motion until you can atomize the liquid without choking. You'll feel it hit the roof of your mouth and the back of your throat -- that's correct.
+1. **Start with water.** Fill a teaspoon and practice the slurp motion until you can atomize the liquid without choking. You'll feel it hit the roof of your mouth and the back of your throat, that's correct.
 2. **Move to your morning coffee.** Before your first sip from the mug, dip a spoon, hold it just at your lower lip, and slurp fast with a sharp inhalation. The goal is to spray the coffee across your entire palate, which engages all your taste buds and sends aromatic compounds up to your nasal passages for a fuller read on the flavor.
-3. **Name what you taste.** Even rough language ("lemony," "chocolatey," "kind of drying at the end") builds your flavor vocabulary fast. Apps like Percolate provide structured tasting note fields -- acidity, body, flavor, aftertaste -- that give you prompts if you're stuck on words.
+3. **Name what you taste.** Even rough language ("lemony," "chocolatey," "kind of drying at the end") builds your flavor vocabulary fast. Apps like Percolate provide structured tasting note fields, acidity, body, flavor, aftertaste, that give you prompts if you're stuck on words.
 4. **Taste again as it cools.** Come back to the same cup 10 minutes later and slurp again. Notice what changed.
 
 With consistent practice, the slurp becomes second nature. The more flavors and aromas you consciously analyze, the deeper your sensory memory gets. Over time you'll start catching things that once seemed invisible: delicate floral aromas, a faint stone fruit sweetness, or how the aftertaste shifts from one minute to the next.
@@ -106,7 +106,7 @@ For home use, a standard teaspoon is a workable substitute. A soup spoon holds s
 ## Frequently asked questions
 
 **Is slurping coffee the same as sipping it loudly?**
-No. A sip delivers liquid to the front of your mouth. A proper cupping slurp forcefully aspirates the coffee so it's aerosolized and sprayed across the entire palate -- roof of the mouth, back of the tongue, and throat -- while simultaneously pushing aromas retronasally. The loud noise is a byproduct of the air intake required to achieve that distribution.
+No. A sip delivers liquid to the front of your mouth. A proper cupping slurp forcefully aspirates the coffee so it's aerosolized and sprayed across the entire palate, roof of the mouth, back of the tongue, and throat, while simultaneously pushing aromas retronasally. The loud noise is a byproduct of the air intake required to achieve that distribution.
 
 **Do I need a special spoon to slurp coffee at home?**
 A proper cupping spoon is round and relatively deep, which holds just enough coffee for one clean slurp without overflow. In a pinch, a standard teaspoon or soup spoon works well. The spoon shape matters less than the slurping action itself.
@@ -115,7 +115,7 @@ A proper cupping spoon is round and relatively deep, which holds just enough cof
 Heat suppresses certain flavor compounds, particularly acids. As coffee cools from around 70°C to 40°C or below, those acids become more pronounced and sweeter or fruitier top notes open up. Professional cuppers taste each sample multiple times as it cools specifically to catch this evolution.
 
 **Should I spit or swallow when practicing slurping at home?**
-Either is fine for flavor evaluation -- spitting doesn't affect accuracy. Professional cuppers typically spit when evaluating dozens of samples in a single session to avoid caffeine overload. At home with two or three coffees, swallowing is perfectly normal and won't compromise your tasting.
+Either is fine for flavor evaluation, spitting doesn't affect accuracy. Professional cuppers typically spit when evaluating dozens of samples in a single session to avoid caffeine overload. At home with two or three coffees, swallowing is perfectly normal and won't compromise your tasting.
 
 **Can slurping help me get more out of a coffee I brew every day, not just during formal cuppings?**
-Yes. Taking even one deliberate slurp from a spoon before your first sip engages far more of your sensory system than drinking straight from the cup. Over time this trains your palate to detect subtler notes -- useful for logging cupping entries in an app like Percolate, where rating cups and adding notes helps build your personal taste profile across every bag you brew.
+Yes. Taking even one deliberate slurp from a spoon before your first sip engages far more of your sensory system than drinking straight from the cup. Over time this trains your palate to detect subtler notes, useful for logging cupping entries in an app like Percolate, where rating cups and adding notes helps build your personal taste profile across every bag you brew.

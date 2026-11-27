@@ -51,7 +51,7 @@ On the chemistry side, Kenyan coffee is believed to contain lower levels of citr
 
 The growing environment locks in the rest. Coffee plants in Kenya grow at 1,400m to 2,000m above sea level on volcanic soil full of nutrients, right on the equator, which means long days and cool nights. Those conditions produce coffee cherries with concentrated fruit acid and aromatic intensity.
 
-## What are SL28 and SL34 -- and why do they matter for flavor?
+## What are SL28 and SL34, and why do they matter for flavor?
 
 *Readers frequently ask:* "I keep seeing SL28 on Kenyan bags. What does that actually mean for what's in my cup?"
 
@@ -76,7 +76,7 @@ When you're reading a label, look beyond the grade. The washing station or farm 
 | Feature | Kenyan Coffee | Ethiopian Coffee |
 |---|---|---|
 | Primary varieties | SL28, SL34 | Heirloom landraces, Gesha |
-| Acidity type | Phosphoric / malic -- blackcurrant, grapefruit | Citric / tartaric -- lemon, peach, floral |
+| Acidity type | Phosphoric / malic, blackcurrant, grapefruit | Citric / tartaric, lemon, peach, floral |
 | Body | Medium-to-full, wine-like, syrupy | Light-to-medium, tea-like (washed) or heavy (natural) |
 | Savory notes | Common (tomato, blackcurrant) | Rare; more purely floral/fruity |
 | Processing | Almost exclusively washed (double-fermentation) | Washed, natural, honey, and anaerobic |

@@ -23,9 +23,9 @@ faqs:
   - q: "What is Bugisu coffee?"
     a: "Bugisu (also spelled Bugishu) is the name for washed Arabica coffee grown on the western slopes of Mount Elgon in eastern Uganda. It is Uganda's most recognized specialty-grade Arabica and is often described as having a clean, wine-like acidity with chocolate depth."
   - q: "Is Ugandan coffee good for espresso?"
-    a: "Yes. High-altitude Uganda Arabica--especially washed Bugisu--works well as espresso or in espresso blends. Its full body and dark fruit sweetness provide structure, while its acidity adds brightness without becoming sharp under pressure."
+    a: "Yes. High-altitude Uganda Arabica, especially washed Bugisu, works well as espresso or in espresso blends. Its full body and dark fruit sweetness provide structure, while its acidity adds brightness without becoming sharp under pressure."
   - q: "How does Ugandan coffee compare to Kenyan coffee?"
-    a: "Kenyan coffee is typically sharper and more citrus-forward, with a champagne-like brightness. Ugandan Arabica is rounder and heavier--closer to a full-bodied red wine--with darker fruit and more pronounced chocolate. Both are East African but occupy different ends of the acidity spectrum."
+    a: "Kenyan coffee is typically sharper and more citrus-forward, with a champagne-like brightness. Ugandan Arabica is rounder and heavier, closer to a full-bodied red wine, with darker fruit and more pronounced chocolate. Both are East African but occupy different ends of the acidity spectrum."
   - q: "What brewing method suits Ugandan coffee best?"
     a: "French press is the most common recommendation because metal mesh filters preserve Uganda's natural oils and heavy mouthfeel. Pour-over and espresso also work well for highlighting brightness and structure in washed lots. Cold brew is an excellent option for emphasizing the dark fruit body."
 published: true
@@ -39,7 +39,7 @@ Bold, sweet, and structured. In cup terms, you'll usually find deep chocolate, r
 
 Ugandan Arabica features fruity, wine-like acidity and medium body, with a flavor profile spanning caramel, spice, herbs, nuts, tropical fruit, dried fruit, and chocolate. The Robusta is a different cup: lower acidity, strong, bold, and bitter.
 
-For most specialty coffee drinkers building a home shelf, the Arabica lots -- and washed Bugisu from Mount Elgon in particular -- are what you'll encounter from quality-focused roasters.
+For most specialty coffee drinkers building a home shelf, the Arabica lots, and washed Bugisu from Mount Elgon in particular, are what you'll encounter from quality-focused roasters.
 
 ---
 
@@ -49,7 +49,7 @@ For most specialty coffee drinkers building a home shelf, the Arabica lots -- an
 
 Uganda is the world's sixth-largest coffee producer, growing mainly Robusta (85%) and Arabica (15%), with key growing areas including Buganda, Rwenzori, Bugisu, and Sebei. Robusta thrives in the lowlands; Arabica grows at high altitude on Mount Elgon and in the Rwenzoris.
 
-The region that matters most for specialty buyers is the Mount Elgon massif in the east. The mountain straddles both Uganda and Kenya and has two central growing regions: Bugisu and Kapchorwa. Bugisu Arabica, grown near Sipi Falls, is particularly sought after, with cultivation ranging from 1,300-2,200 meters above sea level -- an elevation that produces complex flavor.
+The region that matters most for specialty buyers is the Mount Elgon massif in the east. The mountain straddles both Uganda and Kenya and has two central growing regions: Bugisu and Kapchorwa. Bugisu Arabica, grown near Sipi Falls, is particularly sought after, with cultivation ranging from 1,300-2,200 meters above sea level, an elevation that produces complex flavor.
 
 The western side of the country adds another dimension. While Uganda is one of the countries where Robusta coffee originated, it is gaining increasing recognition for the quality of its Arabicas. Arabica grows mainly in three regions: the Rwenzori Mountains, Mount Elgon, and the West Nile. Mount Elgon washed lots tend toward chocolate and clean citrus acidity; Rwenzori naturals lean sweeter and fruitier.
 
@@ -81,7 +81,7 @@ Bugisu coffee has a cleaner mouthfeel and clearer flavor than other Ugandan vari
 
 Both processes greatly affect how the beans taste once brewed. The washed method produces clean, bright acidity; dry processing produces a more tart, wine-like acidity and fruitier flavors.
 
-For Uganda, washed Bugisu lots are clean, structured, and easy to brew consistently -- great for showcasing the origin on a V60 or Chemex. Natural-process lots from the Rwenzori tend to be sweeter, rounder, and more complex, leaning into dark dried fruits and caramel. If you're logging multiple bags from the same origin in Percolate, the process difference alone is worth noting in your cupping log entries. It will explain cup-to-cup variation that might otherwise look like inconsistency.
+For Uganda, washed Bugisu lots are clean, structured, and easy to brew consistently, great for showcasing the origin on a V60 or Chemex. Natural-process lots from the Rwenzori tend to be sweeter, rounder, and more complex, leaning into dark dried fruits and caramel. If you're logging multiple bags from the same origin in Percolate, the process difference alone is worth noting in your cupping log entries. It will explain cup-to-cup variation that might otherwise look like inconsistency.
 
 Arabica coffee grows on the high-altitude, fertile volcanic slopes of Mount Elgon in the Bugisu sub-region, and that volcanic terroir is part of why the mineral structure in a washed Bugisu can feel almost crystalline compared to naturals from the same area.
 
@@ -143,10 +143,10 @@ Ugandan Arabica is typically bold and structured with dark chocolate, dried frui
 Bugisu (also spelled Bugishu) is the name for washed Arabica coffee grown on the western slopes of Mount Elgon in eastern Uganda. It is Uganda's most recognized specialty-grade Arabica and is often described as having a clean, wine-like acidity with chocolate depth.
 
 **Is Ugandan coffee good for espresso?**
-Yes. High-altitude Uganda Arabica -- especially washed Bugisu -- works well as espresso or in espresso blends. Its full body and dark fruit sweetness provide structure, while its acidity adds brightness without becoming sharp under pressure.
+Yes. High-altitude Uganda Arabica, especially washed Bugisu, works well as espresso or in espresso blends. Its full body and dark fruit sweetness provide structure, while its acidity adds brightness without becoming sharp under pressure.
 
 **How does Ugandan coffee compare to Kenyan coffee?**
-Kenyan coffee is typically sharper and more citrus-forward, with a champagne-like brightness. Ugandan Arabica is rounder and heavier -- closer to a full-bodied red wine -- with darker fruit and more pronounced chocolate. Both are East African but occupy different ends of the acidity and body spectrum.
+Kenyan coffee is typically sharper and more citrus-forward, with a champagne-like brightness. Ugandan Arabica is rounder and heavier, closer to a full-bodied red wine, with darker fruit and more pronounced chocolate. Both are East African but occupy different ends of the acidity and body spectrum.
 
 **What brewing method suits Ugandan coffee best?**
 French press is the most common recommendation because metal mesh filters preserve Uganda's natural oils and heavy mouthfeel. Pour-over and espresso also work well for washed lots, and cold brew amplifies the dark fruit character well.

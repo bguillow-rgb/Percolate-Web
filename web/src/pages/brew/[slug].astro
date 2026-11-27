@@ -21,7 +21,7 @@ const usd = c.price_cents ? `$${(c.price_cents / 100).toFixed(2)}` : null;
 const title = c.full_name || c.title;
 const best = brews[0];
 
-const quick = `For ${title}, start with ${best.item.toLowerCase()} — ${best.reason.toLowerCase().replace(/\.$/, '')}. ` +
+const quick = `For ${title}, start with ${best.item.toLowerCase()}: ${best.reason.toLowerCase().replace(/\.$/, '')}. ` +
   `It is a ${roast || 'medium'} roast tasting of ${flav.join(', ')}${usd ? `, around ${usd}` : ''}.`;
 
 const related = coffees
@@ -33,15 +33,15 @@ const related = coffees
 const faqs = [
   { q: `How should I brew ${title}?`, a: `${brews.map((b) => b.item).join('; ')}. ${best.reason}` },
   { q: `What does ${title} taste like?`,
-    a: `${flav.join(', ')}. On the Percolate 1-5 scales it reads body ${a.body ?? '—'}, acidity ${a.acidity ?? '—'}, sweetness ${a.sweetness ?? '—'}${roast ? `, at a ${roast} roast` : ''}${a.process ? `, ${a.process} processed` : ''}.` },
+    a: `${flav.join(', ')}. On the Percolate 1-5 scales it reads body ${a.body ?? 'n/a'}, acidity ${a.acidity ?? 'n/a'}, sweetness ${a.sweetness ?? 'n/a'}${roast ? `, at a ${roast} roast` : ''}${a.process ? `, ${a.process} processed` : ''}.` },
   { q: `What should I eat with it?`,
-    a: foods.length ? `${foods[0].item} — ${foods[0].reason}` : `Keep the food simple; a ${roast || 'medium'} roast with ${flav[0]} notes is easiest alongside plain pastry rather than anything sweet enough to compete.` },
+    a: foods.length ? `${foods[0].item}: ${foods[0].reason}` : `Keep the food simple; a ${roast || 'medium'} roast with ${flav[0]} notes is easiest alongside plain pastry rather than anything sweet enough to compete.` },
 ];
 const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
 <BaseLayout
-  title={`How to Brew ${title} — Ratio, Grind & Method`}
+  title={`How to Brew ${title}: Ratio, Grind & Method`}
   description={`Brew guide for ${title}: curated recipe with ratio and grind, why it suits this coffee, its tasting profile and food pairings.`}
   path={`/brew/${c.id}`}
 >
@@ -82,14 +82,14 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage',
       {a.acidity >= 4 ? ' This one is bright, so if it reads sour rather than sweet, grind finer or raise the water temperature before you touch the ratio.' : ''}
       {a.acidity != null && a.acidity <= 2 ? ' Acidity is low here, so a coarser grind or cooler water will keep it from turning flat and bitter.' : ''}
       {a.body >= 4 ? ' The heavy body means it tolerates a longer contact time than a delicate cup would.' : ''}
-      {roast === 'dark' || roast === 'medium-dark' ? ' Darker roasts extract fast — pull back before you push further.' : ''}
+      {roast === 'dark' || roast === 'medium-dark' ? ' Darker roasts extract fast, pull back before you push further.' : ''}
       {roast === 'light' ? ' Light roasts are dense; hotter water and a longer ratio open them up.' : ''}
     </p>
 
     {foods.length > 0 && (
       <>
         <h2>What to eat with it</h2>
-        <ul>{foods.map((f) => (<li><strong>{f.item}</strong> — {f.reason}</li>))}</ul>
+        <ul>{foods.map((f) => (<li><strong>{f.item}</strong>, {f.reason}</li>))}</ul>
       </>
     )}
 
@@ -108,8 +108,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage',
     <ul>
       {related.map(({ o, n }) => (
         <li>
-          <a href={`/brew/${o.id}`}>How to brew {o.full_name || o.title}</a>
-          {n > 0 ? ` — shares ${n} flavor note${n > 1 ? 's' : ''} with this one` : ''}
+          <a href={`/brew/${o.id}`}>How to brew {o.full_name || o.title}</a>{n > 0 ? `, shares ${n} flavor note${n > 1 ? 's' : ''} with this one` : ''}
         </li>
       ))}
       <li><a href="/brew">All brew guides</a></li>

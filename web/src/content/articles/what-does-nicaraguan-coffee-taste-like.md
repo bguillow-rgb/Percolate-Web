@@ -21,11 +21,11 @@ faqs:
   - q: "Is Nicaraguan coffee strong or mild?"
     a: "Nicaraguan coffee is mild to moderate in both acidity and caffeine impact. It has a smooth, balanced profile rather than an aggressive or polarizing one, which makes it well-suited to everyday brewing and approachable for a wide range of palates."
   - q: "What roast level is best for Nicaraguan coffee?"
-    a: "Medium roast is the sweet spot for most Nicaraguan beans -- it preserves the origin's caramel sweetness and gentle fruit notes while adding enough body for clarity. Light roast highlights floral and citrus brightness; dark roast deepens the cocoa but risks masking the origin character."
+    a: "Medium roast is the sweet spot for most Nicaraguan beans, it preserves the origin's caramel sweetness and gentle fruit notes while adding enough body for clarity. Light roast highlights floral and citrus brightness; dark roast deepens the cocoa but risks masking the origin character."
   - q: "How does Nicaraguan coffee compare to Colombian coffee?"
     a: "Both are balanced, medium-bodied Central and South American origins, but Nicaragua tends to be slightly sweeter and less sharp than many Colombian lots. Colombian coffee often carries brighter red-fruit acidity; Nicaraguan coffee leans toward caramel, nuts, and mild citrus with a cleaner finish."
   - q: "What brewing method works best for Nicaraguan coffee?"
-    a: "Pour over highlights Nicaraguan coffee's clarity and brightness, French press brings out its fuller chocolate and nut depth, and drip brewing delivers a smooth everyday cup. All standard home brew methods perform well with this origin -- it's unusually versatile."
+    a: "Pour over highlights Nicaraguan coffee's clarity and brightness, French press brings out its fuller chocolate and nut depth, and drip brewing delivers a smooth everyday cup. All standard home brew methods perform well with this origin, it's unusually versatile."
   - q: "What coffee varieties grow in Nicaragua?"
     a: "Nicaragua grows predominantly Arabica, with Bourbon and Caturra as the most common varieties. Catuai is also widely planted. The country also produces Maragogype, a large-bean variety known for exceptional depth of flavor and balanced acidity."
 published: true
@@ -45,7 +45,7 @@ A drinker trying a Nicaraguan medium roast encounters sweetness, balance, and cl
 
 ## How do roast level and processing change what's in the cup?
 
-*A question we hear often:* "I've seen Nicaraguan bags at light, medium, and dark roasts -- do they taste totally different?"
+*A question we hear often:* "I've seen Nicaraguan bags at light, medium, and dark roasts, do they taste totally different?"
 
 Yes, meaningfully so. Lighter roasts highlight floral and citrusy notes, while darker roasts bring out deeper cocoa and caramel tones. As a rough guide:
 
@@ -64,7 +64,7 @@ Processing method is the other major variable. Most Nicaraguan exports are washe
 
 *This one comes up a lot:* buyers receive two bags both labeled "Nicaragua" and find they taste like completely different origins.
 
-Nicaraguan coffee is known for its diverse flavor profile, and different regions genuinely do taste different. Whether grown on volcanic slopes in the northern mountains or in shaded valleys of the central highlands, Nicaraguan beans tend toward a balance of acidity, sweetness, and body -- but the specific expression shifts considerably by growing zone.
+Nicaraguan coffee is known for its diverse flavor profile, and different regions genuinely do taste different. Whether grown on volcanic slopes in the northern mountains or in shaded valleys of the central highlands, Nicaraguan beans tend toward a balance of acidity, sweetness, and body, but the specific expression shifts considerably by growing zone.
 
 **Jinotega** is the country's coffee heartland and the region you'll see most often on specialty bags. Higher altitude and a cooler climate slow down maturation, giving the coffee more time to draw minerals from the soil and develop flavor. Expect the richest sweetness and most complex fruit notes from this region.
 
@@ -72,7 +72,7 @@ Nicaraguan coffee is known for its diverse flavor profile, and different regions
 
 **Matagalpa** sits adjacent to Jinotega and shares similar altitude characteristics. Coffees from this northern corridor often carry a sweet, berry-like profile with hints of citrus and green apple, and are typically well-balanced with a smooth finish.
 
-Nicaragua's volcanic soils add a subtle minerality, and shade-grown practices enhance flavor depth -- two factors that contribute to the layered complexity you get even from everyday lots.
+Nicaragua's volcanic soils add a subtle minerality, and shade-grown practices enhance flavor depth, two factors that contribute to the layered complexity you get even from everyday lots.
 
 ---
 
@@ -90,7 +90,7 @@ Nicaragua has also begun to produce small lots of Gesha and other emerging varie
 
 ## How does Nicaraguan coffee compare to other Central American origins?
 
-*Readers frequently ask:* "I already like Guatemalan and Costa Rican coffee -- is Nicaraguan going to taste similar or completely different?"
+*Readers frequently ask:* "I already like Guatemalan and Costa Rican coffee, is Nicaraguan going to taste similar or completely different?"
 
 Closer than you might expect, but with its own identity. Here's a quick side-by-side of Central American character:
 
@@ -110,7 +110,7 @@ Nicaragua sits between Guatemala's complexity and Costa Rica's brightness. It's 
 
 One of Nicaragua's genuine advantages is how forgiving it is across brew methods. Pour over highlights clarity and citrus brightness. Drip produces smooth, structured everyday balance. French press brings fuller body with cocoa and nut depth. Espresso delivers balanced sweetness with restrained acidity.
 
-For pour over, a ratio of 1:16 at 200-203 degrees F produces the full stone fruit and caramel profile with clarity. French press at the same temperature produces a heavier body with a chocolate undertone that emphasizes the sweetness. Use a medium grind for both, and don't go too coarse -- Nicaragua's gentler flavor compounds are easy to under-extract.
+For pour over, a ratio of 1:16 at 200-203 degrees F produces the full stone fruit and caramel profile with clarity. French press at the same temperature produces a heavier body with a chocolate undertone that emphasizes the sweetness. Use a medium grind for both, and don't go too coarse. Nicaragua's gentler flavor compounds are easy to under-extract.
 
 If you're using Percolate to log your bags, the cupping note fields for body and acidity are where Nicaraguan coffees tend to score distinctly: medium body and low-moderate acidity compared to African origins brewed at the same roast level. Over a few bags, your taste profile will start to reflect whether you lean toward this sweet-balanced style or prefer the brighter intensity of East African origins.
 
@@ -124,7 +124,7 @@ Both. This is one of the few origins that excels as a daily drinker without bein
 
 According to specialty coffee industry data, Nicaragua consistently earns Cup of Excellence awards. Everyday lots remain affordably priced relative to the cup quality they deliver, typically landing in the same range as Guatemalan and Honduran single origins, well below the premium you'd pay for a comparable Ethiopian or Panamanian Gesha.
 
-If you're managing multiple open bags and want a reliable neutral anchor that pairs well with anything -- breakfast, dessert, black or with milk -- a Nicaraguan medium roast is hard to argue against.
+If you're managing multiple open bags and want a reliable neutral anchor that pairs well with anything, breakfast, dessert, black or with milk, a Nicaraguan medium roast is hard to argue against.
 
 ---
 
@@ -134,13 +134,13 @@ If you're managing multiple open bags and want a reliable neutral anchor that pa
 Yes. Its balanced flavor and smooth profile make it a great option for beginners. It doesn't have the polarizing brightness of high-altitude East African coffees or the heavy earthiness of some Indonesian lots, so it meets most palates where they are.
 
 **What does Nicaraguan coffee taste like in an espresso?**
-As espresso, Nicaraguan coffee typically produces a sweet, low-acidity shot with good crema and chocolate-caramel undertones. It's less intense than a Kenyan espresso and less heavy than a natural Ethiopian -- a well-balanced middle ground that also plays well with milk in lattes and flat whites.
+As espresso, Nicaraguan coffee typically produces a sweet, low-acidity shot with good crema and chocolate-caramel undertones. It's less intense than a Kenyan espresso and less heavy than a natural Ethiopian, a well-balanced middle ground that also plays well with milk in lattes and flat whites.
 
 **Is Nicaraguan coffee strong?**
 Nicaraguan coffee tends to be mild to moderate in acidity and body, with a smooth profile. Strength is a function of your brew ratio rather than origin, but Nicaraguan coffee at a standard ratio (1:15 to 1:17) will feel balanced and smooth rather than aggressive.
 
 **Why does my Nicaraguan bag taste flat?**
-The most likely culprits are age (check the roast date -- specialty Nicaraguan is best within four to eight weeks of roast) or too coarse a grind. Nicaragua's gentle flavor compounds are easy to under-extract; if the cup tastes thin or hollow, dial your grind finer by one step before changing anything else.
+The most likely culprits are age (check the roast date, specialty Nicaraguan is best within four to eight weeks of roast) or too coarse a grind. Nicaragua's gentle flavor compounds are easy to under-extract; if the cup tastes thin or hollow, dial your grind finer by one step before changing anything else.
 
 **What does the Jinotega region taste like specifically?**
-Beans from the northwestern Jinotega region are known for a deep and sweet flavor. Within that, expect more pronounced fruit character -- stone fruit, mild berry -- versus the nuttier, chocolate-forward profile you'd find in Nueva Segovia lots. Jinotega is the region most commonly called out on premium specialty bags.
+Beans from the northwestern Jinotega region are known for a deep and sweet flavor. Within that, expect more pronounced fruit character, stone fruit, mild berry, versus the nuttier, chocolate-forward profile you'd find in Nueva Segovia lots. Jinotega is the region most commonly called out on premium specialty bags.

@@ -39,13 +39,13 @@ Yirgacheffe shows up on more specialty bags than almost any other regional name,
 
 ## What does Yirgacheffe coffee actually taste like?
 
-*A question we hear often:* "I bought a Yirgacheffe and expected Ethiopian fruit bomb -- is it supposed to taste like Earl Grey?"
+*A question we hear often:* "I bought a Yirgacheffe and expected Ethiopian fruit bomb, is it supposed to taste like Earl Grey?"
 
-Yes, almost. Yirgacheffe is a district in the Gedeo Zone in southern Ethiopia. Its coffee is characterised by jasmine, citrus, bergamot, and berries -- a profile often described as wine-like or tea-like in its lightness. That bergamot quality is why the Earl Grey comparison shows up constantly in cupping notes: bergamot citrus combined with jasmine produces the tea-like descriptor you see on bag after bag.
+Yes, almost. Yirgacheffe is a district in the Gedeo Zone in southern Ethiopia. Its coffee is characterised by jasmine, citrus, bergamot, and berries, a profile often described as wine-like or tea-like in its lightness. That bergamot quality is why the Earl Grey comparison shows up constantly in cupping notes: bergamot citrus combined with jasmine produces the tea-like descriptor you see on bag after bag.
 
-The most recognisable note is jasmine. Washed Yirgacheffe is the reference cup for floral specialty coffee, and the most consistently identified note is intense jasmine -- comparable to high-quality jasmine tea or actual jasmine flowers. Underneath those florals sit lemon and lime brightness, a clean citrus acidity that keeps the cup feeling light. Stone fruit notes (peach and apricot) also appear in many lots, particularly from higher-altitude farms.
+The most recognisable note is jasmine. Washed Yirgacheffe is the reference cup for floral specialty coffee, and the most consistently identified note is intense jasmine, comparable to high-quality jasmine tea or actual jasmine flowers. Underneath those florals sit lemon and lime brightness, a clean citrus acidity that keeps the cup feeling light. Stone fruit notes (peach and apricot) also appear in many lots, particularly from higher-altitude farms.
 
-Body is deliberately light. Yirgacheffe is bright, aromatic, and acidic -- the opposite of what most people picture when they think "strong coffee."
+Body is deliberately light. Yirgacheffe is bright, aromatic, and acidic, the opposite of what most people picture when they think "strong coffee."
 
 ---
 
@@ -53,7 +53,7 @@ Body is deliberately light. Yirgacheffe is bright, aromatic, and acidic -- the o
 
 The washed process produces Yirgacheffe's most iconic expression: a transparent cup where you can taste the terroir with clarity. Pronounced jasmine and orange blossom aromatics, a sparkling lemon-bergamot acidity, a delicate tea-like body, and a long sweet finish that often lands on lavender or honeysuckle.
 
-Much of what we call "floral" flavour in the cup is retronasal olfaction -- volatile aroma compounds from the coffee travelling up the back of the throat to the olfactory receptors after swallowing. Washed processing preserves the delicate volatile compounds that carry those jasmine and bergamot notes. Aggressive extraction muddies those notes fast. Over-extraction or excess heat strips a Yirgacheffe of its character quickly because the aromatic complexity is fragile.
+Much of what we call "floral" flavour in the cup is retronasal olfaction, volatile aroma compounds from the coffee travelling up the back of the throat to the olfactory receptors after swallowing. Washed processing preserves the delicate volatile compounds that carry those jasmine and bergamot notes. Aggressive extraction muddies those notes fast. Over-extraction or excess heat strips a Yirgacheffe of its character quickly because the aromatic complexity is fragile.
 
 According to specialty coffee scoring data, most Yirgacheffe comes from smallholder farms of 0.5-2 hectares using traditional methods. The region consistently scores among the highest Ethiopian coffees in specialty grading, regularly reaching 85+ points.
 
@@ -61,11 +61,11 @@ According to specialty coffee scoring data, most Yirgacheffe comes from smallhol
 
 ## How does natural-process Yirgacheffe taste differently?
 
-*Readers frequently ask:* "The bag says 'natural Yirgacheffe' -- should I expect the same thing?"
+*Readers frequently ask:* "The bag says 'natural Yirgacheffe', should I expect the same thing?"
 
 Not at all. Natural processing turns Yirgacheffe's delicate character into something bolder and more fruit-forward. Sun-dried naturals typically show intense tropical fruit (mango, papaya), berry sweetness (blueberry, strawberry), and a heavier, creamier body than their washed counterparts. The floral notes remain, but they sit beneath ripe fruit flavours that make natural Yirgacheffe accessible to consumers who prefer sweeter, more approachable coffees.
 
-Most classic Yirgacheffe coffees are washed, which gives them the clean, tea-like, floral profile the coffee is known for. When you see a "natural" designation on a Yirgacheffe bag, expect jammy fruit -- still complex, still high-quality, but a different experience.
+Most classic Yirgacheffe coffees are washed, which gives them the clean, tea-like, floral profile the coffee is known for. When you see a "natural" designation on a Yirgacheffe bag, expect jammy fruit, still complex, still high-quality, but a different experience.
 
 | Attribute | Washed Yirgacheffe | Natural Yirgacheffe |
 |---|---|---|
@@ -85,7 +85,7 @@ Most classic Yirgacheffe coffees are washed, which gives them the clean, tea-lik
 
 Yirgacheffe coffee is grown between 1,700 and 2,200 metres in Ethiopia's Gedeo zone. Heirloom varietals, washed processing at micro-stations, and high-altitude terroir give it a tea-like body, light mouthfeel, and bright floral acidity.
 
-Within Yirgacheffe, sub-regions produce meaningfully different cups. Gedeb tends toward stone-fruit undertones and exceptional sweetness, while Chelba and Aricha run more tropical fruit-forward. If you log your bags in Percolate's shelf, adding a note in your cupping log about the washing station or sub-region -- not just "Yirgacheffe" -- will make your entries more useful over time, especially when comparing two bags from the same importer across seasons.
+Within Yirgacheffe, sub-regions produce meaningfully different cups. Gedeb tends toward stone-fruit undertones and exceptional sweetness, while Chelba and Aricha run more tropical fruit-forward. If you log your bags in Percolate's shelf, adding a note in your cupping log about the washing station or sub-region, not just "Yirgacheffe", will make your entries more useful over time, especially when comparing two bags from the same importer across seasons.
 
 The combination of altitude, soil, moisture, and shade creates conditions for slow cherry maturation, which drives Yirgacheffe's complex and delicate flavour development.
 
@@ -95,7 +95,7 @@ The combination of altitude, soil, moisture, and shade creates conditions for sl
 
 Ethiopia as a whole produces remarkable coffee, and we cover its character in our [Ethiopian coffee flavor guide](/what-does-ethiopian-coffee-taste-like). Yirgacheffe earns its own article because its identity within Ethiopia is so distinct. It is not the largest coffee-producing region and not the most expensive, but by most measures of international specialty recognition, it is the most famous coffee region on earth. The name appears on more specialty bags than any other single regional designator.
 
-Coffee professionals worldwide use "Yirgacheffe-like" as shorthand for a specific flavour profile: floral, citrus-bright, tea-like, refined. That level of terroir recognition for a single district is comparable to Burgundy in wine. The wild heirloom varieties grown there -- plants that have never been industrially crossed -- contribute a genetic diversity that produces a complexity of aroma compounds many cultivated varieties cannot match.
+Coffee professionals worldwide use "Yirgacheffe-like" as shorthand for a specific flavour profile: floral, citrus-bright, tea-like, refined. That level of terroir recognition for a single district is comparable to Burgundy in wine. The wild heirloom varieties grown there, plants that have never been industrially crossed, contribute a genetic diversity that produces a complexity of aroma compounds many cultivated varieties cannot match.
 
 ---
 
@@ -109,11 +109,11 @@ Look for bags roasted within the past three to six weeks, and check the roast da
 
 ## How should I brew Yirgacheffe to get the most from it?
 
-*Readers frequently ask:* "I brewed my Yirgacheffe in a French press and it tasted muddy -- what went wrong?"
+*Readers frequently ask:* "I brewed my Yirgacheffe in a French press and it tasted muddy, what went wrong?"
 
 Immersion brewing is not ideal for washed Yirgacheffe. The body is already light; adding sediment and oils from a French press muddies clarity without adding anything the coffee needs. Use fresh-roasted and fresh-ground Yirgacheffe to get the full aromatics. Its floral and citrus profile also makes it good for cold brew or iced coffee. With hot water, avoid over-extraction or you lose the more delicate fruity flavours.
 
-A V60 or Chemex at 90-93°C, a medium-fine grind, and a 1:15 to 1:16 coffee-to-water ratio gives the best balance of clarity and extraction. You can dial in those fundamentals using our [coffee-to-water ratio guide](/coffee-to-water-ratio-guide) and our [coffee grind size chart](/coffee-grind-size-by-brew-method). For iced applications, [Japanese iced coffee](/what-is-japanese-iced-coffee) (flash brew) works particularly well with washed Yirgacheffe -- the rapid chill locks in the floral aromatics before they volatilise.
+A V60 or Chemex at 90-93°C, a medium-fine grind, and a 1:15 to 1:16 coffee-to-water ratio gives the best balance of clarity and extraction. You can dial in those fundamentals using our [coffee-to-water ratio guide](/coffee-to-water-ratio-guide) and our [coffee grind size chart](/coffee-grind-size-by-brew-method). For iced applications, [Japanese iced coffee](/what-is-japanese-iced-coffee) (flash brew) works particularly well with washed Yirgacheffe, the rapid chill locks in the floral aromatics before they volatilise.
 
 ---
 

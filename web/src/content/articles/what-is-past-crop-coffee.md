@@ -23,7 +23,7 @@ faqs:
   - q: "How long is green coffee considered fresh?"
     a: "Most specialty roasters consider green coffee fresh for six to twelve months after harvest and processing. Beyond that window, it is generally labeled past crop, though well-packaged beans in cool, dry conditions can hold quality close to that one-year mark."
   - q: "Is past crop coffee bad?"
-    a: "Not necessarily. Well-stored past-crop coffee can still be usable and even cup above specialty grade. The concern is that its most exciting characteristics -- floral aromas, citrus acidity, ripe-fruit sweetness -- are typically muted compared to fresh-crop beans."
+    a: "Not necessarily. Well-stored past-crop coffee can still be usable and even cup above specialty grade. The concern is that its most exciting characteristics, floral aromas, citrus acidity, ripe-fruit sweetness, are typically muted compared to fresh-crop beans."
   - q: "How can I tell if a bag of roasted coffee was made from past crop beans?"
     a: "You usually cannot tell from the bag alone. Look for a roast date and ask the roaster about their green sourcing. Roasters who publish crop year, harvest date, or arrival date on their bags or websites are giving you the clearest freshness signal."
   - q: "What is the difference between past crop and old crop coffee?"
@@ -57,7 +57,7 @@ Older past-crop coffee has less sweetness, less acidity, and less body than fres
 | **Current crop** | Still within the accepted freshness window | 6-12 months |
 | **Past crop** | Previous harvest year's green coffee | 12+ months |
 | **Old crop** | Beans two or more harvests back | 24+ months |
-| **Aged coffee** (intentional) | Deliberately held and conditioned -- e.g., Monsoon Malabar | Varies; done on purpose |
+| **Aged coffee** (intentional) | Deliberately held and conditioned, e.g., Monsoon Malabar | Varies; done on purpose |
 
 Fresh-crop coffee is bright in flavor and vivid in color. Over the coming months, those properties fade. A washed coffee moves from vivid grey-green to pale beige. Flavors mute, aromas become less lively, and the coffee seems less exciting overall.
 

@@ -24,13 +24,13 @@ faqs:
   - q: "How can I tell if my coffee has gone stale?"
     a: "The clearest signs are a flat or papery aroma when you open the container, reduced bloom during brewing (little or no CO2 bubbling), and a dull, lifeless cup that lacks brightness, sweetness, or complexity."
   - q: "Is it better to leave beans in the original bag or transfer them?"
-    a: "If the original bag has a resealable zipper and a one-way valve, keep the beans in it and squeeze out excess air after each use. Otherwise, transfer to an airtight, opaque canister -- light and oxygen are both enemies of freshness."
+    a: "If the original bag has a resealable zipper and a one-way valve, keep the beans in it and squeeze out excess air after each use. Otherwise, transfer to an airtight, opaque canister, light and oxygen are both enemies of freshness."
   - q: "Does refrigerating an open bag of coffee help?"
     a: "No. The fridge introduces humidity and can cause the beans to absorb fridge odors. For coffee you plan to use within 2-3 weeks, a room-temperature airtight container kept away from heat and light is the right call. Freeze only if you won't finish the bag within three weeks."
 published: true
 ---
 
-Once you break the seal on a bag of specialty coffee, a quiet countdown begins. The roaster's work -- weeks of sourcing, drying, and precision roasting -- starts unraveling the moment oxygen reaches those beans.
+Once you break the seal on a bag of specialty coffee, a quiet countdown begins. The roaster's work, weeks of sourcing, drying, and precision roasting, starts unraveling the moment oxygen reaches those beans.
 
 ## What's actually happening when coffee "goes stale"?
 
@@ -38,21 +38,21 @@ Coffee staling isn't a single event. It's a cascade of overlapping chemical proc
 
 Staling is the progressive degradation of the aromatic volatile compounds that define roasted coffee's flavor, driven primarily by three interacting processes: lipid oxidation (rancidity), CO2 loss (which carries volatile aromatics with it), and moisture absorption.
 
-Oxidation breaks down the volatile aroma compounds in the bean -- the compounds responsible for the complexity, sweetness, and fruitiness that characterize a good specialty coffee. The longer coffee is exposed to oxygen, the flatter the profile becomes. Fatty compounds turn rancid, aldehydes evaporate, and the fresh bright notes disappear first. What remains is a flat, sometimes cardboard-like taste that tells you nothing about where the bean came from.
+Oxidation breaks down the volatile aroma compounds in the bean, the compounds responsible for the complexity, sweetness, and fruitiness that characterize a good specialty coffee. The longer coffee is exposed to oxygen, the flatter the profile becomes. Fatty compounds turn rancid, aldehydes evaporate, and the fresh bright notes disappear first. What remains is a flat, sometimes cardboard-like taste that tells you nothing about where the bean came from.
 
 Before you open the bag, a good roaster has already slowed this process with nitrogen-flushed packaging and one-way valves that let CO2 escape without letting oxygen in. The moment the seal breaks, that protection ends.
 
 ## So how long does an open bag of whole beans actually last?
 
-*A question we hear often:* "I have a bag I opened two weeks ago -- is it still worth brewing?"
+*A question we hear often:* "I have a bag I opened two weeks ago, is it still worth brewing?"
 
-For whole beans, the answer depends on storage, but the general framework is reliable. For most specialty coffees, the optimal consumption window falls between seven and thirty days after roasting -- CO2 has largely dissipated, the bean has settled, and the aroma is at its peak. Opening the bag doesn't reset that clock; it accelerates it.
+For whole beans, the answer depends on storage, but the general framework is reliable. For most specialty coffees, the optimal consumption window falls between seven and thirty days after roasting. CO2 has largely dissipated, the bean has settled, and the aroma is at its peak. Opening the bag doesn't reset that clock; it accelerates it.
 
 A practical staling timeline for whole beans after the bag is first opened:
 
 | Time Since Opening | What You'll Notice in the Cup |
 |---|---|
-| Day 1-7 | Peak flavor -- full aroma, clean bloom, vivid tasting notes |
+| Day 1-7 | Peak flavor, full aroma, clean bloom, vivid tasting notes |
 | Day 7-14 | Subtle flattening; fragrance on dry grounds starts to fade |
 | Day 14-21 | Noticeable drop in brightness and sweetness; complexity muted |
 | Day 21-30 | Flat, papery; loses origin character; still drinkable |
@@ -60,7 +60,7 @@ A practical staling timeline for whole beans after the bag is first opened:
 
 That window shifts based on how you store the beans. Even under ideal conditions, whole beans lose approximately 50% of primary volatile aroma compounds within 2 weeks of roasting without vacuum sealing.
 
-## What about ground coffee -- how fast does an open bag go stale?
+## What about ground coffee, how fast does an open bag go stale?
 
 *This one comes up a lot:* whether pre-ground coffee follows the same rules as whole beans once opened.
 
@@ -70,14 +70,14 @@ This is why specialty coffee culture has settled firmly on the "grind just befor
 
 ## Does it matter how I open and reseal the bag each time?
 
-Yes, significantly. Every time you open the bag, you introduce a fresh burst of oxygen. A bag you open daily for two weeks is more oxidized than one opened twice. The mechanics here mirror what our article on [what is the one-way valve on a coffee bag](/what-is-a-one-way-valve-on-coffee-bag) covers -- the valve protects outbound CO2 flow but doesn't block oxygen once you're resealing manually.
+Yes, significantly. Every time you open the bag, you introduce a fresh burst of oxygen. A bag you open daily for two weeks is more oxidized than one opened twice. The mechanics here mirror what our article on [what is the one-way valve on a coffee bag](/what-is-a-one-way-valve-on-coffee-bag) covers, the valve protects outbound CO2 flow but doesn't block oxygen once you're resealing manually.
 
 Practical habits that make a measurable difference:
 
 - Squeeze the bag before resealing to push out as much air as possible.
 - Roll the top down tightly if the bag has a zipper. Don't leave it loosely folded.
 - Transfer to an airtight, opaque canister if your bag doesn't reseal well. Glass lets light in, so skip it.
-- Keep the bag away from your stove or espresso machine -- heat spikes accelerate oxidation with every nearby brew session.
+- Keep the bag away from your stove or espresso machine, heat spikes accelerate oxidation with every nearby brew session.
 
 The simplest measure is an airtight storage container. Vacuum containers are more effective but not necessary for most home brewers.
 
@@ -85,23 +85,23 @@ The simplest measure is an airtight storage container. Vacuum containers are mor
 
 *Readers frequently ask:* whether sticking an open bag in the fridge buys more time.
 
-Refrigeration is the wrong move for an open bag. For coffee you'll use within 2-3 weeks, a room-temperature airtight container away from light and heat is the right call. Cold air holds less moisture, but every time a cold bag returns to room temperature, condensation forms -- and moisture accelerates staling just as oxygen does.
+Refrigeration is the wrong move for an open bag. For coffee you'll use within 2-3 weeks, a room-temperature airtight container away from light and heat is the right call. Cold air holds less moisture, but every time a cold bag returns to room temperature, condensation forms, and moisture accelerates staling just as oxygen does.
 
-Freezing is a different story, but only for beans you won't use soon. If you won't finish the bag within three weeks, freezing in an airtight container -- ideally portioned into single-use doses -- is the most effective long-term method. Thaw briefly at room temperature before grinding, and never refreeze thawed coffee. Our guide on [whether you can freeze coffee beans](/can-you-freeze-coffee-beans) walks through the right technique.
+Freezing is a different story, but only for beans you won't use soon. If you won't finish the bag within three weeks, freezing in an airtight container, ideally portioned into single-use doses, is the most effective long-term method. Thaw briefly at room temperature before grinding, and never refreeze thawed coffee. Our guide on [whether you can freeze coffee beans](/can-you-freeze-coffee-beans) walks through the right technique.
 
 ## How does specialty coffee stale differently than commodity coffee?
 
 Cheap bulk coffee has typically already lost most of its aroma compounds before reaching you, through long storage, blending, and industrial roasting. There's little left to lose. Specialty coffee is built on a layered profile that depends on those volatile compounds that oxidation breaks down first.
 
-The more complex the coffee, the more it has to lose -- and the more you'll notice when it's gone. A $28 natural-process Ethiopian that tasted like blueberry jam on day five can taste like generic brown water by week four. This is one of the core reasons specialty roasters print roast dates: not as a "best before" marker, but as a guide to the flavor window. Our [roast date freshness guide](/coffee-roast-date-freshness-window) covers the full picture from roast to peak to decline.
+The more complex the coffee, the more it has to lose, and the more you'll notice when it's gone. A $28 natural-process Ethiopian that tasted like blueberry jam on day five can taste like generic brown water by week four. This is one of the core reasons specialty roasters print roast dates: not as a "best before" marker, but as a guide to the flavor window. Our [roast date freshness guide](/coffee-roast-date-freshness-window) covers the full picture from roast to peak to decline.
 
-Coffee is shelf-stable after roasting -- it doesn't spoil through enzymatic or microbial processes. But in the specialty coffee world, the chemical and physical changes that happen after roasting produce staling: a perceptible, negative shift in flavor that accumulates over time and affects the quality of the brew.
+Coffee is shelf-stable after roasting, it doesn't spoil through enzymatic or microbial processes. But in the specialty coffee world, the chemical and physical changes that happen after roasting produce staling: a perceptible, negative shift in flavor that accumulates over time and affects the quality of the brew.
 
 ## What's the most useful number to remember from all of this?
 
 Open bag, whole beans, two weeks. That's the window where most specialty coffee is still delivering the flavor the roaster intended. You have a soft outer band of another week or so where the coffee is still good, just mellower. After that, you're in diminishing-returns territory regardless of origin or price.
 
-Managing multiple open bags across different roasters and origins is exactly the kind of thing [Percolate](https://www.percolateapp.com) helps with -- your coffee shelf tracks each bag you own and shows a freshness state (Fresh, Peak, or Fading) for each one, so you're never guessing which bag is still in its prime window and which one to prioritize this week.
+Managing multiple open bags across different roasters and origins is exactly the kind of thing [Percolate](https://www.percolateapp.com) helps with, your coffee shelf tracks each bag you own and shows a freshness state (Fresh, Peak, or Fading) for each one, so you're never guessing which bag is still in its prime window and which one to prioritize this week.
 
 ---
 
@@ -117,7 +117,7 @@ Yes. The moment you break the seal, oxygen begins reacting with the bean's volat
 The clearest signs are a flat or papery aroma when you open the container, reduced bloom during brewing (little or no CO2 bubbling), and a dull, lifeless cup that lacks brightness, sweetness, or complexity.
 
 **Is it better to leave beans in the original bag or transfer them?**
-If the original bag has a resealable zipper and a one-way valve, keep the beans in it and squeeze out excess air after each use. Otherwise, transfer to an airtight, opaque canister -- light and oxygen are both enemies of freshness.
+If the original bag has a resealable zipper and a one-way valve, keep the beans in it and squeeze out excess air after each use. Otherwise, transfer to an airtight, opaque canister, light and oxygen are both enemies of freshness.
 
 **Does refrigerating an open bag of coffee help?**
 No. The fridge introduces humidity and can cause the beans to absorb fridge odors. For coffee you plan to use within 2-3 weeks, a room-temperature airtight container kept away from heat and light is the right call. Freeze only if you won't finish the bag within three weeks.

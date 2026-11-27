@@ -90,9 +90,9 @@ An 8 oz cup of Honduran coffee contains around 95 milligrams of caffeine, on par
 
 Main coffee varietals in Honduras include Typica, Bourbon, Caturra, Catuai, and Pacas, according to World Coffee Research. Bourbon and Catuai are the workhorses: reliable sweetness, good yield, widely grown. For something more distinctive, look for:
 
-- **Parainema** -- Parainema offers a complex flavor profile with hints of honey, honeysuckle, Concord grapes, lemon peel, and jasmine, and is quickly becoming a popular specialty coffee.
-- **Gesha** -- grown in small quantities in Opalaca; expect jasmine, bergamot, and delicate tropical fruit at a higher price point.
-- **IHCAFE 90** -- a rust-resistant hybrid that produces cleaner cups than its disease-management origins might suggest; common in Copán.
+- **Parainema**. Parainema offers a complex flavor profile with hints of honey, honeysuckle, Concord grapes, lemon peel, and jasmine, and is quickly becoming a popular specialty coffee.
+- **Gesha**, grown in small quantities in Opalaca; expect jasmine, bergamot, and delicate tropical fruit at a higher price point.
+- **IHCAFE 90**, a rust-resistant hybrid that produces cleaner cups than its disease-management origins might suggest; common in Copán.
 
 If you're scanning a bag with Percolate, the variety field is worth filling in. Over multiple bags you'll see whether you consistently lean toward Bourbon's caramel sweetness or Parainema's floral complexity.
 

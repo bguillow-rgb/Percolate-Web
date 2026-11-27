@@ -51,11 +51,11 @@ A practical rule: if you brew roughly 250-300 g per week at home, a 250 g bag la
 
 | Role | Typical format | Freshness priority |
 |---|---|---|
-| Daily espresso | Medium or medium-dark, 250 g | High -- use daily, finish in 1-2 weeks |
-| Filter / pour-over | Light or light-medium, 250 g | High -- brew multiple times per week |
-| Weekend or experimental | Any origin, smaller 100-150 g | Medium -- brew when exploring |
-| Decaf | Any roast, 250 g | Lower -- consumed less frequently; reseal carefully |
-| "Resting" bag (newly arrived) | Sealed, not yet opened | Lowest -- waiting out its degassing window |
+| Daily espresso | Medium or medium-dark, 250 g | High, use daily, finish in 1-2 weeks |
+| Filter / pour-over | Light or light-medium, 250 g | High, brew multiple times per week |
+| Weekend or experimental | Any origin, smaller 100-150 g | Medium, brew when exploring |
+| Decaf | Any roast, 250 g | Lower, consumed less frequently; reseal carefully |
+| "Resting" bag (newly arrived) | Sealed, not yet opened | Lowest, waiting out its degassing window |
 
 Specialty coffee drinkers in 2026 are trending toward more options at home: espresso keeps growing, cold coffee has become a year-round choice, and drinkers want flavor language they can use, which means more bags. One bag per role keeps the shelf purposeful without letting anything overstay.
 
@@ -105,11 +105,11 @@ When you have both an espresso bag and a filter bag open and both are nearing th
 
 | Brew method | Sweet spot post-roast | Forgiveness past peak |
 |---|---|---|
-| Espresso | Days 7-21 | Low -- staling is obvious |
-| Pour-over / V60 | Days 5-28 | Medium -- still pleasant to ~35 days |
-| French press / immersion | Days 5-30 | Medium -- body masks some staleness |
-| Cold brew | Days 10-35 | Higher -- long steep time compensates slightly |
-| Decaf (any method) | Days 5-25 | Medium -- decaffeination removes some volatile compounds, so staling is slightly faster |
+| Espresso | Days 7-21 | Low, staling is obvious |
+| Pour-over / V60 | Days 5-28 | Medium, still pleasant to ~35 days |
+| French press / immersion | Days 5-30 | Medium, body masks some staleness |
+| Cold brew | Days 10-35 | Higher, long steep time compensates slightly |
+| Decaf (any method) | Days 5-25 | Medium, decaffeination removes some volatile compounds, so staling is slightly faster |
 
 ---
 

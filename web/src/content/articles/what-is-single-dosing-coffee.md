@@ -33,7 +33,7 @@ published: true
 
 Single dosing means weighing out exactly one brew's worth of whole beans, dropping them into an empty grinder, and grinding until the machine is clear. No beans sitting in a hopper between sessions. It's a small workflow change, and it has a real effect on what ends up in your cup.
 
-## "Wait -- what's wrong with just keeping beans in the hopper?"
+## "Wait, what's wrong with just keeping beans in the hopper?"
 
 *A question we hear often:* nothing, necessarily. But the hopper model has a hidden cost that most home brewers don't notice until they start paying closer attention to freshness.
 
@@ -87,7 +87,7 @@ Where single dosing wins clearly is retained grounds. Your beans stay in an airt
 | Retained grounds | Old grounds mix into next dose | Minimal carryover (under 0.5 g on purpose-built grinders) |
 | Switching coffees | Must empty/purge hopper first | Weigh a new bean and go |
 | Dose precision | Variable (depends on chute flush) | Weighed to the gram every time |
-| Speed per brew | Faster (no weighing step) | One extra step -- weighing beans |
+| Speed per brew | Faster (no weighing step) | One extra step, weighing beans |
 | Best use case | Multiple cups daily, one coffee type | 1-2 brews/day, rotating specialty bags |
 | Cost to start | Nothing extra (use what you have) | A scale; ideally a low-retention grinder |
 

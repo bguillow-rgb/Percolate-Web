@@ -23,9 +23,9 @@ faqs:
   - q: "What roast level is safest to gift to someone whose preferences I don't know?"
     a: "A washed medium roast is the most universally appealing option. It's balanced enough for drip or pour-over drinkers, rarely polarizing, and shows clear origin character without the intensity of a light roast or the heaviness of a dark."
   - q: "How fresh does gifted coffee need to be?"
-    a: "Ideally roasted within 7-14 days of when the recipient will open it. Don't buy specialty coffee weeks in advance -- a bag roasted on November 1st given as a December 25th gift will be well past its peak flavor window."
+    a: "Ideally roasted within 7-14 days of when the recipient will open it. Don't buy specialty coffee weeks in advance, a bag roasted on November 1st given as a December 25th gift will be well past its peak flavor window."
   - q: "Is a coffee subscription a good gift for someone who already buys specialty beans?"
-    a: "Yes -- but choose a multi-roaster subscription rather than a single-roaster one. Multi-roaster plans offer more variety and let the recipient discover new producers, which is more exciting than receiving the same roaster's rotating menu."
+    a: "Yes, but choose a multi-roaster subscription rather than a single-roaster one. Multi-roaster plans offer more variety and let the recipient discover new producers, which is more exciting than receiving the same roaster's rotating menu."
   - q: "What information on the coffee bag tells me it's a quality gift?"
     a: "Look for: a printed roast date (not just a 'best by' date), a named origin (farm, cooperative, or region), processing method (washed, natural, honey), and variety. Bags that list all four are almost always specialty-grade and worth gifting."
 published: true
@@ -37,7 +37,7 @@ Buying coffee for yourself is easy. You know what you like. Buying it *for someo
 
 ## Why is specialty coffee actually a great gift, and what makes it different from grocery store coffee?
 
-Specialty coffee differs from commercial coffee in four ways worth knowing: it's roasted in small batches and sold quickly (freshness), the origin, altitude, and processing are clearly disclosed (transparency), producers are paid more for it (ethical sourcing), and it tastes like something other than bitterness -- sweetness, acidity, balance.
+Specialty coffee differs from commercial coffee in four ways worth knowing: it's roasted in small batches and sold quickly (freshness), the origin, altitude, and processing are clearly disclosed (transparency), producers are paid more for it (ethical sourcing), and it tastes like something other than bitterness, sweetness, acidity, balance.
 
 That last point matters most for gifting. A grocery-store bag labeled "breakfast blend" tells the recipient nothing interesting. A bag labeled *Ethiopia Guji, washed, roasted two weeks ago* tells a story, and gives the person something to discover, sip by sip. Coffee is also a solid gift on practical grounds: it's consumable (no clutter), personal (shows you paid attention), and affordable at nearly every budget.
 
@@ -55,7 +55,7 @@ If you don't know their setup, consider two things before choosing: how experien
 
 ## What roast level should I buy for someone else?
 
-*Readers frequently ask:* "I always buy dark roast for myself -- should I gift that, or stick to something middle-of-the-road?"
+*Readers frequently ask:* "I always buy dark roast for myself, should I gift that, or stick to something middle-of-the-road?"
 
 Unless you know the person loves dark roast, resist defaulting to it. Dark roast is a habit choice, not a flavor-discovery choice. A **washed medium roast from a named single origin** is the safest option when you're uncertain. It works for drip drinkers, it's rarely polarizing, and it's expressive enough to feel like a real find rather than a pantry staple.
 
@@ -65,7 +65,7 @@ Here's a quick decision map:
 |---|---|---|
 | Drinks drip/basic home brewer | Medium | Washed or honey |
 | Curious beginner getting into specialty | Light-medium | Washed (cleaner, easier to decode) |
-| Experienced pour-over or V60 drinker | Light | Natural or washed -- either works |
+| Experienced pour-over or V60 drinker | Light | Natural or washed, either works |
 | Espresso drinker at home | Medium to medium-dark | Washed, often a blend or Brazil-forward single origin |
 | Says they "can't drink light roast" | Medium-dark | Washed, low-acid origin (Brazil, Sumatra) |
 
@@ -77,7 +77,7 @@ Specialty single-origin beans from a respected roaster are your best bet. When i
 
 Always whole bean. If the recipient doesn't own a grinder, pair the beans with an inexpensive hand grinder. Don't gift pre-ground specialty coffee.
 
-Pre-ground is a convenience compromise. The moment specialty coffee is ground, its volatile aromatic compounds start escaping -- for brewing purposes, pre-ground beans lose peak flavor in days, not weeks. A small hand grinder bundled alongside the beans is both thoughtful and practical. It extends the gift and makes the coffee better.
+Pre-ground is a convenience compromise. The moment specialty coffee is ground, its volatile aromatic compounds start escaping, for brewing purposes, pre-ground beans lose peak flavor in days, not weeks. A small hand grinder bundled alongside the beans is both thoughtful and practical. It extends the gift and makes the coffee better.
 
 ---
 
@@ -85,7 +85,7 @@ Pre-ground is a convenience compromise. The moment specialty coffee is ground, i
 
 *This one comes up a lot*, especially around the holidays. The freshness window for specialty coffee is real, and ignoring it tanks an otherwise good gift.
 
-The ideal is a bag roasted no more than 7-14 days before the recipient will open it. Don't buy specialty coffee in November for a December 25th gift. It will be stale by Christmas morning. Most specialty roasters print the roast date directly on the bag. If you only see a "best by" date with no roast date, that's a flag -- it usually means the roaster doesn't want you to know how old the coffee is. Check whether the bag feels current and cared for, not just pretty.
+The ideal is a bag roasted no more than 7-14 days before the recipient will open it. Don't buy specialty coffee in November for a December 25th gift. It will be stale by Christmas morning. Most specialty roasters print the roast date directly on the bag. If you only see a "best by" date with no roast date, that's a flag, it usually means the roaster doesn't want you to know how old the coffee is. Check whether the bag feels current and cared for, not just pretty.
 
 ---
 
@@ -93,10 +93,10 @@ The ideal is a bag roasted no more than 7-14 days before the recipient will open
 
 Four things on a coffee label separate a giftable specialty bag from decorative packaging with mediocre beans inside:
 
-1. **Roast date** -- printed, specific, recent. Not "best by."
-2. **Named origin** -- a country is good; a region, farm, or cooperative is better.
-3. **Processing method** -- washed, natural, honey, or anaerobic. If it's missing, the roaster is hiding something.
-4. **Variety** -- Bourbon, Typica, SL28, Gesha. Not required, but a strong quality signal when present.
+1. **Roast date**, printed, specific, recent. Not "best by."
+2. **Named origin**, a country is good; a region, farm, or cooperative is better.
+3. **Processing method**, washed, natural, honey, or anaerobic. If it's missing, the roaster is hiding something.
+4. **Variety**. Bourbon, Typica, SL28, Gesha. Not required, but a strong quality signal when present.
 
 Higher-scoring coffees (86+ points) tend to have clearer, more specific flavors, and those bags nearly always disclose all four of the above. If you want to verify what's in a bag before gifting it, Percolate's label scan feature can identify the coffee and surface its origin, process, and tasting notes instantly, so you know what you're giving before you wrap it.
 
@@ -106,7 +106,7 @@ Higher-scoring coffees (86+ points) tend to have clearer, more specific flavors,
 
 *A question we hear often:* "Is a blend more crowd-pleasing, or does it feel less special?"
 
-For gifting, **single origin almost always wins** -- not because blends are bad, but because a single-origin bag tells a story. The recipient can taste a specific place, a specific harvest, a specific set of choices the farmer and roaster made. That's more interesting to explore than a nameless "house espresso" blend.
+For gifting, **single origin almost always wins**, not because blends are bad, but because a single-origin bag tells a story. The recipient can taste a specific place, a specific harvest, a specific set of choices the farmer and roaster made. That's more interesting to explore than a nameless "house espresso" blend.
 
 The exception: if you know the recipient pulls espresso at home and hasn't moved into specialty single-origin territory yet. Many home espresso setups are dialed for blends, and a bright Ethiopian natural can taste sour or thin through an espresso machine if the dial-in hasn't shifted. In that case, a single-origin espresso blend (a coffee labeled specifically for espresso) bridges the gap.
 
@@ -116,7 +116,7 @@ For a beginner, a classic specialty coffee paired with a French press is a solid
 
 ## What about gifting a coffee sampler or tasting set?
 
-Samplers are good gifts for people who are curious but haven't settled into a preferred origin or processing style yet. The key is choosing one with enough coffee per variety to actually evaluate it. Look for at least 1.5 to 2 oz per variety, which brews roughly four to six cups -- enough for the recipient to try each coffee more than once and form a real opinion. Smaller pouches under 1 oz feel like free samples rather than a gift.
+Samplers are good gifts for people who are curious but haven't settled into a preferred origin or processing style yet. The key is choosing one with enough coffee per variety to actually evaluate it. Look for at least 1.5 to 2 oz per variety, which brews roughly four to six cups, enough for the recipient to try each coffee more than once and form a real opinion. Smaller pouches under 1 oz feel like free samples rather than a gift.
 
 The single biggest decision in the sampler category is single-origin vs. flavored. If your recipient is already into specialty coffee, a single-origin sampler across two or three processing styles (one washed, one natural, one honey) is far more illuminating than a flavored variety pack.
 
@@ -139,13 +139,13 @@ Always whole bean if possible. Ground coffee loses peak freshness within days of
 A washed medium roast is the most universally appealing option. It's balanced enough for drip or pour-over drinkers, rarely polarizing, and shows clear origin character without the intensity of a light roast or the heaviness of a dark.
 
 **How fresh does gifted coffee need to be?**
-Ideally roasted within 7-14 days of when the recipient will open it. Don't buy specialty coffee weeks in advance -- a bag roasted on November 1st given as a December 25th gift will be well past its peak flavor window.
+Ideally roasted within 7-14 days of when the recipient will open it. Don't buy specialty coffee weeks in advance, a bag roasted on November 1st given as a December 25th gift will be well past its peak flavor window.
 
 **Is a coffee subscription a good gift for someone who already buys specialty beans?**
-Yes -- but choose a multi-roaster subscription rather than a single-roaster one. Multi-roaster plans offer more variety and let the recipient discover new producers, which is more exciting than receiving the same roaster's rotating menu.
+Yes, but choose a multi-roaster subscription rather than a single-roaster one. Multi-roaster plans offer more variety and let the recipient discover new producers, which is more exciting than receiving the same roaster's rotating menu.
 
 **What information on the coffee bag tells me it's a quality gift?**
 Look for: a printed roast date (not just a "best by" date), a named origin (farm, cooperative, or region), processing method (washed, natural, honey), and variety. Bags that list all four are almost always specialty-grade and worth gifting.
 
 **Should I include a note explaining the coffee?**
-A few lines about the origin or the tasting notes on the bag give the recipient a framework for what they're tasting -- and that context makes the experience richer. A handwritten note explaining why you chose that specific coffee turns a product into an actual gift.
+A few lines about the origin or the tasting notes on the bag give the recipient a framework for what they're tasting, and that context makes the experience richer. A handwritten note explaining why you chose that specific coffee turns a product into an actual gift.

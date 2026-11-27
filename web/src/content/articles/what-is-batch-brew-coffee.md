@@ -88,7 +88,7 @@ As one specialty cafe consultant puts it: "Batch brew is perfect for customers l
 | | **Batch Brew** | **Pour Over (Manual)** |
 |---|---|---|
 | **Extraction method** | Percolation (automated) | Percolation (manual) |
-| **Consistency** | Very high -- machine-controlled | Variable -- technique-dependent |
+| **Consistency** | Very high, machine-controlled | Variable, technique-dependent |
 | **Control over variables** | Low (set once, machine repeats) | High (adjustable each brew) |
 | **Typical brew volume** | 500 ml-5 L per cycle | 150-500 ml per brew |
 | **Brew time** | 4-6 minutes (hands-off) | 3-5 minutes (hands-on) |
@@ -134,7 +134,7 @@ Batch brew and drip coffee are the same extraction method. "Batch brew" is the s
 Use a medium grind, coarser than espresso but noticeably finer than French press. Think sea-salt-sized particles. If your brew tastes sour or underpowered, grind finer; if it tastes harsh or bitter, grind coarser. A burr grinder gives you the consistent particle size that batch brew rewards most.
 
 **How long does batch brew stay fresh after brewing?**
-Quality starts to decline within about 20-30 minutes once coffee sits exposed to air and heat. Pour it into a sealed thermal carafe immediately after brewing to extend freshness to around 1-2 hours. Never keep batch brew on a hot plate -- sustained heat drives off aromatics and amplifies bitterness rapidly.
+Quality starts to decline within about 20-30 minutes once coffee sits exposed to air and heat. Pour it into a sealed thermal carafe immediately after brewing to extend freshness to around 1-2 hours. Never keep batch brew on a hot plate, sustained heat drives off aromatics and amplifies bitterness rapidly.
 
 **What coffee-to-water ratio should I use for batch brew?**
 Start with 60 g of coffee per litre of water (a 1:16.7 ratio by weight) and adjust from there. Light roasts may benefit from nudging toward 65 g/L; darker or heavier roasts often taste better dialled back to 55 g/L. Batch brew goes directly into the cup at full strength, so ratio choices directly shape the final flavour.

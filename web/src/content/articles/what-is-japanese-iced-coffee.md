@@ -9,7 +9,7 @@ relatedQueries:
   - "iced pour over coffee ratio"
   - "flash chilled coffee explained"
   - "Japanese iced coffee vs cold brew difference"
-quickAnswer: "Japanese iced coffee (also called flash brew) is hot pour-over coffee brewed directly onto ice sitting in the carafe. The rapid chill locks in volatile aromatic compounds -- bright acidity, florals, and fruit notes -- that cold brew's long steep can't preserve. Total brew time is about 4 minutes."
+quickAnswer: "Japanese iced coffee (also called flash brew) is hot pour-over coffee brewed directly onto ice sitting in the carafe. The rapid chill locks in volatile aromatic compounds, bright acidity, florals, and fruit notes, that cold brew's long steep can't preserve. Total brew time is about 4 minutes."
 publishedAt: "2026-10-04"
 author: "Percolate"
 relatedSlugs:
@@ -23,11 +23,11 @@ faqs:
   - q: "What ratio do you use for Japanese iced coffee?"
     a: "The standard starting ratio is 1:15 coffee-to-total-liquid (the same target strength as a hot pour-over). Roughly 60% of that liquid weight is hot brew water and 40% is ice by weight. For a 250 ml serving: about 17 g coffee, 150-160 g hot water, and 100 g ice in the server."
   - q: "Do I need to grind finer for Japanese iced coffee?"
-    a: "Slightly, yes. Because you're brewing with less total hot water, a marginally finer grind -- just a step or two finer than your normal pour-over setting -- helps you extract enough solubles before the water is through. Don't go as fine as espresso; think medium-fine V60 grind."
+    a: "Slightly, yes. Because you're brewing with less total hot water, a marginally finer grind, just a step or two finer than your normal pour-over setting, helps you extract enough solubles before the water is through. Don't go as fine as espresso; think medium-fine V60 grind."
   - q: "Which beans work best for flash brew?"
     a: "Light to medium roasts with fruity, floral, or citrusy tasting notes shine in flash brew. The rapid chilling locks in delicate aromatics, so a washed Ethiopian or a floral Gesha will taste more expressive than it would served as cold brew. Dark roasts tend to taste flat or harsh when flash-chilled."
   - q: "Why does Japanese iced coffee taste brighter than cold brew?"
-    a: "Hot water extracts a much wider range of flavor compounds -- including heat-sensitive volatile aromatics -- than cold water does. Flash-chilling immediately after extraction preserves those compounds before they can oxidize. Cold brew's cool steep extracts fewer aromatic molecules from the start, producing a mellower, heavier cup."
+    a: "Hot water extracts a much wider range of flavor compounds, including heat-sensitive volatile aromatics, than cold water does. Flash-chilling immediately after extraction preserves those compounds before they can oxidize. Cold brew's cool steep extracts fewer aromatic molecules from the start, producing a mellower, heavier cup."
 published: true
 ---
 
@@ -47,7 +47,7 @@ The core mechanic is straightforward: the ice is *part of your total water*. You
 
 When hot coffee hits ice at the right moment, the rapid temperature drop locks in volatile aromatic compounds that would otherwise dissipate as the coffee sat and cooled. The result is iced coffee with brighter acidity, cleaner fruit notes, and more complexity than you get from cold brew or room-temperature coffee poured over ice.
 
-Cold brew's long, cool steep cannot extract the same range of molecules. Hot water is a more aggressive solvent at any brew time -- it pulls aromatic esters, bright organic acids, and delicate floral compounds that cold water leaves behind. Flash-chilling stops oxidation immediately after extraction, so those compounds are preserved rather than degraded. Cold brew's gentler extraction produces a smooth, heavy, low-acid cup. They're different drinks.
+Cold brew's long, cool steep cannot extract the same range of molecules. Hot water is a more aggressive solvent at any brew time, it pulls aromatic esters, bright organic acids, and delicate floral compounds that cold water leaves behind. Flash-chilling stops oxidation immediately after extraction, so those compounds are preserved rather than degraded. Cold brew's gentler extraction produces a smooth, heavy, low-acid cup. They're different drinks.
 
 ## How is it different from just pouring hot coffee over ice?
 
@@ -59,7 +59,7 @@ Flash brew treats the ice as a measured ingredient from the start. About one-thi
 
 *Readers frequently ask:* "Do I just use my normal pour-over recipe?"
 
-Not quite. Your total liquid target stays the same -- roughly 60 g of coffee per liter -- but you split that liquid between hot water and ice. The standard ratio is 1:15 (1 g coffee per 15 g total liquid), with roughly 60% of the liquid as hot water and 40% as ice by weight. For a 250 ml serving, use about 17 g of coffee, 160 ml of hot water, and 100 g of ice.
+Not quite. Your total liquid target stays the same, roughly 60 g of coffee per liter, but you split that liquid between hot water and ice. The standard ratio is 1:15 (1 g coffee per 15 g total liquid), with roughly 60% of the liquid as hot water and 40% as ice by weight. For a 250 ml serving, use about 17 g of coffee, 160 ml of hot water, and 100 g of ice.
 
 Here's a quick reference table for common serving sizes:
 
@@ -76,9 +76,9 @@ One grind note: you're dissolving the same amount of coffee as a normal hot brew
 
 ## Which beans actually taste good flash-brewed?
 
-Light and medium roasts with fruit-forward or floral tasting notes are the natural match. A washed Ethiopian with peach and bergamot notes or a Colombian with clean citrus brightness will do well with flash brew. A Gesha -- prized for jasmine, bergamot, and tropical fruit with a light, tea-like body -- is a particularly good candidate. The rapid chilling seals those volatile aromatics in at the peak of extraction.
+Light and medium roasts with fruit-forward or floral tasting notes are the natural match. A washed Ethiopian with peach and bergamot notes or a Colombian with clean citrus brightness will do well with flash brew. A Gesha, prized for jasmine, bergamot, and tropical fruit with a light, tea-like body, is a particularly good candidate. The rapid chilling seals those volatile aromatics in at the peak of extraction.
 
-Dark roasts are harder to recommend here. The compounds that define dark roast flavor -- heavier, smokier, more caramelized molecules -- are not the heat-sensitive aromatics that flash-chilling preserves best. If you prefer a dark roast iced, cold brew's mellowing effect suits that profile better.
+Dark roasts are harder to recommend here. The compounds that define dark roast flavor, heavier, smokier, more caramelized molecules, are not the heat-sensitive aromatics that flash-chilling preserves best. If you prefer a dark roast iced, cold brew's mellowing effect suits that profile better.
 
 A practical note: if you track your bags in an app like Percolate, your tasting log notes on a bean are a reliable predictor of how it'll perform flash-brewed. Strong dry aroma almost always translates to a good flash brew.
 
@@ -89,15 +89,15 @@ A practical note: if you track your bags in an app like Percolate, your tasting 
 Here's the working sequence for a single 250 ml serving on a V60 or Kalita Wave:
 
 1. **Weigh your ice.** Place 100 g of ice directly into your server or carafe. Set it on your scale and tare.
-2. **Set up your dripper.** Rinse the paper filter with hot water (discard the rinse water -- but don't pour it on your ice). Place the dripper over the ice-filled server.
-3. **Add your coffee.** 17 g, ground medium-fine -- one step finer than your standard hot pour-over.
+2. **Set up your dripper.** Rinse the paper filter with hot water (discard the rinse water, but don't pour it on your ice). Place the dripper over the ice-filled server.
+3. **Add your coffee.** 17 g, ground medium-fine, one step finer than your standard hot pour-over.
 4. **Bloom.** Pour about 35 g of hot water (195-205 F / 90-96 C) over the grounds and wait 30-45 seconds. The bloom still matters; your beans are fresh, and CO2 off-gassing affects extraction quality.
 5. **Pour in stages.** Continue pouring in slow, steady circles until you hit your total hot water target (150-160 g). Total brew time should land around 2:30-3:30.
 6. **Serve immediately.** The brew is ready to drink right away. Pour into a glass over fresh ice if desired.
 
 The whole process from setup to sipping is under five minutes. Cold brew concentrate typically requires 12-24 hours of steep time before serving, according to specialty coffee industry data, making flash brew roughly 200 times faster for a comparable quality iced cup.
 
-## Flash brew vs. cold brew -- which should I make?
+## Flash brew vs. cold brew, which should I make?
 
 They produce different drinks, and both have a place on a well-stocked coffee shelf.
 
@@ -112,13 +112,13 @@ They produce different drinks, and both have a place on a well-stocked coffee sh
 | **Oxidation** | Very low (flash-chilled immediately) | Low (cold temps slow oxidation) |
 | **Best for** | Exploring a new single-origin, summer mornings | Batch prep, easy weekday iced coffee |
 
-Reach for flash brew when you want to taste a specific coffee cold -- when a bag's tasting notes say "jasmine" or "stone fruit" and you want to know if that's true. Reach for cold brew when you want a reliable, batch-brewed glass of iced coffee on demand.
+Reach for flash brew when you want to taste a specific coffee cold, when a bag's tasting notes say "jasmine" or "stone fruit" and you want to know if that's true. Reach for cold brew when you want a reliable, batch-brewed glass of iced coffee on demand.
 
 ## What equipment do I need to get started?
 
 You likely already own most of it. The minimum kit is a pour-over dripper (V60, Kalita Wave, and Chemex all work), paper filters, a gooseneck kettle, a kitchen scale, and a carafe or server that can hold ice. Chemex users will want to manage the longer extraction times by brewing a stronger concentrate before the ice dilutes, but the same principles apply.
 
-The scale matters more here than in hot brewing because the ice-to-water ratio is a deliberate, measured variable. Off by 30-40 g of ice and your final cup is either too dilute or too concentrated. Percolate's cupping log is useful for tracking notes on a given bean -- especially when you come back to the same coffee six months later and want to replicate a good result.
+The scale matters more here than in hot brewing because the ice-to-water ratio is a deliberate, measured variable. Off by 30-40 g of ice and your final cup is either too dilute or too concentrated. Percolate's cupping log is useful for tracking notes on a given bean, especially when you come back to the same coffee six months later and want to replicate a good result.
 
 ---
 
@@ -131,10 +131,10 @@ No. Cold brew steeps ground coffee in cold or room-temperature water for 12-24 h
 The standard starting ratio is 1:15 coffee-to-total-liquid. Roughly 60% of that liquid weight is hot brew water and 40% is ice by weight. For a 250 ml serving: about 17 g coffee, 150-160 g hot water, and 100 g ice in the server.
 
 **Do I need to grind finer for Japanese iced coffee?**
-Slightly, yes. Because you're brewing with less total hot water, a marginally finer grind -- just a step or two finer than your normal pour-over setting -- helps you extract enough solubles before the water is through. Don't go as fine as espresso; think medium-fine V60 grind.
+Slightly, yes. Because you're brewing with less total hot water, a marginally finer grind, just a step or two finer than your normal pour-over setting, helps you extract enough solubles before the water is through. Don't go as fine as espresso; think medium-fine V60 grind.
 
 **Which beans work best for flash brew?**
 Light to medium roasts with fruity, floral, or citrusy tasting notes shine in flash brew. The rapid chilling locks in delicate aromatics, so a washed Ethiopian or a floral Gesha will taste more expressive than it would served as cold brew. Dark roasts tend to taste flat or overly harsh when flash-chilled.
 
 **Why does Japanese iced coffee taste brighter than cold brew?**
-Hot water extracts a much wider range of flavor compounds -- including heat-sensitive volatile aromatics -- than cold water does. Flash-chilling immediately after extraction preserves those compounds before they can oxidize. Cold brew's cool steep extracts fewer aromatic molecules from the start, producing a mellower, heavier cup.
+Hot water extracts a much wider range of flavor compounds, including heat-sensitive volatile aromatics, than cold water does. Flash-chilling immediately after extraction preserves those compounds before they can oxidize. Cold brew's cool steep extracts fewer aromatic molecules from the start, producing a mellower, heavier cup.

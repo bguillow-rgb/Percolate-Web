@@ -63,7 +63,7 @@ A quick reference:
 | Espresso | 7-11% | 18-22% |
 | Cold brew concentrate | 1.5-2.5%+ | 16-21% |
 
-## How do I actually use one -- what's the step-by-step?
+## How do I actually use one, what's the step-by-step?
 
 *This one comes up a lot:* the physical operation is simpler than the theory suggests.
 

@@ -42,7 +42,7 @@ Your coffee dose is the dry weight of ground coffee you add to your brewer befor
 
 Dose sits at one end of the [brew ratio equation](https://www.percolateapp.com/articles/coffee-to-water-ratio-guide): dose (coffee) : yield (water or finished beverage). If a recipe says "use 17 g of coffee to 260 g of water," the 17 g is your dose. If a recipe says "pull an 18-in, 36-out espresso," the 18 g is your dose.
 
-Dose gets its own name because precision matters. In specialty coffee, dose is measured to the decimal -- most home baristas work to +/- 0.1 g -- because small changes in coffee weight create measurable changes in extraction. Dose is how you repeat a great cup tomorrow, and the day after.
+Dose gets its own name because precision matters. In specialty coffee, dose is measured to the decimal, most home baristas work to +/- 0.1 g, because small changes in coffee weight create measurable changes in extraction. Dose is how you repeat a great cup tomorrow, and the day after.
 
 ## Why do recipes use grams instead of tablespoons or scoops?
 
@@ -50,7 +50,7 @@ Dose gets its own name because precision matters. In specialty coffee, dose is m
 
 You can, but volume measurements are imprecise for coffee because density varies. A tablespoon of coarsely ground Ethiopian light roast weighs less than a tablespoon of finely ground dark roast. Grind size, roast level, and how settled the grounds are in the spoon all shift the actual coffee weight you're working with. Over the course of a bag, those variations stack up into inconsistent cups.
 
-The Specialty Coffee Association (SCA) established a "Golden Ratio" of 55 grams of coffee per liter of water (roughly 1:18) as the center of their ideal brewing range. That standard was written around weight -- grams of coffee to grams of water -- because volume never gives you the same number twice.
+The Specialty Coffee Association (SCA) established a "Golden Ratio" of 55 grams of coffee per liter of water (roughly 1:18) as the center of their ideal brewing range. That standard was written around weight, grams of coffee to grams of water, because volume never gives you the same number twice.
 
 A $10-15 digital kitchen scale that reads in 0.1 g increments is the highest-return piece of coffee equipment most home brewers don't own. Get one before you buy any other gear upgrade.
 
@@ -73,15 +73,15 @@ Notice that espresso dose relates to *yield* (the liquid in the cup), not water-
 
 *This one comes up a lot:* people assume dose and strength are the same dial. They're related, but not identical.
 
-Strength in the cup is determined by both dose and extraction yield -- how efficiently the water pulled soluble compounds from the grounds. Roast level doesn't dictate strength. Good-tasting brews come from managing proper dosage, whether you prefer lighter or darker roasts.
+Strength in the cup is determined by both dose and extraction yield, how efficiently the water pulled soluble compounds from the grounds. Roast level doesn't dictate strength. Good-tasting brews come from managing proper dosage, whether you prefer lighter or darker roasts.
 
-If you increase your dose from 16 g to 18 g but keep everything else the same, you get a stronger, denser cup. But if your grind is too coarse and the coffee is under-extracting, you get a stronger version of a sour, thin cup -- more of a problem, not a solution. Fix extraction first by adjusting grind size until the flavor is balanced, then move dose up or down to fine-tune strength. Dose and grind size are two separate levers that fix two different problems.
+If you increase your dose from 16 g to 18 g but keep everything else the same, you get a stronger, denser cup. But if your grind is too coarse and the coffee is under-extracting, you get a stronger version of a sour, thin cup, more of a problem, not a solution. Fix extraction first by adjusting grind size until the flavor is balanced, then move dose up or down to fine-tune strength. Dose and grind size are two separate levers that fix two different problems.
 
 ## Does dose matter more in espresso than in filter coffee?
 
 *Readers frequently ask:* do I really need to be precise to the gram for espresso?
 
-Yes -- more so than in filter brewing. In filter coffee, a 1 g variation across a 300 g brew will barely register in the cup. In espresso, that same 1 g shift changes the depth of your puck, the resistance to water flow, and the extraction in a way you'll taste. Most double-basket portafilters are machined for a specific dose range, commonly 18-20 g, and straying outside it creates headspace problems or overfilling that leads to poor extraction or [channeling](https://www.percolateapp.com/articles/what-is-espresso-channeling).
+Yes, more so than in filter brewing. In filter coffee, a 1 g variation across a 300 g brew will barely register in the cup. In espresso, that same 1 g shift changes the depth of your puck, the resistance to water flow, and the extraction in a way you'll taste. Most double-basket portafilters are machined for a specific dose range, commonly 18-20 g, and straying outside it creates headspace problems or overfilling that leads to poor extraction or [channeling](https://www.percolateapp.com/articles/what-is-espresso-channeling).
 
 The Specialty Coffee Association recommends starting with 10 grams of ground coffee for every 180 ml of water, though that standard can be adjusted for individual taste and the specific brewer you're using. For espresso, your basket's rated capacity matters more than any general guideline. Check the manufacturer's recommended dose for your basket before you start experimenting.
 
@@ -99,7 +99,7 @@ The diagnosis is straightforward. If the extraction tastes balanced but too weak
 
 Write down your dose, water weight, grind setting, and brew time alongside your tasting notes every time you try a new bag. After three or four brews with the same bag, you'll see which variables moved the cup in the right direction.
 
-Percolate's coffee-shelf app is built for this kind of per-bag logging. When you scan a bag or add it to your shelf, you can log tasting notes and a star rating against that specific coffee -- so when you revisit a roaster's Ethiopia six months later, your previous cupping log entry is already there, tied to the bag.
+Percolate's coffee-shelf app is built for this kind of per-bag logging. When you scan a bag or add it to your shelf, you can log tasting notes and a star rating against that specific coffee, so when you revisit a roaster's Ethiopia six months later, your previous cupping log entry is already there, tied to the bag.
 
 ---
 
@@ -121,4 +121,4 @@ Yes, but imprecisely. A rounded tablespoon of ground coffee weighs roughly 5-7 g
 Yes. In espresso, even a 1-2 g shift in dose changes puck depth, flow resistance, and extraction in a way you'll notice. Most home baskets are designed for 18-20 g. In filter brewing, the same variation has a much smaller perceptible impact.
 
 **Should I adjust dose or grind size to fix my brew?**
-Fix grind size first -- it controls extraction and flavor character. Once the cup tastes balanced (not sour, not bitter), adjust dose to control strength. Changing dose without addressing a poor extraction amplifies the flaw rather than solving it.
+Fix grind size first, it controls extraction and flavor character. Once the cup tastes balanced (not sour, not bitter), adjust dose to control strength. Changing dose without addressing a poor extraction amplifies the flaw rather than solving it.

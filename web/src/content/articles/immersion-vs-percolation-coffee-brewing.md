@@ -35,7 +35,7 @@ Brew the same bag in a French press on Monday and a V60 on Tuesday and they tast
 
 ---
 
-## Wait -- every brewing method is just one of two things?
+## Wait, every brewing method is just one of two things?
 
 *A question we hear often:*
 
@@ -51,11 +51,11 @@ Immersion brewing submerges coffee grounds in water for a set amount of time. Th
 
 As the water fills with dissolved coffee solids, the driving force behind extraction weakens. That self-limiting behavior is why immersion is forgiving. An extra 30 seconds on a French press produces a smaller flavor change than an extra 30 seconds on a pour-over.
 
-Common immersion brewers include the French press, AeroPress (standard method), siphon, Clever Dripper (in closed position), cold brew, and the cupping bowls used by professional tasters. When SCA-certified cuppers evaluate beans, they use immersion -- worth remembering when you're trying to taste your coffee the way the roaster did.
+Common immersion brewers include the French press, AeroPress (standard method), siphon, Clever Dripper (in closed position), cold brew, and the cupping bowls used by professional tasters. When SCA-certified cuppers evaluate beans, they use immersion, worth remembering when you're trying to taste your coffee the way the roaster did.
 
 ---
 
-## And percolation -- how is it different at a physical level?
+## And percolation, how is it different at a physical level?
 
 *This one comes up a lot:*
 
@@ -82,7 +82,7 @@ The continuous flow of fresh water in percolation brings out bright acidity, flo
 | **Typical body** | Heavy, oily, textured | Light, clean, crisp |
 | **Acidity** | Lower, rounded | Higher, more defined |
 | **Flavor expression** | Sweetness, blended, unified | Clarity, brightness, origin-forward |
-| **Forgiveness** | High -- timing drift matters less | Lower -- grind and pour are critical |
+| **Forgiveness** | High, timing drift matters less | Lower, grind and pour are critical |
 | **Common brewers** | French press, AeroPress, cold brew, Clever Dripper | V60, Chemex, drip machine, Moka pot |
 | **Best for** | Medium/dark roasts, natural-process beans | Light roasts, washed-process beans |
 
@@ -98,7 +98,7 @@ If you're working through a washed Ethiopian or Colombian with a light roast and
 
 If you're brewing a natural-process Brazilian or a dark-roasted blend, an immersion method leans into the chocolate, nuts, and sweetness that those processing choices already favor. The coffee oils stay in the cup, and the result is rich and textured.
 
-If you log your bags in Percolate, your taste profile -- built from your cup ratings and tasting log entries across every bag you've tracked -- can surface these patterns over time. Spotting that you consistently rate washed light roasts higher through a V60 than a French press is the kind of signal worth acting on.
+If you log your bags in Percolate, your taste profile, built from your cup ratings and tasting log entries across every bag you've tracked, can surface these patterns over time. Spotting that you consistently rate washed light roasts higher through a V60 than a French press is the kind of signal worth acting on.
 
 ---
 
@@ -120,7 +120,7 @@ A practical rule of thumb: if you're switching the same beans from a French pres
 
 ---
 
-## Which is better -- immersion or percolation?
+## Which is better, immersion or percolation?
 
 Neither. They're tools for different outcomes. If you want a full-bodied, balanced cup and a method that produces consistent results without much technique, immersion is a great fit. French press, cold brew, and AeroPress all deliver.
 

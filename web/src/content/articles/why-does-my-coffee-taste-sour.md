@@ -33,13 +33,13 @@ published: true
 
 Sour coffee is almost always the same category of problem: under-extraction. When water doesn't pull enough of the right flavor compounds out of the grounds, the cup lands sharp, thin, and hollow, like biting into an unripe fruit. Every cause has a concrete fix, and most of them cost nothing to try.
 
-## Wait -- is my coffee sour, or just acidic?
+## Wait, is my coffee sour, or just acidic?
 
 *A question we hear often:* these two words get used interchangeably, but in specialty coffee they mean very different things.
 
 Acidity is a desirable quality. It's the bright, juicy, citrus-like liveliness in a well-brewed Ethiopian Yirgacheffe or a washed Kenyan. Tasters actively seek it out; it's scored as a positive attribute on the SCA cupping form.
 
-Sourness is a defect. It's the sharp, puckering, almost vinegary sensation that happens when a brew is under-extracted -- when the first flavor compounds to dissolve (organic acids, including acetic and citric acid) dominate the cup because brewing stopped before dissolving enough of the sweeter, heavier compounds that balance them out.
+Sourness is a defect. It's the sharp, puckering, almost vinegary sensation that happens when a brew is under-extracted, when the first flavor compounds to dissolve (organic acids, including acetic and citric acid) dominate the cup because brewing stopped before dissolving enough of the sweeter, heavier compounds that balance them out.
 
 The practical test: if your coffee tastes bright and lively and you enjoy it, that's acidity. If it tastes sharp, hollow, and unpleasant, that's sourness. The fix for sourness is always extraction-related, while too much acidity sometimes just means the coffee or roast level isn't right for your palate. If you're building your sense of what each tastes like, Percolate's cupping log can help you note and track the distinction across multiple bags.
 
@@ -57,7 +57,7 @@ The SCA's ideal extraction yield range is 18-22%. Fall below 18% EY and sourness
 
 Coarser grounds have less surface area, so water moves through them faster and with less contact time. You extract the quick-dissolving acids before balanced sweetness catches up. Grinding finer increases surface area, slows flow rate, and extends effective contact, all of which push extraction toward the balanced range.
 
-Go one or two clicks finer on your grinder, brew again, and taste. Repeat until sourness resolves. If you're brewing pour-over, watch your total brew time too -- most V60 recipes target 3:00-3:30 for a 15g dose. Finishing at 2:15 means your grind is almost certainly too coarse. For espresso, a shot that runs faster than about 22 seconds at a 1:2 ratio is a strong signal to grind finer. You can log each cup with a note and your brew method in Percolate to spot the pattern across multiple brew sessions.
+Go one or two clicks finer on your grinder, brew again, and taste. Repeat until sourness resolves. If you're brewing pour-over, watch your total brew time too, most V60 recipes target 3:00-3:30 for a 15g dose. Finishing at 2:15 means your grind is almost certainly too coarse. For espresso, a shot that runs faster than about 22 seconds at a 1:2 ratio is a strong signal to grind finer. You can log each cup with a note and your brew method in Percolate to spot the pattern across multiple brew sessions.
 
 | Brew Method | Typical Sour-Extraction Sign | First Fix |
 |---|---|---|
@@ -74,7 +74,7 @@ Go one or two clicks finer on your grinder, brew again, and taste. Repeat until 
 
 Water temperature controls how quickly different flavor compounds dissolve. Brew too cool and you extract the fast-dissolving acids while leaving sweetness and body compounds under-dissolved. The result is a sour, thin cup.
 
-Per AeroPress guidance, approximately 80°C (176°F) is used for dark roast coffee and around 85°C (185°F) for lighter roasts, though most specialty pour-over brewing targets higher -- typically 92-96°C (198-205°F) for light roasts. If you're letting your kettle sit for five minutes after boiling before you pour, you may be dropping into a range that under-extracts light and medium roasts. A gooseneck kettle with temperature control removes this variable entirely. The detailed water temperature guide on this site covers optimal ranges for every brew method.
+Per AeroPress guidance, approximately 80°C (176°F) is used for dark roast coffee and around 85°C (185°F) for lighter roasts, though most specialty pour-over brewing targets higher, typically 92-96°C (198-205°F) for light roasts. If you're letting your kettle sit for five minutes after boiling before you pour, you may be dropping into a range that under-extracts light and medium roasts. A gooseneck kettle with temperature control removes this variable entirely. The detailed water temperature guide on this site covers optimal ranges for every brew method.
 
 ## Is my coffee sour because the beans are too fresh?
 
@@ -82,7 +82,7 @@ Freshly roasted coffee pulled from the roaster within the last day or two contai
 
 The flavor sweet spot for many specialty coffees peaks between 5 and 12 days off roast, though this varies by origin, processing method, and roast level. As coffee degasses through that window, you'll notice real changes in acidity, sweetness, and body.
 
-Natural and anaerobic-processed coffees often need more rest than washed coffees -- sometimes up to two weeks -- before they settle into a balanced expression. If you bought a bag dated yesterday and it tastes aggressively sharp, wait three to five more days before brewing again. The sourness will often resolve on its own. Brew it too soon and you'll taste sharpness or imbalance because the coffee hasn't finished degassing, not because something else went wrong.
+Natural and anaerobic-processed coffees often need more rest than washed coffees, sometimes up to two weeks, before they settle into a balanced expression. If you bought a bag dated yesterday and it tastes aggressively sharp, wait three to five more days before brewing again. The sourness will often resolve on its own. Brew it too soon and you'll taste sharpness or imbalance because the coffee hasn't finished degassing, not because something else went wrong.
 
 ## What about my coffee-to-water ratio?
 
@@ -106,7 +106,7 @@ If the grounds in the basket are denser on one side than the other before you ta
 
 Dark-roasted coffee has already undergone significant chemical transformation in the roaster. Many of the acidic compounds that create sourness have been driven off or converted. A slightly under-extracted dark roast might taste flat or thin, but rarely outright sour.
 
-A light roast retains far more of those organic acids in their original state. People sometimes mistake a properly light-roasted coffee for sour if the flavor feels grassy or underdeveloped. If a light roast is well-extracted -- right grind, right temperature, right time -- it should taste bright and complex, not sour. If it still tastes unpleasantly sharp after dialing in all the variables, it may be an underdeveloped roast, or a profile that doesn't match your palate. Taking structured tasting notes over time (Percolate's flavor quiz and cupping log can help) builds the reference points to tell the difference.
+A light roast retains far more of those organic acids in their original state. People sometimes mistake a properly light-roasted coffee for sour if the flavor feels grassy or underdeveloped. If a light roast is well-extracted, right grind, right temperature, right time, it should taste bright and complex, not sour. If it still tastes unpleasantly sharp after dialing in all the variables, it may be an underdeveloped roast, or a profile that doesn't match your palate. Taking structured tasting notes over time (Percolate's flavor quiz and cupping log can help) builds the reference points to tell the difference.
 
 ---
 

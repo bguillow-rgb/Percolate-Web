@@ -25,23 +25,23 @@ faqs:
   - q: "Does the rest period change for espresso vs. pour-over?"
     a: "Yes, significantly. Because espresso uses high-pressure extraction, even moderate amounts of residual CO₂ cause channeling and inconsistent shots. Most specialty roasters recommend 10-21 days off roast for espresso, compared to 7-14 days for the same beans brewed as a pour-over. If your espresso shots taste sour and run fast, under-rested beans are often the culprit."
   - q: "What does the bloom tell me about how rested my coffee is?"
-    a: "The bloom is a live readout of CO₂ levels. A violent, foamy, crackling bloom that surges above the filter rim means your coffee still has significant gas to shed -- it may need another day or two. A steady, gentle dome that rises for 30-45 seconds and settles cleanly is the sweet spot. Almost no bloom at all usually signals stale coffee that has already off-gassed most of its CO₂."
+    a: "The bloom is a live readout of CO₂ levels. A violent, foamy, crackling bloom that surges above the filter rim means your coffee still has significant gas to shed, it may need another day or two. A steady, gentle dome that rises for 30-45 seconds and settles cleanly is the sweet spot. Almost no bloom at all usually signals stale coffee that has already off-gassed most of its CO₂."
   - q: "Why do specialty coffee bags have a one-way valve?"
-    a: "Freshly roasted coffee emits CO₂ aggressively for the first 72 hours and continues releasing gas for weeks. Without a one-way valve, a sealed bag would either rupture from internal pressure or -- if the bag is porous -- let oxygen flood in and stale the beans. The valve lets CO₂ escape outward while blocking oxygen from entering, preserving freshness during the rest period."
+    a: "Freshly roasted coffee emits CO₂ aggressively for the first 72 hours and continues releasing gas for weeks. Without a one-way valve, a sealed bag would either rupture from internal pressure or, if the bag is porous, let oxygen flood in and stale the beans. The valve lets CO₂ escape outward while blocking oxygen from entering, preserving freshness during the rest period."
   - q: "Is there such a thing as resting coffee too long?"
-    a: "Yes. While resting removes the CO₂ problem, it also means oxygen has more time to interact with the beans. Once properly rested specialty coffee passes roughly 4-6 weeks from the roast date (whole bean, stored correctly in a sealed bag), the flavor begins to fade noticeably. The ideal brewing window is after full degassing but before staleness sets in -- roughly days 7-30 for most light-to-medium roasts."
+    a: "Yes. While resting removes the CO₂ problem, it also means oxygen has more time to interact with the beans. Once properly rested specialty coffee passes roughly 4-6 weeks from the roast date (whole bean, stored correctly in a sealed bag), the flavor begins to fade noticeably. The ideal brewing window is after full degassing but before staleness sets in, roughly days 7-30 for most light-to-medium roasts."
 published: true
 ---
 
 Specialty coffee bags arrive with a roast date stamped on the label for a reason, and it isn't just marketing. That date tells you when to *start* counting, not when to immediately rip the bag open. Knowing why fresh-roasted beans need to rest before brewing changes how you think about every bag on your shelf.
 
-## Wait -- why can't I just brew the coffee right after it's roasted?
+## Wait, why can't I just brew the coffee right after it's roasted?
 
 *A question we hear often:* You paid good money for a fresh bag, the roast date is today, and every instinct says fresher is better. So why does brewing it immediately produce a flat or sour cup?
 
 The answer is CO₂. During roasting, heat triggers Maillard browning, caramelization, and the first and second crack, generating large amounts of carbon dioxide trapped inside the bean's cellular structure. Once the roast cools, that CO₂ begins escaping slowly over days or weeks in a process called degassing.
 
-Brewing immediately after roasting means excess CO₂ escaping from the beans creates bubbles that disrupt water flow, so some flavors don't extract properly. The gas physically pushes water away from the grounds before flavor compounds have a chance to dissolve. The result is a sour, bitter, or flat cup -- not a subtle effect.
+Brewing immediately after roasting means excess CO₂ escaping from the beans creates bubbles that disrupt water flow, so some flavors don't extract properly. The gas physically pushes water away from the grounds before flavor compounds have a chance to dissolve. The result is a sour, bitter, or flat cup, not a subtle effect.
 
 ## How long should I actually wait before brewing?
 
@@ -64,15 +64,15 @@ Dark roasts degas more rapidly than light roasts because the bean's cellular str
 
 Espresso machines use pressure to brew, so aggressive off-gassing from fresh coffee creates micro-channels in the puck. Water finds the path of least resistance instead of saturating evenly, and CO₂ is a powerful disruptor at 9 bars.
 
-Most roasters recommend at least 4 days off roast before brewing as espresso, ideally 7 -- though specialty-grade light roasts often benefit from 14-21 days. If you've ever dialed in a new bag of espresso and found it tasted dramatically better on day 12 versus day 4, the CO₂ level dropped. The beans didn't change.
+Most roasters recommend at least 4 days off roast before brewing as espresso, ideally 7, though specialty-grade light roasts often benefit from 14-21 days. If you've ever dialed in a new bag of espresso and found it tasted dramatically better on day 12 versus day 4, the CO₂ level dropped. The beans didn't change.
 
 One practical tip: if you buy espresso beans frequently, stagger your bags. Open a new one as the previous bag hits its peak window around day 10-14, so you always have beans in the sweet spot.
 
 ## What does the bloom actually tell me when I'm brewing?
 
-The bloom serves two purposes. First, it's a technique -- letting gas escape before full extraction leads to more evenly developed flavor. Second, it's a freshness indicator.
+The bloom serves two purposes. First, it's a technique, letting gas escape before full extraction leads to more evenly developed flavor. Second, it's a freshness indicator.
 
-The pour-over bloom is a live diagnostic. Pour 30g of water onto 15g of fresh coffee and watch the bed. If it surges up, foams violently, and crackles audibly, that's CO₂ -- the coffee may need another day or two. A steady, gentle dome that rises for 30-45 seconds before settling means you're in the right window.
+The pour-over bloom is a live diagnostic. Pour 30g of water onto 15g of fresh coffee and watch the bed. If it surges up, foams violently, and crackles audibly, that's CO₂, the coffee may need another day or two. A steady, gentle dome that rises for 30-45 seconds before settling means you're in the right window.
 
 Fresh beans hold more gas and bloom vigorously. Older beans have already released most of their CO₂ and show little to no bloom. No bloom at all isn't a sign of quality; it usually means the coffee is past its prime.
 
@@ -80,27 +80,27 @@ A good rule of thumb for pour-over: bloom with twice the weight of your coffee d
 
 ## Does altitude or processing method affect how long I should rest a bag?
 
-*Readers frequently ask:* You'll sometimes see a bag labeled "high-altitude washed Ethiopia" and another "low-grown natural Brazil" sitting side by side -- do they need the same rest time?
+*Readers frequently ask:* You'll sometimes see a bag labeled "high-altitude washed Ethiopia" and another "low-grown natural Brazil" sitting side by side, do they need the same rest time?
 
 Not quite. Two factors are at play: bean density and processing method.
 
 Dense, high-altitude beans release CO₂ more slowly and benefit from longer rest. Lower-grown beans degas faster. A high-altitude Ethiopian light roast at 2,000 meters elevation will likely need the full 10-14 day window. A Brazilian natural at 900 meters, even at the same roast level, may be ready a few days earlier.
 
-Processing also plays a role. Naturally processed coffees tend to have slightly more complex cell structures than washed coffees, which can influence how CO₂ is bound and released -- though this effect is secondary to roast level and altitude. If you're building a coffee shelf with multiple origins and processes, log roast dates for each bag and stagger your brewing accordingly. The Percolate app makes this easy -- you can track every bag on your shelf and see at a glance which ones are Fresh, at Peak, or Fading.
+Processing also plays a role. Naturally processed coffees tend to have slightly more complex cell structures than washed coffees, which can influence how CO₂ is bound and released, though this effect is secondary to roast level and altitude. If you're building a coffee shelf with multiple origins and processes, log roast dates for each bag and stagger your brewing accordingly. The Percolate app makes this easy, you can track every bag on your shelf and see at a glance which ones are Fresh, at Peak, or Fading.
 
-## What about the one-way valve on specialty coffee bags -- does it do anything useful?
+## What about the one-way valve on specialty coffee bags, does it do anything useful?
 
 After roasting ends, CO₂ begins migrating out of the bean for weeks. The first 72 hours are the most aggressive. That's why specialty coffee bags have one-way valves: to let CO₂ escape without letting oxygen in. Without the valve, the bag would either rupture or pressurize.
 
 The valve isn't decorative. When you squeeze a sealed specialty bag and smell the exhaust, that's the valve functioning as intended. Bags with a functioning one-way valve are better storage containers during the rest period than jars or generic resealable pouches. Keep the original bag clipped shut between uses and the valve continues letting residual CO₂ escape while blocking oxygen.
 
-One caveat: once a bag is opened and repeatedly rolled down for closure, the valve's seal degrades. If you're more than two weeks into a bag, consider transferring the remaining beans to an airtight, opaque container -- especially if you're pulling from it daily.
+One caveat: once a bag is opened and repeatedly rolled down for closure, the valve's seal degrades. If you're more than two weeks into a bag, consider transferring the remaining beans to an airtight, opaque container, especially if you're pulling from it daily.
 
 ## Is there a point where I've waited too long?
 
-*A question we hear often:* Resting sounds like it can only improve coffee -- but is there a ceiling?
+*A question we hear often:* Resting sounds like it can only improve coffee, but is there a ceiling?
 
-Yes. CO₂ off-gassing and oxidative staling happen simultaneously, just at different rates. CO₂ is the dominant problem in the first week; oxygen becomes the dominant problem after the fourth or fifth week. Pre-ground coffee starts going stale within 15-30 minutes of grinding -- more surface area means faster oxidation. Whole beans degrade far more slowly, but they aren't immune.
+Yes. CO₂ off-gassing and oxidative staling happen simultaneously, just at different rates. CO₂ is the dominant problem in the first week; oxygen becomes the dominant problem after the fourth or fifth week. Pre-ground coffee starts going stale within 15-30 minutes of grinding, more surface area means faster oxidation. Whole beans degrade far more slowly, but they aren't immune.
 
 For specialty whole-bean coffee stored correctly (sealed bag, room temperature, away from light), the practical flavor window looks like this:
 - **Days 1-5:** Too gassy for most brew methods
@@ -109,7 +109,7 @@ For specialty whole-bean coffee stored correctly (sealed bag, room temperature, 
 - **Days 30-45:** Noticeably flatter; some origins hold better than others
 - **Beyond 45 days:** Stale territory for most specialty coffees
 
-The best habit is to buy in quantities you'll finish within three to four weeks of the roast date. Buying one 250g bag every ten days generally outperforms buying a 1kg bag once a month -- both in flavor and in getting to try more coffees. Apps like Percolate let you track bags on your shelf and show each one's freshness state so you always know which bag is in its peak window and which one to brew first.
+The best habit is to buy in quantities you'll finish within three to four weeks of the roast date. Buying one 250g bag every ten days generally outperforms buying a 1kg bag once a month, both in flavor and in getting to try more coffees. Apps like Percolate let you track bags on your shelf and show each one's freshness state so you always know which bag is in its peak window and which one to brew first.
 
 ## Where can I buy coffee that actually arrives inside the rest window?
 

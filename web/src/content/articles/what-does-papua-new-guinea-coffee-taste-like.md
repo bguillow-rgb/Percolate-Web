@@ -45,17 +45,17 @@ PNG coffee is known for its bright fruitiness, balanced acidity, and an underton
 
 Common tasting notes across specialty PNG lots include:
 
-- **Tropical and stone fruit** -- papaya, peach, lychee, red plum
-- **Citrus** -- orange zest, mild lemon brightness
-- **Confectionery sweetness** -- brown sugar, caramel, milk chocolate
-- **Floral hints** -- jasmine, light rose (more pronounced in lighter roasts)
-- **Subtle earthiness** -- present, but clean rather than funky
+- **Tropical and stone fruit**, papaya, peach, lychee, red plum
+- **Citrus**, orange zest, mild lemon brightness
+- **Confectionery sweetness**, brown sugar, caramel, milk chocolate
+- **Floral hints**, jasmine, light rose (more pronounced in lighter roasts)
+- **Subtle earthiness**, present, but clean rather than funky
 
 PNG Highlands coffee, including lots from Sigri Estate, is grown at elevations of roughly 1,200-1,900 MASL. Slow cherry development at that altitude concentrates sugars and acidity in a way that tropical lowland coffees cannot replicate.
 
 ---
 
-## "How is PNG coffee different from Indonesian coffee -- aren't they in the same region?"
+## "How is PNG coffee different from Indonesian coffee, aren't they in the same region?"
 
 *This one comes up a lot.* The Pacific geography is misleading. PNG and Indonesia share a land border on the island of New Guinea, so it seems reasonable to assume the coffees are similar. They are not.
 

@@ -9,7 +9,7 @@ relatedQueries:
   - "coffee fermentation time and flavor"
   - "yeast fermentation coffee flavor notes"
   - "over fermented coffee taste"
-quickAnswer: "Coffee fermentation shapes flavor by allowing yeasts and bacteria to break down the sugars surrounding the bean, producing acids, esters, and alcohols that transfer into the seed. The process, method, duration, and microbes involved determine whether your cup tastes bright and clean, boldly fruity, wine-like, or--if things go wrong--vinegary or medicinal."
+quickAnswer: "Coffee fermentation shapes flavor by allowing yeasts and bacteria to break down the sugars surrounding the bean, producing acids, esters, and alcohols that transfer into the seed. The process, method, duration, and microbes involved determine whether your cup tastes bright and clean, boldly fruity, wine-like, or, if things go wrong, vinegary or medicinal."
 publishedAt: "2026-10-05"
 author: "Percolate"
 relatedSlugs:
@@ -23,11 +23,11 @@ faqs:
   - q: "What does over-fermented coffee taste like?"
     a: "Over-fermented coffee typically tastes vinegary, sharply sour, or even medicinal and rubbery (a phenolic off-flavor). These are signs that acetic acid bacteria ran unchecked or that fermentation extended far beyond the point where desirable compounds peak."
   - q: "Why do natural-process coffees taste fruitier than washed ones?"
-    a: "In natural processing, the whole cherry dries intact for 15-25 days or more. Yeasts work the fruit sugars slowly and produce large quantities of esters--compounds that translate directly into berry, tropical-fruit, and wine-like notes. Washed coffees ferment for a shorter, more controlled window with the fruit removed early, so far fewer of these fruity esters form."
+    a: "In natural processing, the whole cherry dries intact for 15-25 days or more. Yeasts work the fruit sugars slowly and produce large quantities of esters, compounds that translate directly into berry, tropical-fruit, and wine-like notes. Washed coffees ferment for a shorter, more controlled window with the fruit removed early, so far fewer of these fruity esters form."
   - q: "What gives a coffee a 'funky' or 'boozy' taste?"
     a: "Funky, boozy, or rum-like notes come from elevated concentrations of ethanol and higher alcohols produced when fermentation runs long or is poorly controlled. In small amounts these add complexity; in large amounts they become a defect."
   - q: "Can fermentation explain why two bags from the same farm taste different?"
-    a: "Absolutely. Because fermentation depends on ambient microbes, temperature, tank cleanliness, cherry ripeness, and timing, the same farm and the same variety can produce dramatically different cups from one harvest to the next--or even within a single harvest if different fermentation batches are run."
+    a: "Absolutely. Because fermentation depends on ambient microbes, temperature, tank cleanliness, cherry ripeness, and timing, the same farm and the same variety can produce dramatically different cups from one harvest to the next, or even within a single harvest if different fermentation batches are run."
 published: true
 ---
 

@@ -41,28 +41,28 @@ Building a coffee palate is a practice, built cup by cup. Coffee contains over 1
 
 *A question we hear often:*
 
-You're not missing taste buds. You're missing a framework. Once your brain gets used to tasting just "coffee," it starts to tune that general flavor out and leaves in all the flavors and aromas unique to that specific coffee -- but only if you give it something to anchor to. Stop tasting passively and start tasting actively, which means slowing down and naming what you notice.
+You're not missing taste buds. You're missing a framework. Once your brain gets used to tasting just "coffee," it starts to tune that general flavor out and leaves in all the flavors and aromas unique to that specific coffee, but only if you give it something to anchor to. Stop tasting passively and start tasting actively, which means slowing down and naming what you notice.
 
 Start with four anchor sensations before you try to identify specific flavors:
 
-- **Sweetness** -- Is there a lingering sugary or caramel quality, or does the cup finish dry?
-- **Acidity** -- Does it feel bright and juicy like citrus, or flat and muted?
-- **Bitterness** -- Is there a clean, pleasant bitterness (like dark chocolate) or a harsh, drying one?
-- **Body** -- Does the liquid feel light and tea-like or thick and coating on your tongue?
+- **Sweetness**, Is there a lingering sugary or caramel quality, or does the cup finish dry?
+- **Acidity**. Does it feel bright and juicy like citrus, or flat and muted?
+- **Bitterness**, Is there a clean, pleasant bitterness (like dark chocolate) or a harsh, drying one?
+- **Body**. Does the liquid feel light and tea-like or thick and coating on your tongue?
 
-Naming these four before anything else gives your brain a scaffold. Specific flavor notes -- blueberry, cedar, brown sugar -- come later, and more naturally than you'd expect.
+Naming these four before anything else gives your brain a scaffold. Specific flavor notes, blueberry, cedar, brown sugar, come later, and more naturally than you'd expect.
 
 ---
 
 ## How does side-by-side tasting actually work at home?
 
-The single most effective palate-training technique is comparative tasting, and you can do it with two mugs and whatever beans you already own. Tasting multiple coffees together gives your sense of taste a frame of reference -- introduce a few coffees at once and one might taste more chocolaty, while another suddenly tastes more tart, and another tastes earthy. Tasted separately, they all might just taste like coffee.
+The single most effective palate-training technique is comparative tasting, and you can do it with two mugs and whatever beans you already own. Tasting multiple coffees together gives your sense of taste a frame of reference, introduce a few coffees at once and one might taste more chocolaty, while another suddenly tastes more tart, and another tastes earthy. Tasted separately, they all might just taste like coffee.
 
 **A simple home setup:**
 
 1. Brew two coffees with the same method and ratio on the same morning.
-2. Let both cool to the same temperature (around 70C / 158F is a good start, then again at room temperature -- flavors shift as coffee cools).
-3. Alternate sips, and after each one write down one word -- any word. Don't edit yourself.
+2. Let both cool to the same temperature (around 70C / 158F is a good start, then again at room temperature, flavors shift as coffee cools).
+3. Alternate sips, and after each one write down one word, any word. Don't edit yourself.
 4. After three or four rounds, compare your notes. The contrast between the two cups will sharpen both descriptions.
 
 Pick coffees that differ meaningfully: a washed Ethiopian next to a natural Brazilian, or a light roast next to a medium from the same origin. Processing and roast level create the sharpest contrasts for beginners. Two mugs, a notebook, and intentional attention are enough to start.
@@ -83,7 +83,7 @@ The awkward part is sourcing: buying six full bags to compare origins gets expen
 
 *This one comes up a lot:*
 
-The SCA Coffee Taster's Flavor Wheel is a circular reference chart that organizes coffee descriptors from broad families at the center -- fruity, floral, nutty, sweet, spicy, roasted -- out to specific terms at the edge, like "blackcurrant," "jasmine," or "hazelnut." It gives sensory language a shared standard and brings some objectivity to a subjective experience.
+The SCA Coffee Taster's Flavor Wheel is a circular reference chart that organizes coffee descriptors from broad families at the center, fruity, floral, nutty, sweet, spicy, roasted, out to specific terms at the edge, like "blackcurrant," "jasmine," or "hazelnut." It gives sensory language a shared standard and brings some objectivity to a subjective experience.
 
 You don't need to memorize it. Use it as a lookup. When you think "there's something fruity here," open the wheel and scan the fruit quadrant. Is it more citrus or berry? More stone fruit or tropical? Each narrowing step builds vocabulary faster than abstract guessing.
 
@@ -97,7 +97,7 @@ Start with the broad categories and work outward. Trying to identify "Ecuadorian
 
 Developing a broader flavor vocabulary by tasting fruits, nuts, and spices outside of coffee directly improves recognition in the cup. Your brain can only identify a flavor it has already filed as a memory. If you've never consciously noticed the difference between a ripe raspberry and a ripe strawberry, you'll struggle to separate "red berry" notes in a Kenyan washed coffee.
 
-A useful exercise borrowed from specialty roasters: pick one of each fruit at the grocery store and notice their differences and similarities -- strawberries, blueberries, kiwis, apricots. Apply the same attention to nuts (roasted almond vs. raw hazelnut vs. macadamia), chocolate (70% vs. 85% cacao), and citrus peels vs. citrus juice. Each reference you file away becomes something you can reach for the next time it shows up in a cup.
+A useful exercise borrowed from specialty roasters: pick one of each fruit at the grocery store and notice their differences and similarities, strawberries, blueberries, kiwis, apricots. Apply the same attention to nuts (roasted almond vs. raw hazelnut vs. macadamia), chocolate (70% vs. 85% cacao), and citrus peels vs. citrus juice. Each reference you file away becomes something you can reach for the next time it shows up in a cup.
 
 ---
 
@@ -127,9 +127,9 @@ Percolate's cupping log lets you rate each cup with an overall star rating, a no
 
 ## Does my environment affect what I can taste?
 
-More than most people realize. A flavor wheel is useless if your senses are dulled. Taste in a neutral environment free of strong odors -- perfumes, cooking smells -- avoid tasting on an empty stomach since hunger and stomach acid alter perception, and rinse with plain water between samples to cleanse your palate.
+More than most people realize. A flavor wheel is useless if your senses are dulled. Taste in a neutral environment free of strong odors, perfumes, cooking smells, avoid tasting on an empty stomach since hunger and stomach acid alter perception, and rinse with plain water between samples to cleanse your palate.
 
-Professional Q Graders -- the industry's licensed sensory evaluators -- follow strict environmental protocols for exactly this reason. A kitchen that smells of last night's garlic or a strongly scented candle will measurably shift what flavors you register. At home, rinsing with plain water between cups makes a noticeable difference, especially when you're trying to separate two similar coffees.
+Professional Q Graders, the industry's licensed sensory evaluators, follow strict environmental protocols for exactly this reason. A kitchen that smells of last night's garlic or a strongly scented candle will measurably shift what flavors you register. At home, rinsing with plain water between cups makes a noticeable difference, especially when you're trying to separate two similar coffees.
 
 ---
 
@@ -137,7 +137,7 @@ Professional Q Graders -- the industry's licensed sensory evaluators -- follow s
 
 Tasting notes come from the region, the process, the bean variety, the roast, and the brewing method. The same bag can taste meaningfully different depending on how you brew it. A washed Ethiopian in a V60 will show bright, floral acidity; the same beans in a French press will emphasize body and a rounder fruit character.
 
-For palate training, this is an advantage: brew the same coffee two ways on the same morning and you've created a controlled experiment. The variables you changed (filter type, immersion vs. percolation, grind size) explain the difference in what you taste. Over time, this kind of deliberate experimentation builds a working map of how brewing choices translate to cup character -- one of the most practical skills a home brewer can develop.
+For palate training, this is an advantage: brew the same coffee two ways on the same morning and you've created a controlled experiment. The variables you changed (filter type, immersion vs. percolation, grind size) explain the difference in what you taste. Over time, this kind of deliberate experimentation builds a working map of how brewing choices translate to cup character, one of the most practical skills a home brewer can develop.
 
 | Brew Method | Clarity | Body | Best For Tasting |
 |---|---|---|---|
@@ -153,7 +153,7 @@ For palate training, this is an advantage: brew the same coffee two ways on the 
 
 *A question we hear often:*
 
-Most people notice genuine improvement -- moving from "tastes fruity" to "that's a citrus brightness" -- within four to eight weeks of intentional daily tasting. The key word is *intentional*: drinking the same bag every morning for two months without paying attention won't get you there. Tracking your tastings matters, both for your own development and for documenting how a specific coffee changes over time.
+Most people notice genuine improvement, moving from "tastes fruity" to "that's a citrus brightness", within four to eight weeks of intentional daily tasting. The key word is *intentional*: drinking the same bag every morning for two months without paying attention won't get you there. Tracking your tastings matters, both for your own development and for documenting how a specific coffee changes over time.
 
 The ceiling is open-ended. New notes and new ways of thinking about coffee keep accumulating. Percolate's personal taste profile updates automatically as you rate cups, so you can watch your preferences sharpen over time without manually curating a spreadsheet.
 
@@ -162,7 +162,7 @@ The ceiling is open-ended. New notes and new ways of thinking about coffee keep 
 ## FAQs
 
 **How long does it take to develop a coffee palate?**
-Most people notice real improvement within 4-8 weeks of intentional daily tasting. Full vocabulary development is ongoing -- even professional Q Graders refine their palate continuously.
+Most people notice real improvement within 4-8 weeks of intentional daily tasting. Full vocabulary development is ongoing, even professional Q Graders refine their palate continuously.
 
 **Do I need expensive beans to train my coffee palate?**
 No. You need variety across origins and processing methods more than you need expensive lots. A $15 washed Ethiopian and a $14 Brazilian natural will teach you more together than one $40 bag tasted alone.
@@ -174,4 +174,4 @@ It's a circular reference chart published by the Specialty Coffee Association th
 Yes. Strong foods, mint, spicy dishes, and even heavy perfumes can blunt or distort your perception. Taste coffee in a neutral-smell environment, ideally 30-60 minutes after a light meal, and rinse with plain water between cups.
 
 **Can I build a coffee palate if I drink my coffee with milk and sugar?**
-You can still develop awareness, but milk and sugar mask acidity, sweetness contrast, and lighter floral notes. Try tasting each new coffee black for just 30 seconds before adding anything -- that brief window is enough to start building reference points.
+You can still develop awareness, but milk and sugar mask acidity, sweetness contrast, and lighter floral notes. Try tasting each new coffee black for just 30 seconds before adding anything, that brief window is enough to start building reference points.

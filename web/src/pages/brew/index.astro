@@ -6,17 +6,17 @@ const sorted = [...coffees].sort((a, b) => (a.full_name || a.title).localeCompar
 const ROAST = ['', 'light', 'medium-light', 'medium', 'medium-dark', 'dark'];
 ---
 <BaseLayout
-  title="Coffee Brew Guides — Ratio, Grind and Method by Bean"
+  title="Coffee Brew Guides: Ratio, Grind and Method by Bean"
   description={`Per-coffee brew recipes for ${coffees.length} specialty coffees, each with the reason that method suits that particular bean.`}
   path="/brew"
 >
   <main class="page">
     <h1>Brew guides</h1>
-    <p><strong>Per-coffee recipes for {coffees.length} specialty coffees — ratio, grind and method, with the reason each one suits that particular bean.</strong></p>
+    <p><strong>Per-coffee recipes for {coffees.length} specialty coffees: ratio, grind and method, with the reason each one suits that particular bean.</strong></p>
     <p>
       A V60 tutorial tells you how the brewer works. It can't tell you what to do with the bag
       in front of you. These guides start from one coffee's roast level, acidity and body, then
-      give the recipe that fits it — and what to change when the cup reads sour or flat.
+      give the recipe that fits it, and what to change when the cup reads sour or flat.
     </p>
     <h2>Every brew guide</h2>
     <ul>
@@ -26,7 +26,7 @@ const ROAST = ['', 'light', 'medium-light', 'medium', 'medium-dark', 'dark'];
         return (
           <li>
             <a href={`/brew/${c.id}`}>How to brew {c.full_name || c.title}</a>
-            {' — '}{r ? `${r} roast, ` : ''}{(a.flavors || []).slice(0, 3).map((f) => f.replace(/_/g, ' ')).join(', ')}
+            {': '}{r ? `${r} roast, ` : ''}{(a.flavors || []).slice(0, 3).map((f) => f.replace(/_/g, ' ')).join(', ')}
           </li>
         );
       })}

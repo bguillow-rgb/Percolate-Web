@@ -17,47 +17,47 @@ const latestArticles = (
   .slice(0, 4);
 
 const quickAnswer =
-  'Percolate is an iOS app for specialty coffee drinkers. Build a shelf of the ' +
-  'bags you own, log structured cupping notes on every coffee, scan a label to ' +
-  'identify any bag, and take a flavor quiz that matches you to roasts and ' +
-  'origins you\u2019ll actually like. A personal taste profile is built from the ' +
-  'beans you brew. Percolate is not a roaster; we never sell coffee.';
+  'Percolate is an iPhone app I built for keeping track of specialty coffee. ' +
+  'You keep a shelf of the bags you own, rate every cup, and scan a bag\'s ' +
+  'label to pull up the coffee and where to buy it. A short taste quiz builds ' +
+  'your Coffee DNA, and the app picks a bag that fits how you drink. It ' +
+  'doesn\'t sell or roast coffee.';
 
 const faqs = [
   {
     q: 'What is Percolate?',
     a:
-      'Percolate is an iOS app for specialty coffee drinkers. You build a shelf of the bags you own, log a structured cupping note on every coffee, and get matched to new beans by roast, origin, process, and flavor, drawn from a personal taste profile built from what you actually brew, not just a quiz.',
+      'It\'s an iPhone app I built to keep track of the coffee I buy. You keep a shelf of the bags you own and rate every cup, and a short taste quiz learns how you like your coffee and picks the next bag.',
   },
   {
     q: 'Is Percolate a roaster or coffee shop?',
     a:
-      'No. Percolate does not sell or roast coffee. When you want to buy a bag, the app links out to the roaster or retailer. We may earn a small commission on those links at no cost to you, and this is disclosed in the Terms.',
+      'No. Percolate doesn\'t sell or roast coffee. When you buy a bag through the app, you check out on the roaster\'s own site. Some of those links are affiliate links, so I may earn a commission. It never changes your price.',
   },
   {
     q: 'Is Percolate free?',
     a:
-      'Yes. Percolate is free to download and use, building your shelf, logging cupping notes, scanning labels, and taking the flavor quiz are all included. There are no ads and no data selling. When you choose to buy a coffee, the app links out to the roaster and may earn a small affiliate commission.',
+      'Yes. The free version has an unlimited shelf, 5 label scans a day and a cupping log that keeps your 5 most recent entries. Percolate Pro is $3.99 a month, $24.99 a year or $39 once. It removes the scan and log limits, adds structured scoring and tells you when a coffee you follow drops in price. Apple handles billing, and you can cancel any time in iOS Settings.',
   },
   {
     q: 'How does the cupping log work?',
     a:
-      'Open a bag on your shelf and tap to log a cup. Percolate records the date and walks you through a structured tasting, aroma, acidity, body, flavor, and an overall score, plus free-text notes. Rate the same coffee across multiple brews to see how your impression changes as the bag rests and you dial in your grind.',
+      'Open a bag and tap to rate a cup. You give it an overall rating, pick the brew method and how you served it, and add a note. Pro lets you score aroma, acidity, body, flavor and aftertaste separately. Rate the same bag across brews to see how it changes as it rests.',
   },
   {
     q: 'What does the label scan do?',
     a:
-      'Point your camera at a coffee bag and Percolate reads the label to identify the roaster, origin, process, and roast so you can add it to your shelf or learn more in a couple of taps, no typing out a long Ethiopian washed natural by hand.',
+      'Point your camera at a coffee bag. Percolate reads the label, finds the coffee and opens its page with the roast, origin and process and where to buy it. If the bag isn\'t in the catalog, you can save it as your own.',
   },
   {
     q: 'Is my shelf data private?',
     a:
-      'Yes. Your shelf, cupping notes, ratings, and taste profile are private by default. Nothing is shared, sold, or used for cross-user ad targeting. A rating becomes part of the community average only when you choose to publish it. See the Privacy Policy for the full breakdown.',
+      'Yes. Your shelf, cupping log and taste profile are tied to your account, and I don\'t sell them or use them for advertising. A coffee\'s page shows a community star average and a count. Nobody\'s name is attached. The Privacy Policy has the details.',
   },
   {
     q: 'Will there be an Android version?',
     a:
-      'Percolate launches on iOS first. An Android release is on the roadmap but not yet scheduled.',
+      'Not yet. Percolate is iPhone only for now.',
   },
 ];
 ---
@@ -78,11 +78,11 @@ const faqs = [
       <div class="hero-body">
         <p class="eyebrow">Specialty coffee &middot; iOS</p>
         <h1 class="t-welcome">Know what you&rsquo;re brewing.</h1>
-        <p class="intro">Build a shelf of the bags you own, <b>log a structured cupping note</b> on every cup, and get matched to <b>roasts and origins you&rsquo;ll actually like</b>, from the beans you really brew.</p>
+        <p class="intro">Keep a shelf of the bags you own, <b>rate every cup</b>, and get a pick that fits how you drink. <b>Scan a bag&rsquo;s label</b> and Percolate pulls up the coffee and where to buy it.</p>
         <div class="actions">
           <a class="btn" data-cta="home-hero" href={SITE.appStoreUrl}>Download on the App Store</a>
         </div>
-        <p class="fine">No ads. Your shelf stays yours. iOS first.</p>
+        <p class="fine">Free on iPhone. There are no ads.</p>
       </div>
       <div class="hero-art">
         <img src="/app/05-shelf.jpg" alt="The Shelf tab in Percolate, with bags filed as owned, wishlist and finished" width="1000" height="2163" loading="eager" />
@@ -95,25 +95,25 @@ const faqs = [
   <section class="contained gallery">
     <div class="intro-block">
       <p class="upper-tag">Features</p>
-      <h2>Built for coffee drinkers</h2>
+      <h2>What it does</h2>
       <QuickAnswer text={quickAnswer} label="" />
     </div>
     <div class="scroller" id="tiles">
       <article class="tile">
         <div class="media"><img src="/app/05-shelf.jpg" alt="The Shelf tab in Percolate" loading="lazy" /></div>
-        <p class="caption"><b>Your shelf, organized.</b> Every bag by roaster, origin, and status, owned, wishlist, finished. Roast, process, and elevation tracked per coffee.</p>
+        <p class="caption"><b>Your shelf.</b> Every bag by roaster and origin, filed as wishlist, owned or finished, with a freshness read on each one.</p>
       </article>
       <article class="tile">
         <div class="media"><img src="/app/02-coffee-detail.jpg" alt="A coffee's detail page in Percolate" loading="lazy" /></div>
-        <p class="caption"><b>A cupping log that remembers.</b> Score aroma, acidity, body, and flavor on a structured scale, and rate the same bag across brews as you dial it in.</p>
+        <p class="caption"><b>A cupping log.</b> Rate every cup, note the brew method, and rate the same bag again as it rests. Pro scores aroma, acidity, body, flavor and aftertaste.</p>
       </article>
       <article class="tile">
         <div class="media"><img src="/app/03-todays-pick.jpg" alt="Today's pick in Percolate, chosen from the user's shelf" loading="lazy" /></div>
-        <p class="caption"><b>A pick for what to brew.</b> Tell Percolate what you&rsquo;re in the mood for and it suggests a coffee from your shelf, or your next bag.</p>
+        <p class="caption"><b>A pick for what to brew.</b> Tell Percolate what you&rsquo;re in the mood for and it picks from your shelf, or from the catalog if you&rsquo;re feeling curious.</p>
       </article>
       <article class="tile">
         <div class="media"><img src="/app/01-home-coffee-dna.jpg" alt="Your Coffee DNA on the Percolate home screen" loading="lazy" /></div>
-        <p class="caption"><b>A taste profile from your cups.</b> Take the flavor quiz, then watch your palate sharpen with every cupping note you log.</p>
+        <p class="caption"><b>Coffee DNA.</b> A short taste quiz learns roast, acidity, body and the flavors you keep going back to. It sharpens with every cup you rate.</p>
       </article>
     </div>
     <div class="paddles">
@@ -127,10 +127,10 @@ const faqs = [
 
   <section class="contained split">
     <div class="split-copy">
-      <p class="upper-tag">Free, no ads</p>
+      <p class="upper-tag">Pro</p>
       <h2>How does Percolate make money?</h2>
-      <p class="intro">Percolate is <b>free to download and use</b>. When a coffee&rsquo;s detail page shows a &ldquo;Buy from&rdquo; link to a roaster or retailer, we may earn a small commission if you use it, at no cost to you.</p>
-      <p class="intro">There are no ads and no data selling. <b>We do not sell or roast coffee.</b></p>
+      <p class="intro">Percolate is <b>free to download</b>. Percolate Pro is $3.99 a month, $24.99 a year or $39 once. It removes the scan and log limits, adds structured scoring and watches prices on the coffees you follow.</p>
+      <p class="intro">Buying a bag through the app takes you to the roaster&rsquo;s own checkout. Some of those links are affiliate links, so I may earn a commission, and your price never changes. <b>There are no ads, and I don&rsquo;t sell your data.</b></p>
       <a class="btn" data-cta="home-bottom" href={SITE.appStoreUrl}>Download on iOS</a>
     </div>
     <div class="bento">
@@ -147,7 +147,7 @@ const faqs = [
         <div class="sticky-copy">
           <p class="upper-tag">Blog</p>
           <h2>From the Blog</h2>
-          <p>Field-tested references for specialty coffee drinkers.</p>
+          <p>Articles on buying and storing coffee, and on what it tastes like.</p>
           <a class="more" href="/articles">All articles &#8250;</a>
         </div>
         <div class="post-grid">

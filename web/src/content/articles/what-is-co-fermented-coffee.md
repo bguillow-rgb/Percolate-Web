@@ -25,7 +25,7 @@ faqs:
   - q: "How is co-fermented coffee different from anaerobic or carbonic maceration?"
     a: "Anaerobic fermentation and carbonic maceration control the oxygen environment during fermentation but don't add outside ingredients. Co-fermentation goes a step further: it introduces a non-coffee material into the tank to influence the microbial activity and the resulting flavor compounds absorbed by the bean."
   - q: "Why is co-fermented coffee controversial in specialty coffee?"
-    a: "Critics argue it masks the coffee's true terroir and varietal character, or allows lower-quality beans to be dressed up with bold flavors. Some see it as a form of undisclosed adulteration. Supporters view it as a legitimate evolution of processing craft -- analogous to winemaking innovations -- provided it's transparently labeled."
+    a: "Critics argue it masks the coffee's true terroir and varietal character, or allows lower-quality beans to be dressed up with bold flavors. Some see it as a form of undisclosed adulteration. Supporters view it as a legitimate evolution of processing craft, analogous to winemaking innovations, provided it's transparently labeled."
   - q: "Should I expect a co-fermented coffee to taste like the added fruit?"
     a: "Sometimes very strongly, sometimes more subtly. The flavor impact depends on what was added, at what concentration, and for how long. A passionfruit co-ferment can be unmistakably tropical; a light botanical addition might only deepen an existing floral note. Reading the producer's tasting notes carefully is the best guide."
 published: true

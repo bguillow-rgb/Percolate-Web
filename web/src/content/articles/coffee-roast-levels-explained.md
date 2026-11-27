@@ -35,13 +35,13 @@ A useful landmark is **first crack**, an audible pop that happens around **196°
 
 ## How does roast level change flavor, acidity, and body?
 
-As a coffee gets darker, three things move together: **acidity drops, body builds, and roast flavor takes over from origin flavor.** Lighter roasts preserve the bright, distinct character of where the coffee grew -- the florals of an Ethiopian, the citrus of a Kenyan. Darker roasts mute those origin notes and replace them with chocolate, caramel, and eventually smoky, bitter tones.
+As a coffee gets darker, three things move together: **acidity drops, body builds, and roast flavor takes over from origin flavor.** Lighter roasts preserve the bright, distinct character of where the coffee grew, the florals of an Ethiopian, the citrus of a Kenyan. Darker roasts mute those origin notes and replace them with chocolate, caramel, and eventually smoky, bitter tones.
 
-Sweetness peaks somewhere in the middle. Push too dark and caramelized sugars start to char, turning sweet into bitter. To see where a roast sits, log a structured note for aroma, acidity, body, and flavor -- the approach in [how to taste coffee like a cupper](/articles/how-to-taste-coffee-like-a-cupper) -- and the trade-off shows up in your own cups within a few brews.
+Sweetness peaks somewhere in the middle. Push too dark and caramelized sugars start to char, turning sweet into bitter. To see where a roast sits, log a structured note for aroma, acidity, body, and flavor, the approach in [how to taste coffee like a cupper](/articles/how-to-taste-coffee-like-a-cupper), and the trade-off shows up in your own cups within a few brews.
 
 ## Light vs medium vs dark roast: how do they compare?
 
-The table maps the spectrum. Treat it as a guide, not a rulebook -- roasters differ, and processing (covered in [washed vs natural vs honey](/articles/washed-vs-natural-vs-honey-process)) also shifts these traits.
+The table maps the spectrum. Treat it as a guide, not a rulebook, roasters differ, and processing (covered in [washed vs natural vs honey](/articles/washed-vs-natural-vs-honey-process)) also shifts these traits.
 
 | Roast level | Acidity | Body | Typical flavors | Best for |
 |---|---|---|---|---|
@@ -55,11 +55,11 @@ Lighter roasts reward careful brewing because their delicate flavors are easy to
 
 Roast level is set by the roaster, not by a universal scale. One roaster's medium might stop just past first crack; another's might run noticeably longer. Bean density, origin, processing, and roast date all shift how the same nominal roast tastes. A fresh light-roasted natural Ethiopian and a month-old medium-roasted washed Colombian can read as completely different drinks.
 
-The label is a starting point, not a verdict. Brew the bag, log what you taste, and let your own [taste profile](/features) tell you which roasters and roast levels you reach for. Over a few bags, patterns emerge -- you might find you love lighter washed coffees on filter but want something medium-dark when you pull espresso.
+The label is a starting point, not a verdict. Brew the bag, log what you taste, and let your own [taste profile](/features) tell you which roasters and roast levels you reach for. Over a few bags, patterns emerge, you might find you love lighter washed coffees on filter but want something medium-dark when you pull espresso.
 
 ## Does roast level affect caffeine or freshness?
 
-Caffeine is stable through roasting, so a dark roast is not meaningfully weaker in caffeine than a light one -- brew ratio matters far more. What does change is **freshness behavior**. Roasting releases carbon dioxide, and beans continue degassing for days after. Most coffees taste best from roughly **4 days to 3-4 weeks** off roast.
+Caffeine is stable through roasting, so a dark roast is not meaningfully weaker in caffeine than a light one, brew ratio matters far more. What does change is **freshness behavior**. Roasting releases carbon dioxide, and beans continue degassing for days after. Most coffees taste best from roughly **4 days to 3-4 weeks** off roast.
 
 Darker roasts are more porous and stale slightly faster once opened. Whatever the roast, store beans in an airtight container away from heat and light, and grind just before brewing. Note the roast date on your shelf so you brew bags while they are at their peak.
 

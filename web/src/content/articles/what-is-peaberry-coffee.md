@@ -23,9 +23,9 @@ faqs:
   - q: "Why is peaberry coffee more expensive?"
     a: "Three factors: only 5-10% of cherries produce a peaberry, they must be hand-sorted or machine-sorted separately after milling, and specialty buyers actively seek them out. The premium reflects real production costs, not just marketing."
   - q: "Is peaberry coffee a special variety or cultivar?"
-    a: "No. Peaberry is a structural mutation, not a cultivar or variety. Any coffee plant -- Bourbon, Typica, Gesha, SL28 -- can produce peaberries. You cannot intentionally grow them; they are identified and separated after harvest."
+    a: "No. Peaberry is a structural mutation, not a cultivar or variety. Any coffee plant. Bourbon, Typica, Gesha, SL28, can produce peaberries. You cannot intentionally grow them; they are identified and separated after harvest."
   - q: "Does peaberry coffee have more caffeine?"
-    a: "By weight, no -- caffeine content is essentially the same as flat beans from the same crop. Because peaberries are denser, measuring by volume (scoops) could yield slightly more caffeine per scoop, but the difference is negligible in practice."
+    a: "By weight, no, caffeine content is essentially the same as flat beans from the same crop. Because peaberries are denser, measuring by volume (scoops) could yield slightly more caffeine per scoop, but the difference is negligible in practice."
   - q: "How should I brew peaberry coffee?"
     a: "Most roasters recommend starting your grind one step finer than you'd use for flat beans from the same origin, because the denser, rounder bean transfers heat differently in the roaster and can be slightly harder to extract. Pour over and AeroPress are popular choices for showcasing the brighter, concentrated character of peaberry."
 published: true
@@ -33,9 +33,9 @@ published: true
 
 Sometimes you open a bag of specialty coffee and the beans look wrong. Round, like tiny marbles instead of the flat-faced ovals you're used to. That's a peaberry. It raises real questions about how coffee develops, whether it tastes different, and whether the price premium is justified.
 
-## Wait -- what exactly *is* a peaberry bean?
+## Wait, what exactly *is* a peaberry bean?
 
-A coffee cherry typically contains two seeds (the beans), each growing with a flat face pressed against the other. Occasionally, one of those seeds fails to fertilize and the remaining seed develops alone inside the cherry. With no neighbor competing for space, it grows into a compact, oval, almost pea-shaped bean -- hence the name.
+A coffee cherry typically contains two seeds (the beans), each growing with a flat face pressed against the other. Occasionally, one of those seeds fails to fertilize and the remaining seed develops alone inside the cherry. With no neighbor competing for space, it grows into a compact, oval, almost pea-shaped bean, hence the name.
 
 Peaberry coffee is a naturally rounded coffee bean that forms when one seed develops inside the coffee cherry instead of two. It is not a coffee variety and cannot be intentionally grown; peaberries are separated after processing and sorting.
 
@@ -53,7 +53,7 @@ The most credible physical explanation ties to roasting. Because of their symmet
 
 Peaberry beans take up the full space inside the cherry, which some say concentrates the flavors, oils, and nutrients that would normally be shared between two seeds. Their shape also means they roast more evenly, which can lead to more consistent flavor in the cup.
 
-The science is not settled. The difference is structural, not sensory. The flavors you taste -- whether chocolatey, citrusy, or nutty -- are driven by origin, processing, and roast, not whether a bean is a peaberry. The clearest way to test the difference is a side-by-side: peaberry and flat-bean from the same farm, brewed identically, tasted black.
+The science is not settled. The difference is structural, not sensory. The flavors you taste, whether chocolatey, citrusy, or nutty, are driven by origin, processing, and roast, not whether a bean is a peaberry. The clearest way to test the difference is a side-by-side: peaberry and flat-bean from the same farm, brewed identically, tasted black.
 
 ## Why is peaberry coffee more expensive?
 
@@ -83,7 +83,7 @@ Peaberries exist wherever coffee grows. Anywhere regular coffee is grown, peaber
 
 Because the bean is denser and rounder, heat transfer during roasting works slightly differently than with flat beans. Peaberries have different roasting requirements than regular beans of the same batch, whether that comes down to bean density, pore structure, or heat transfer within the roasting process.
 
-That density carries into brewing. Grind a touch finer than you'd normally set for flat beans from the same origin -- the denser bean structure can resist extraction slightly more. Start with your usual recipe, taste, and adjust. If the cup tastes thin or lacks sweetness, go finer before you reach for more coffee by weight.
+That density carries into brewing. Grind a touch finer than you'd normally set for flat beans from the same origin, the denser bean structure can resist extraction slightly more. Start with your usual recipe, taste, and adjust. If the cup tastes thin or lacks sweetness, go finer before you reach for more coffee by weight.
 
 Pour over is widely recommended for peaberry because it lets you highlight the clarity and brightness that make the format interesting. Espresso works, but at concentrated pressures the difference between peaberry and flat-bean from the same origin becomes harder to detect. If you log your cups in [Percolate](https://www.percolateapp.com), adding a note to each peaberry entry and comparing it against your flat-bean entries over multiple sessions lets you build a direct comparison, which is the best way to settle the "is it worth it?" question for your own palate.
 

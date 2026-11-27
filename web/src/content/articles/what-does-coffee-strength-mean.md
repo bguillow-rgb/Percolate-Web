@@ -33,9 +33,9 @@ published: true
 
 "Strong" is one of the most overloaded words in coffee. People use it to mean bitter, caffeinated, dark-roasted, or over-brewed. In specialty coffee, strength has a precise meaning, and once you know it, you have direct control over what ends up in your cup.
 
-## Wait -- "strong" just means it tastes intense, right?
+## Wait, "strong" just means it tastes intense, right?
 
-*A question we hear often:* that's what most people mean colloquially, but it's not what's happening in the brew. In specialty coffee, strength is concentration -- specifically, the ratio of dissolved coffee solids to the total liquid in your cup.
+*A question we hear often:* that's what most people mean colloquially, but it's not what's happening in the brew. In specialty coffee, strength is concentration, specifically, the ratio of dissolved coffee solids to the total liquid in your cup.
 
 That measurement has a name: Total Dissolved Solids, or TDS, expressed as a percentage. A cup at 1.5% TDS has more dissolved coffee than one at 1.1% TDS. Whether it tastes intense depends on *what* those dissolved compounds are, which is a question of extraction, not strength.
 
@@ -45,7 +45,7 @@ The Specialty Coffee Association places the ideal concentration for brewed coffe
 
 Brew ratio is the single biggest lever. The ratio of coffee to water determines how much dissolved material ends up in your cup, assuming extraction stays constant. A balanced filter brew typically falls in the 1:15 to 1:17 range by weight. Move toward 1:12 or 1:13 and you get a more concentrated result.
 
-This is why weighing your coffee matters. Volume measurements -- scoops, tablespoons, "cups" -- shift with roast level, grind size, and freshness. The same scoop can hold different amounts by weight depending on the coffee. Two tablespoons of a light roast weigh more than two tablespoons of a dark roast, and your cup will reflect that even though you followed the same recipe. Use grams.
+This is why weighing your coffee matters. Volume measurements, scoops, tablespoons, "cups", shift with roast level, grind size, and freshness. The same scoop can hold different amounts by weight depending on the coffee. Two tablespoons of a light roast weigh more than two tablespoons of a dark roast, and your cup will reflect that even though you followed the same recipe. Use grams.
 
 ## What's the difference between strength and extraction?
 
@@ -85,7 +85,7 @@ Adjust ratio *before* you touch anything else.
 
 Don't change dose, water, grind size, and brew time all at once. Adjust the ratio first. Then adjust grind size if the cup still tastes sour, thin, or harsh. Only after that should you change contact time or water temperature.
 
-In practice, try dropping from 1:16 to 1:14 (18 g of coffee instead of 15 g per 250 ml water) while keeping everything else identical. If the cup is richer and more satisfying, you've found the problem. If it's stronger but muddy or harsh, the issue is likely over-extraction -- coarsen your grind slightly rather than pulling back on dose.
+In practice, try dropping from 1:16 to 1:14 (18 g of coffee instead of 15 g per 250 ml water) while keeping everything else identical. If the cup is richer and more satisfying, you've found the problem. If it's stronger but muddy or harsh, the issue is likely over-extraction, coarsen your grind slightly rather than pulling back on dose.
 
 One useful mental model: think of the difference between orange juice and orange concentrate. One isn't more bitter, just more dense. A well-extracted, properly concentrated specialty coffee should taste like the best version of those flavor notes, just more present.
 
@@ -93,7 +93,7 @@ If you're tracking multiple bags, logging tasting notes alongside each bag helps
 
 ## What does "brew strength" mean on my coffee machine?
 
-Most automatic drip machines with a "brew strength" or "bold" setting don't change the brew ratio. They slow the flow rate, giving water more contact time with the grounds. That increases extraction -- and risks over-extraction -- but doesn't put more coffee in your cup. A weight-based approach gives you a clear, adaptable framework with fewer surprises and more repeatable results.
+Most automatic drip machines with a "brew strength" or "bold" setting don't change the brew ratio. They slow the flow rate, giving water more contact time with the grounds. That increases extraction, and risks over-extraction, but doesn't put more coffee in your cup. A weight-based approach gives you a clear, adaptable framework with fewer surprises and more repeatable results.
 
 If you want stronger coffee from an auto-drip machine, add more coffee to the basket. Don't just hit the bold button.
 
@@ -102,7 +102,7 @@ If you want stronger coffee from an auto-drip machine, add more coffee to the ba
 ## FAQs
 
 **Is strong coffee the same as bitter coffee?**
-No. Strength is concentration -- how much dissolved coffee is in the liquid. Bitterness is a flavor outcome driven by over-extraction, where harsh, late-extracted compounds dominate the cup. A properly extracted, high-concentration brew can taste sweet, clean, and full -- nothing like the burnt bitterness of over-brewed diner coffee.
+No. Strength is concentration, how much dissolved coffee is in the liquid. Bitterness is a flavor outcome driven by over-extraction, where harsh, late-extracted compounds dominate the cup. A properly extracted, high-concentration brew can taste sweet, clean, and full, nothing like the burnt bitterness of over-brewed diner coffee.
 
 **Does stronger coffee have more caffeine?**
 Not necessarily. Total caffeine per serving depends on how many grams of coffee you use, the bean species, roast level, and serving size. Espresso is more concentrated per ounce but a single shot often delivers less total caffeine than a full 300 ml pour-over using the same dose.
@@ -111,7 +111,7 @@ Not necessarily. Total caffeine per serving depends on how many grams of coffee 
 The SCA places the ideal TDS range for filter coffee at 1.15%-1.35%. Nordic coffee culture often targets 1.30%-1.50%. Espresso runs far higher, typically 8%-12% TDS, because it's designed as a concentrated, small-volume beverage.
 
 **How do I make my coffee stronger without more bitterness?**
-Increase your coffee dose relative to water -- tighten your ratio from 1:16 toward 1:13 or 1:14 -- while keeping grind size and brew time constant. Adding concentration without changing extraction preserves flavor quality. Only adjust grind or time if the cup still tastes unbalanced after the ratio change.
+Increase your coffee dose relative to water, tighten your ratio from 1:16 toward 1:13 or 1:14, while keeping grind size and brew time constant. Adding concentration without changing extraction preserves flavor quality. Only adjust grind or time if the cup still tastes unbalanced after the ratio change.
 
 **Does dark roast make stronger coffee?**
 No. Dark roast beans are less dense by volume than light roasts, so a measured scoop may contain fewer grams, producing a weaker brew. By weight, roast level has minimal effect on strength. Brew ratio is the dominant variable, and the boldness of dark roast is a flavor perception from roasty compounds, not a difference in concentration or caffeine.

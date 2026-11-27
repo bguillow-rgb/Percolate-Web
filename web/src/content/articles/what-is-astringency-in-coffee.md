@@ -55,7 +55,7 @@ Saliva contains mucin proteins whose job is partly lubrication. When polyphenols
 
 ---
 
-## What actually causes astringency in coffee -- is it the bean, the roast, or my brew?
+## What actually causes astringency in coffee, is it the bean, the roast, or my brew?
 
 *This one comes up a lot:* astringency rarely has a single cause. It tends to be the intersection of several upstream factors.
 
@@ -86,7 +86,7 @@ Astringency is more common in percolation brews like pour-overs because of poten
 
 ---
 
-## Is some astringency ever okay -- or is it always a flaw?
+## Is some astringency ever okay, or is it always a flaw?
 
 *Readers frequently ask* this when they encounter specialty coffees described positively as "structured" or "grippy" and wonder if what they're tasting is a feature or a bug.
 

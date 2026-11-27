@@ -35,9 +35,9 @@ published: true
 
 Most specialty coffee bags list origin, process, and tasting notes. A smaller number go further and show a formal cupping breakdown, and somewhere in that breakdown, usually at the top, you'll see *Fragrance/Aroma* listed as a single attribute. That slash marks a real distinction. Fragrance and aroma are two different things, and knowing the difference changes how you taste every cup you brew.
 
-## Wait -- aren't fragrance and aroma just the same word for "coffee smell"?
+## Wait, aren't fragrance and aroma just the same word for "coffee smell"?
 
-*A question we hear often:* In everyday conversation, yes -- people use them interchangeably. In specialty coffee evaluation, though, they refer to two completely separate sensory moments separated by a single variable: hot water.
+*A question we hear often:* In everyday conversation, yes, people use them interchangeably. In specialty coffee evaluation, though, they refer to two completely separate sensory moments separated by a single variable: hot water.
 
 Fragrance is the smell of ground coffee when it is still dry, before any water is poured. Aroma is the smell of coffee once water has been added. That's the whole distinction.
 
@@ -45,11 +45,11 @@ The industry uses the word *fragrance* for the dry phase by linguistic conventio
 
 ## What am I actually smelling at each stage?
 
-The aromatics released during brewing differ from those of the dry grounds. Wet-phase aromatics are slightly less volatile -- they needed hot water to be released. A coffee's fragrance and aroma can tell different stories about the same bag: the dry grounds might lead with a sharp, bright citrus note, while the wet aroma opens into something softer and more caramel-like once heat does its work.
+The aromatics released during brewing differ from those of the dry grounds. Wet-phase aromatics are slightly less volatile, they needed hot water to be released. A coffee's fragrance and aroma can tell different stories about the same bag: the dry grounds might lead with a sharp, bright citrus note, while the wet aroma opens into something softer and more caramel-like once heat does its work.
 
 During a formal cupping, the cupper lifts the lid of every cup and inhales the fragrance of the dry grounds no more than 15 minutes after grinding. Identified fragrances are noted and intensity is marked on a scale, but no final score is given at this stage. The score comes later, once aroma is evaluated too.
 
-Then hot water is added. A crust forms on the surface -- coffee grounds, water, and carbon dioxide -- and the cups stand for 3-5 minutes. The cupper smells the crust, then breaks it with a spoon to release a second wave of wet aroma from below. A score on a scale of 6 to 10 points is then assigned for the combined Fragrance/Aroma attribute, capturing impressions from both the dry and wet phases.
+Then hot water is added. A crust forms on the surface, coffee grounds, water, and carbon dioxide, and the cups stand for 3-5 minutes. The cupper smells the crust, then breaks it with a spoon to release a second wave of wet aroma from below. A score on a scale of 6 to 10 points is then assigned for the combined Fragrance/Aroma attribute, capturing impressions from both the dry and wet phases.
 
 ## What is retronasal aroma, and why does slurping help?
 
@@ -57,15 +57,15 @@ Then hot water is added. A crust forms on the surface -- coffee grounds, water, 
 
 Smell is the detection of volatile aroma compounds by the olfactory system, and it works two ways: through the nose before drinking (orthonasal olfaction) and through the back of the throat while drinking (retronasal olfaction).
 
-Orthonasal smell is what happens when you lean over a cup and sniff. Retronasal smell is what happens *while you sip* -- volatile compounds travel from the back of your mouth up through the nasal passage to reach the same olfactory receptors, but from a different direction. Retronasal aroma combines with taste and mouthfeel during swallowing. When people say they taste blueberry in a coffee, they are often experiencing volatile compounds traveling retronasally while the tongue contributes structure.
+Orthonasal smell is what happens when you lean over a cup and sniff. Retronasal smell is what happens *while you sip*, volatile compounds travel from the back of your mouth up through the nasal passage to reach the same olfactory receptors, but from a different direction. Retronasal aroma combines with taste and mouthfeel during swallowing. When people say they taste blueberry in a coffee, they are often experiencing volatile compounds traveling retronasally while the tongue contributes structure.
 
 Professional cuppers slurp loudly because slurping sprays the liquid across the palate and volatilizes aromatic compounds, pushing more of them toward the olfactory receptors. It's the most efficient way to do it.
 
-This also explains why coffee tastes muted when you have a cold. Your tongue can still detect bitterness, acidity, and sweetness, but the aromatic detail disappears and the coffee goes flat. Your taste buds are still working -- you've lost the retronasal channel that carries most of the flavor identity.
+This also explains why coffee tastes muted when you have a cold. Your tongue can still detect bitterness, acidity, and sweetness, but the aromatic detail disappears and the coffee goes flat. Your taste buds are still working, you've lost the retronasal channel that carries most of the flavor identity.
 
 ## How do fragrance and aroma change with roast level?
 
-Aroma is greatest in middle roasts and is quickly overtaken by carbonyl smells in darker roasts. Light and medium roasts tend to have a more complex, layered dry fragrance -- floral, fruity, or grain-like depending on origin and process -- while very dark roasts often smell uniformly smoky or bitter even before water is added, because the roasting reactions have consumed many of the more volatile aromatic precursors.
+Aroma is greatest in middle roasts and is quickly overtaken by carbonyl smells in darker roasts. Light and medium roasts tend to have a more complex, layered dry fragrance, floral, fruity, or grain-like depending on origin and process, while very dark roasts often smell uniformly smoky or bitter even before water is added, because the roasting reactions have consumed many of the more volatile aromatic precursors.
 
 Natural and honey-processed coffees typically show a more intensely fruit-forward fragrance compared with washed coffees at the same roast level. That's a direct result of the sugars and pulp compounds that remain on the bean through drying. If you want to explore how processing affects what you smell at both stages, the [washed vs. natural vs. honey process guide](/washed-vs-natural-vs-honey-process) is a good companion read.
 
@@ -73,7 +73,7 @@ Natural and honey-processed coffees typically show a more intensely fruit-forwar
 
 Yes, significantly. Cold-brewed and cold-drip coffee have very little aromatic intensity because cold water fails to extract the full range of available aromas. Hot-brewed methods drive volatile compounds out of the grounds and into the air above your cup in a way cold water cannot.
 
-Coffee's complexity is perceived mainly through the olfactory sense. This is one reason why coffee in a ceramic or glass vessel tastes better than coffee in a paper cup with a lid -- the lid limits your nose's access to the coffee.
+Coffee's complexity is perceived mainly through the olfactory sense. This is one reason why coffee in a ceramic or glass vessel tastes better than coffee in a paper cup with a lid, the lid limits your nose's access to the coffee.
 
 | Brew Variable | Effect on Fragrance (dry) | Effect on Aroma (wet) |
 |---|---|---|
@@ -88,15 +88,15 @@ Coffee's complexity is perceived mainly through the olfactory sense. This is one
 
 *Readers frequently ask:* You don't need a formal cupping setup to start noticing the difference. Here's a simple home protocol:
 
-**Step 1 -- Dry fragrance.** Grind your coffee and let the grounds sit in your cupping bowl or a wide mug for 30 seconds before adding water. Hover your nose close and breathe slowly. Note what you catch: is it bright and citrusy? Chocolatey and nutty? Floral? Earthy? This is pure fragrance, no water involved yet.
+**Step 1. Dry fragrance.** Grind your coffee and let the grounds sit in your cupping bowl or a wide mug for 30 seconds before adding water. Hover your nose close and breathe slowly. Note what you catch: is it bright and citrusy? Chocolatey and nutty? Floral? Earthy? This is pure fragrance, no water involved yet.
 
-**Step 2 -- Wet aroma (crust).** Pour water just off the boil and let the crust form for 4 minutes. Don't stir. Lean in and smell the crust from just above the surface. You'll likely catch a second, different wave of aromatics that weren't present in the dry grounds.
+**Step 2. Wet aroma (crust).** Pour water just off the boil and let the crust form for 4 minutes. Don't stir. Lean in and smell the crust from just above the surface. You'll likely catch a second, different wave of aromatics that weren't present in the dry grounds.
 
-**Step 3 -- Break aroma.** Use a spoon to break the crust and push the grounds to the bottom. As you do, bring your nose right over the cup. Many cuppers consider this break moment the single most revealing aromatic snapshot of a coffee.
+**Step 3. Break aroma.** Use a spoon to break the crust and push the grounds to the bottom. As you do, bring your nose right over the cup. Many cuppers consider this break moment the single most revealing aromatic snapshot of a coffee.
 
-**Step 4 -- Retronasal.** When you finally sip (or slurp), pay attention to what lingers after you swallow. That's retronasal aroma, and it's where tasting notes like "jasmine finish" or "dark cherry aftertaste" live.
+**Step 4. Retronasal.** When you finally sip (or slurp), pay attention to what lingers after you swallow. That's retronasal aroma, and it's where tasting notes like "jasmine finish" or "dark cherry aftertaste" live.
 
-Keep your nose as close to the coffee as possible without touching it, and work fairly quickly -- your perception will become less sensitive over time as the concentration of volatile substances drops and your sense of smell adapts. This is why professional cuppers move fast through their samples.
+Keep your nose as close to the coffee as possible without touching it, and work fairly quickly, your perception will become less sensitive over time as the concentration of volatile substances drops and your sense of smell adapts. This is why professional cuppers move fast through their samples.
 
 If you're logging tasting notes on your beans in [Percolate](https://www.percolateapp.com), you can log an overall star rating, a note, how you served it and the brew method for each cup, capturing your impressions of the coffee across your entries.
 
@@ -104,14 +104,14 @@ If you're logging tasting notes on your beans in [Percolate](https://www.percola
 
 The cupping process is a sensorial analysis of fragrance (dry smell), aroma (wet smell), and taste, including flavor, acidity, body, cleanliness, and balance. The SCA combines fragrance and aroma into a single attribute score because both are expressions of the same underlying aromatic quality: the coffee's volatile compound profile. A coffee that smells extraordinary dry and then flat wet is less impressive than one that delivers at both stages. The combined score reflects that.
 
-The intensity of the scent at each stage -- dry fragrance and wet aroma at the break -- is noted along corresponding vertical scales on the form. Intensity is a descriptive attribute rather than a quality measure, so it doesn't get scored directly; it informs the overall impression. The actual numeric score accounts for quality, not just potency.
+The intensity of the scent at each stage, dry fragrance and wet aroma at the break, is noted along corresponding vertical scales on the form. Intensity is a descriptive attribute rather than a quality measure, so it doesn't get scored directly; it informs the overall impression. The actual numeric score accounts for quality, not just potency.
 
 ---
 
 ## FAQs
 
 **What is coffee fragrance?**
-Coffee fragrance is the scent of dry, freshly ground coffee before water is added. The word "fragrance" is borrowed from perfumery -- it applies to things you smell but don't consume. In the SCA cupping protocol, the dry fragrance phase happens immediately after grinding and before any liquid is introduced.
+Coffee fragrance is the scent of dry, freshly ground coffee before water is added. The word "fragrance" is borrowed from perfumery, it applies to things you smell but don't consume. In the SCA cupping protocol, the dry fragrance phase happens immediately after grinding and before any liquid is introduced.
 
 **What is coffee aroma?**
 Coffee aroma is the smell released once hot water contacts the grounds. It includes what you sniff from above the cup (orthonasal) and what travels through the back of your throat while you sip (retronasal). Aroma is typically more intense and complex than dry fragrance because hot water releases additional volatile compounds.
@@ -126,4 +126,4 @@ It's deliberate technique: slurping sprays coffee across the palate and volatili
 Yes. Cold-brewed coffee has very little aromatic intensity because cold water fails to extract the full range of available aroma compounds. Hot water is what releases the volatile molecules that define a coffee's aromatic character.
 
 **Why does coffee taste flat when you have a stuffy nose?**
-Most of what we experience as coffee's flavor identity -- fruit notes, florals, chocolate -- is retronasal aroma, not taste-bud perception. Congestion blocks aroma molecules from reaching the olfactory receptors through the back of the throat. Your tongue can still detect bitterness, acidity, and sweetness, but the aromatic detail is gone, and the coffee goes generic.
+Most of what we experience as coffee's flavor identity, fruit notes, florals, chocolate, is retronasal aroma, not taste-bud perception. Congestion blocks aroma molecules from reaching the olfactory receptors through the back of the throat. Your tongue can still detect bitterness, acidity, and sweetness, but the aromatic detail is gone, and the coffee goes generic.

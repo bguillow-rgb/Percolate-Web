@@ -9,7 +9,7 @@ relatedQueries:
   - "how to measure espresso yield"
   - "ristretto vs lungo ratio"
   - "how to dial in espresso ratio"
-quickAnswer: "Espresso brew ratio is the weight of dry coffee in your portafilter (dose) divided by the weight of liquid espresso in the cup (yield). A 1:2 ratio -- 18 g of coffee producing 36 g of espresso -- is the specialty standard. Changing the ratio directly changes concentration, extraction, and flavor balance."
+quickAnswer: "Espresso brew ratio is the weight of dry coffee in your portafilter (dose) divided by the weight of liquid espresso in the cup (yield). A 1:2 ratio, 18 g of coffee producing 36 g of espresso, is the specialty standard. Changing the ratio directly changes concentration, extraction, and flavor balance."
 publishedAt: "2026-07-25"
 author: "Percolate"
 relatedSlugs:

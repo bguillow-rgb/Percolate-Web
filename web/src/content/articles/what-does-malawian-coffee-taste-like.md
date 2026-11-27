@@ -31,7 +31,7 @@ faqs:
 published: true
 ---
 
-Malawi rarely comes up when specialty drinkers talk about African origins. Ethiopia, Kenya, Rwanda -- those names dominate. But for the past decade, a landlocked country in southeastern Africa has been producing beans that surprise experienced tasters.
+Malawi rarely comes up when specialty drinkers talk about African origins. Ethiopia, Kenya, Rwanda, those names dominate. But for the past decade, a landlocked country in southeastern Africa has been producing beans that surprise experienced tasters.
 
 Malawi produces some of Africa's most delicate, tea-like specialty coffee, and almost nobody knows about it.
 
@@ -41,7 +41,7 @@ Malawi produces some of Africa's most delicate, tea-like specialty coffee, and a
 
 Malawi's specialty coffee is bright and citrusy, with floral and tea-like qualities that set it apart from other African origins. The core profile that repeats across reputable lots is jasmine or rose florals, lemon and orange citrus, red berry, stone fruit (apricot, peach), a smooth medium body, and a clean finish.
 
-What sets Malawi apart from its louder East African neighbors is restraint. It won't punch you in the face like a Kenyan AA or overwhelm you with fruit like a natural Ethiopian. It builds slowly -- a gentle brightness up front, a floral mid-palate, and a finish that stays clean rather than turning astringent or sour.
+What sets Malawi apart from its louder East African neighbors is restraint. It won't punch you in the face like a Kenyan AA or overwhelm you with fruit like a natural Ethiopian. It builds slowly, a gentle brightness up front, a floral mid-palate, and a finish that stays clean rather than turning astringent or sour.
 
 The tea-like quality comes partly from how Mzuzu beans are processed: washed and slowly matured at altitude, which produces a softer, creamier body than you might expect. That altitude maturation is part of why the body feels silky rather than watery, despite the lightness of the flavor.
 
@@ -49,7 +49,7 @@ The tea-like quality comes partly from how Mzuzu beans are processed: washed and
 
 ## Where does Malawi coffee actually grow?
 
-*A question we hear often:* Malawi is tiny -- does it even have distinct growing regions worth knowing?
+*A question we hear often:* Malawi is tiny, does it even have distinct growing regions worth knowing?
 
 It does. Almost all Malawian coffee grows in the northern highlands, particularly the Mzuzu region (1,200-1,700m) between Lake Malawi and the Nyika Plateau, and the Misuku Hills (1,700-2,300m) near the Tanzanian border. Lake Malawi's massive thermal mass moderates temperatures and generates the moisture that sustains lush growing conditions across the region.
 
@@ -81,7 +81,7 @@ One milestone that put Malawi on the specialty map: in 2017, the Mzuzu Coffee Co
 
 The majority of Malawi's coffee is Arabica, with Catimor, Geisha, SL28, and Bourbon all present. The Nyika variety is a local Catimor selection adapted to Malawi's specific growing conditions, and it accounts for much of the cooperative-grade production. Geisha grown in the north is worth tracking down: using the washed process, northern Malawi Geisha produces taste notes reminiscent of caramel, hibiscus, and roses.
 
-The SL28 variety -- the same Kenyan cultivar known for its blackcurrant brightness -- shows up in select Misuku Hills lots and pushes the cup in a more fruit-forward direction. Across all varieties, Malawi's coffee tends toward delicate jasmine, citrus, and berry notes, with a balanced sweetness and acidity and a clean finish.
+The SL28 variety, the same Kenyan cultivar known for its blackcurrant brightness, shows up in select Misuku Hills lots and pushes the cup in a more fruit-forward direction. Across all varieties, Malawi's coffee tends toward delicate jasmine, citrus, and berry notes, with a balanced sweetness and acidity and a clean finish.
 
 ---
 
@@ -99,7 +99,7 @@ Not exactly. Here's how they sit relative to each other:
 | **Malawi** | **Medium-bright** | **Light-medium** | **Citrus, floral, stone fruit, tea** | **Delicate, clean, elegant** |
 | Tanzania | Medium | Medium-full | Citrus, wild berry, chocolate | Approachable, versatile |
 
-Malawi sits in similar territory to Rwanda -- both are quieter than Kenya, both more structured than a typical Ethiopian natural -- but Malawi leans further toward the tea-like end of the spectrum. Rwanda's profile is more delicate and floral than Kenya's intense blackcurrant character, and Malawi takes that delicacy one step further.
+Malawi sits in similar territory to Rwanda, both are quieter than Kenya, both more structured than a typical Ethiopian natural, but Malawi leans further toward the tea-like end of the spectrum. Rwanda's profile is more delicate and floral than Kenya's intense blackcurrant character, and Malawi takes that delicacy one step further.
 
 Malawi also works well for specialty coffee newcomers who find Kenyan coffee too much. You get genuine origin complexity without the tartness that makes some East African coffees polarizing. If you use Percolate to log your cups, comparing a Mzuzu washed against a Kenyan AA side by side is one of the more educational home cuppings you can do.
 
@@ -109,25 +109,25 @@ Malawi also works well for specialty coffee newcomers who find Kenyan coffee too
 
 *A question we hear often:* does it need any special treatment, or can I just pull it through whatever I normally use?
 
-Malawi's tea-like delicacy rewards methods that let clarity come through. Paper-filtered pour-over methods preserve the clean finish and keep the floral aromatics forward -- the same principle that applies to similarly gentle coffees like Rwandan washed lots.
+Malawi's tea-like delicacy rewards methods that let clarity come through. Paper-filtered pour-over methods preserve the clean finish and keep the floral aromatics forward, the same principle that applies to similarly gentle coffees like Rwandan washed lots.
 
 Specifically:
 
 - **Chemex:** The thick paper filter is a good match for Malawian coffee's tea-like character.
 - **V60 / Kalita Wave:** Both work well; the V60 produces a slightly brighter cup, the Kalita a more rounded one.
-- **Batch drip:** Underrated for Malawi -- the longer contact time at lower turbulence suits the gentler body.
+- **Batch drip:** Underrated for Malawi, the longer contact time at lower turbulence suits the gentler body.
 - **AeroPress:** Works, though the pressure changes the texture; go with a coarser grind and longer steep than usual.
 - **Espresso:** Possible on select lots, but the subtler notes can disappear under pressure. If you go this route, pull at a slightly longer ratio (1:2.5+) to preserve the florals.
 
-Roast level matters as much as brew method. A light roast carries hints of fruit and berries, with a sweet, mildly acidic, and clean flavor. Medium roasts add gentle chocolate and caramel without burying the origin. Dark roasts are a waste of a quality Malawi lot -- they trade the jasmine and citrus for generic bitterness.
+Roast level matters as much as brew method. A light roast carries hints of fruit and berries, with a sweet, mildly acidic, and clean flavor. Medium roasts add gentle chocolate and caramel without burying the origin. Dark roasts are a waste of a quality Malawi lot, they trade the jasmine and citrus for generic bitterness.
 
 ---
 
 ## Is Malawi coffee hard to find?
 
-Malawi is one of Africa's smallest coffee producers. It ranks 41st in global coffee production, putting out around 10,000 bags (60kg each) in the 2023 marketing year. That's a small output -- compared to Ethiopia's millions of bags -- which means availability is limited and seasonal.
+Malawi is one of Africa's smallest coffee producers. It ranks 41st in global coffee production, putting out around 10,000 bags (60kg each) in the 2023 marketing year. That's a small output, compared to Ethiopia's millions of bags, which means availability is limited and seasonal.
 
-Your best bet is specialty importers and smaller roasters who focus on traceable African origins. Cafe Imports and Atlas Coffee occasionally carry Malawian lots. Subscription roasters that rotate single-origins are also a reliable channel -- if Malawi appears in a lineup, it's worth ordering multiple bags, because the window is often short. Adding bags to Percolate's shelf helps you notice when a roaster you follow drops a Malawi lot and catch it before it sells through.
+Your best bet is specialty importers and smaller roasters who focus on traceable African origins. Cafe Imports and Atlas Coffee occasionally carry Malawian lots. Subscription roasters that rotate single-origins are also a reliable channel, if Malawi appears in a lineup, it's worth ordering multiple bags, because the window is often short. Adding bags to Percolate's shelf helps you notice when a roaster you follow drops a Malawi lot and catch it before it sells through.
 
 ---
 
@@ -137,13 +137,13 @@ Your best bet is specialty importers and smaller roasters who focus on traceable
 Malawi coffee is typically bright and tea-like, with floral aromatics (jasmine, rose), citrus and red berry notes, a clean sweetness, and a smooth medium body. The best specialty lots from the Mzuzu and Misuku Hills regions show lemon, apricot, and a long clean finish with no astringency.
 
 **How does Malawi coffee compare to Kenyan coffee?**
-Kenyan coffee is more aggressive -- bold blackcurrant acidity, heavy body, and a wine-like intensity. Malawi is smoother and more delicate, with a tea-like character and gentler fruit. Both are distinctly East African, but they occupy very different ends of the intensity spectrum.
+Kenyan coffee is more aggressive, bold blackcurrant acidity, heavy body, and a wine-like intensity. Malawi is smoother and more delicate, with a tea-like character and gentler fruit. Both are distinctly East African, but they occupy very different ends of the intensity spectrum.
 
 **What is Mzuzu coffee?**
-Mzuzu coffee refers to beans from the Mzuzu Coffee Planters Cooperative Union (MZCPCU) in northern Malawi -- around 3,000 smallholder farmers growing Geisha, Nyika, and Catimor varieties at 1,100-2,000m. It is Malawi's best-known specialty export and is Fairtrade certified.
+Mzuzu coffee refers to beans from the Mzuzu Coffee Planters Cooperative Union (MZCPCU) in northern Malawi, around 3,000 smallholder farmers growing Geisha, Nyika, and Catimor varieties at 1,100-2,000m. It is Malawi's best-known specialty export and is Fairtrade certified.
 
 **What roast level is best for Malawi coffee?**
-Light to medium-light is ideal. A light roast preserves the floral notes, citrus brightness, and tea-like body that define Malawi's specialty profile. Medium roasts add gentle sweetness and a hint of chocolate. Dark roasts mask the delicacy entirely -- avoid them with quality Malawi lots.
+Light to medium-light is ideal. A light roast preserves the floral notes, citrus brightness, and tea-like body that define Malawi's specialty profile. Medium roasts add gentle sweetness and a hint of chocolate. Dark roasts mask the delicacy entirely, avoid them with quality Malawi lots.
 
 **What brew method works best for Malawi coffee?**
-Pour-over methods like the V60, Chemex, or Kalita Wave are the best match -- their paper filters remove oils and highlight Malawi's clean, tea-like brightness. Chemex in particular suits the delicate floral notes. Drip brewers also work well. Espresso is possible but can overwhelm the subtler character.
+Pour-over methods like the V60, Chemex, or Kalita Wave are the best match, their paper filters remove oils and highlight Malawi's clean, tea-like brightness. Chemex in particular suits the delicate floral notes. Drip brewers also work well. Espresso is possible but can overwhelm the subtler character.

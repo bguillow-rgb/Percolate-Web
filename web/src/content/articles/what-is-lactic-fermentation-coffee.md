@@ -98,10 +98,10 @@ A rough guide:
 
 | If you enjoy... | Try a lactic lot? |
 |---|---|
-| Washed Ethiopian or Kenyan | Yes -- it adds creamy texture without losing fruit clarity |
-| Natural Brazil or Ethiopia | Yes -- it's cleaner and more controlled |
-| Carbonic maceration or co-fermented | Yes -- but expect less drama, more precision |
-| Classic dark roast | Probably not yet -- lactic character requires a lighter roast to shine |
+| Washed Ethiopian or Kenyan | Yes, it adds creamy texture without losing fruit clarity |
+| Natural Brazil or Ethiopia | Yes, it's cleaner and more controlled |
+| Carbonic maceration or co-fermented | Yes, but expect less drama, more precision |
+| Classic dark roast | Probably not yet, lactic character requires a lighter roast to shine |
 
 Specialty coffee consumption hit a record 48% of adults in the past day as of 2026, and within that expanding crowd, experimental processing like lactic fermentation is showing up as a first point of differentiation, not a connoisseur's last mile. It's worth trying at least one well-sourced lactic lot before forming a verdict.
 

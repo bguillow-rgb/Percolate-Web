@@ -19,11 +19,11 @@ relatedSlugs:
   - "can-you-freeze-coffee-beans"
 faqs:
   - q: "Is percolator coffee stronger than drip coffee?"
-    a: "Percolator coffee tastes bolder and more intense than drip because repeated cycling pulls more oils and soluble compounds into the cup. Caffeine levels, however, are similar -- both methods average roughly 150 mg per 12-oz cup -- so the strength is primarily a flavor and body difference, not a caffeine difference."
+    a: "Percolator coffee tastes bolder and more intense than drip because repeated cycling pulls more oils and soluble compounds into the cup. Caffeine levels, however, are similar, both methods average roughly 150 mg per 12-oz cup, so the strength is primarily a flavor and body difference, not a caffeine difference."
   - q: "How long should I percolate coffee?"
     a: "Pull the percolator off heat (or unplug it) after 5-7 minutes of active perking. Brewing past 7-8 minutes keeps cycling already-extracted liquid through the grounds, pushing the cup toward harsh bitterness rather than more strength."
   - q: "What grind size is best for a percolator?"
-    a: "Use a medium-coarse grind -- roughly the texture of coarse sea salt. Fine grounds pass through the basket's perforations, cloud the cup, and speed up over-extraction. Very coarse grounds under-extract and produce a thin, weak brew."
+    a: "Use a medium-coarse grind, roughly the texture of coarse sea salt. Fine grounds pass through the basket's perforations, cloud the cup, and speed up over-extraction. Very coarse grounds under-extract and produce a thin, weak brew."
   - q: "Does a percolator need a paper filter?"
     a: "Most stovetop and electric percolators use a metal mesh basket and no paper filter, which is why the cup retains coffee oils and has a heavier body than paper-filtered drip. Some users add a paper filter inside the basket to reduce sediment and oils, trading body for clarity."
   - q: "Can I use a percolator for specialty coffee?"
@@ -45,10 +45,10 @@ Drip coffee was milder, less bitter, and didn't require timing, which is why rou
 
 *Readers frequently ask:* The anatomy of a percolator is simpler than it looks. At its core, it is a kettle with a clever internal loop:
 
-1. **Lower chamber (water reservoir)** -- where you add cold water before brewing.
-2. **Vertical tube** -- a hollow metal stem that runs from the bottom of the pot up through the grounds basket; heat forces water up this tube.
-3. **Perforated grounds basket** -- a metal cup with small holes that sits atop the tube and holds your coffee.
-4. **Lid** -- often with a small glass dome so you can watch the coffee "perk" and monitor color and intensity.
+1. **Lower chamber (water reservoir)**, where you add cold water before brewing.
+2. **Vertical tube**, a hollow metal stem that runs from the bottom of the pot up through the grounds basket; heat forces water up this tube.
+3. **Perforated grounds basket**, a metal cup with small holes that sits atop the tube and holds your coffee.
+4. **Lid**, often with a small glass dome so you can watch the coffee "perk" and monitor color and intensity.
 
 As the pot heats, liquid in the tube rises, sprays or drips over the basket, and returns to the bottom, again and again. That recirculation is why percolators over-extract if left on too long.
 
@@ -60,7 +60,7 @@ The flavor gap between a percolator and a drip brewer is real and significant.
 
 Percolators skip paper filters, so coffee oils and aromatics stay in the brew. That produces a richer, fuller mouthfeel compared to drip coffee, where paper filters strip those elements out.
 
-Percolator coffee has a bold flavor with a slightly bitter edge from the repeated brewing cycle. That intensity appeals to drinkers who like dark-roasted, chocolatey, or smoky profiles -- beans where body and punch matter more than bright, delicate top notes.
+Percolator coffee has a bold flavor with a slightly bitter edge from the repeated brewing cycle. That intensity appeals to drinkers who like dark-roasted, chocolatey, or smoky profiles, beans where body and punch matter more than bright, delicate top notes.
 
 For specialty drinkers chasing floral or citrusy light roasts, the trade-off is real: percolator temperatures and recirculation tend to flatten those high-pitched flavors. If tracing the origin notes on a Yirgacheffe or a washed Kenyan is part of your ritual, a pour-over or drip setup will serve you better. If you want a bold, no-nonsense cup from a medium-dark Colombian or a Sumatran, the percolator can shine.
 
@@ -99,7 +99,7 @@ A practical starting ratio: use about 1 tablespoon of medium-coarse grounds per 
 
 *This one comes up a lot:* The health question is legitimate and worth taking seriously.
 
-A percolator uses no paper filter, which puts it in the same category as the French press and old-fashioned boiled coffee -- what researchers call *unfiltered*. Coffee beans contain a pair of oily compounds called diterpenes, namely cafestol and kahweol. These compounds have been linked in research to modest increases in LDL cholesterol when consumed in large quantities over time.
+A percolator uses no paper filter, which puts it in the same category as the French press and old-fashioned boiled coffee, what researchers call *unfiltered*. Coffee beans contain a pair of oily compounds called diterpenes, namely cafestol and kahweol. These compounds have been linked in research to modest increases in LDL cholesterol when consumed in large quantities over time.
 
 Paper-filtered drip coffee contains far less cafestol and kahweol than percolator coffee. If you're drinking one or two cups a day and your cholesterol levels are already healthy, most evidence suggests the effect is small. If you're drinking five or six cups daily or managing elevated LDL, it's worth switching to paper-filtered brewing or slipping a paper filter inside the percolator basket, which reduces oil content while sacrificing some body.
 
@@ -112,7 +112,7 @@ A percolator is a good fit if you:
 - Prefer **bold, dark-roasted, full-bodied** coffee over bright, nuanced cups.
 - **Camp, RV, or cook over a campfire** and want a rugged, electricity-free brewer.
 - Brew **large batches** (many percolators hold 8-12 cups) for a household or group.
-- Want **simplicity** -- no paper filters to stock, no expensive parts to replace.
+- Want **simplicity**, no paper filters to stock, no expensive parts to replace.
 
 A stovetop percolator fits best if you like bold, full-bodied coffee, don't mind a few minutes at the stove, and want a brewer that works without electricity, on a campfire, or in an RV.
 
@@ -125,7 +125,7 @@ If you use Percolate to track your coffee shelf and log tasting notes, it's wort
 ## Frequently asked questions
 
 **Is percolator coffee stronger than drip coffee?**
-Percolator coffee tastes bolder and more intense than drip because repeated cycling pulls more oils and soluble compounds into the cup. Caffeine levels, however, are similar -- both methods average roughly 150 mg per 12-oz cup -- so the strength is primarily a flavor and body difference, not a caffeine difference.
+Percolator coffee tastes bolder and more intense than drip because repeated cycling pulls more oils and soluble compounds into the cup. Caffeine levels, however, are similar, both methods average roughly 150 mg per 12-oz cup, so the strength is primarily a flavor and body difference, not a caffeine difference.
 
 **How long should I percolate coffee?**
 Pull the percolator off heat (or unplug it) after 5-7 minutes of active perking. Brewing past 7-8 minutes keeps cycling already-extracted liquid through the grounds, pushing the cup toward harsh bitterness rather than more strength.

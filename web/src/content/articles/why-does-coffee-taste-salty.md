@@ -34,7 +34,7 @@ published: true
 
 A cup that tastes like the ocean is a strange way to start a morning. The answer is almost always hiding in your extraction, your water, or your beans.
 
-## "My coffee tastes salty -- how is that even possible?"
+## "My coffee tastes salty, how is that even possible?"
 
 *A question we hear often:* most people assume saltiness can only come from, well, salt. But the flavour your tongue labels "salty" is a perception of mineral ions and unbalanced organic acids, and coffee brewing produces both when something goes wrong.
 
@@ -70,7 +70,7 @@ High mineral content in hard water can produce a salty or metallic taste. Soft w
 
 ---
 
-## What about stale or old beans -- can they cause saltiness?
+## What about stale or old beans, can they cause saltiness?
 
 *Readers frequently ask* whether the beans themselves could be responsible.
 
@@ -98,7 +98,7 @@ Most salty cups can be diagnosed and fixed in one brew session by working throug
 
 ---
 
-## Wait -- should I intentionally add salt to my coffee?
+## Wait, should I intentionally add salt to my coffee?
 
 *A question we hear often:* adding a tiny, deliberate amount of salt to coffee is not the same as a cup that *accidentally* tastes salty, and the science behind it is solid.
 

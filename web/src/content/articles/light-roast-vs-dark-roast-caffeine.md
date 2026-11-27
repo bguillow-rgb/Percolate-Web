@@ -33,7 +33,7 @@ published: true
 
 Grabbing a dark roast for maximum caffeine is a reasonable instinct. Dark roast looks bold, smells intense, and tastes powerful. It doesn't translate to more caffeine, though.
 
-## "I always grab dark roast when I need the caffeine kick -- is that actually doing anything?"
+## "I always grab dark roast when I need the caffeine kick, is that actually doing anything?"
 
 *A question we hear often:* Roast level has very little impact on caffeine content. Whether you brew light, medium, or dark, the caffeine per bean stays largely the same.
 
@@ -68,7 +68,7 @@ Light roast has slightly more caffeine by volume, but by weight the difference i
 | Feature | Light Roast | Dark Roast |
 |---|---|---|
 | Roast end temperature | ~385-405°F (196-207°C) | ~435-465°F (224-240°C) |
-| Bean density | High -- hard, compact | Low -- expanded, porous, often oily |
+| Bean density | High, hard, compact | Low, expanded, porous, often oily |
 | Caffeine per 100 g (approx.) | ~1.2-1.4% | ~1.1-1.3% |
 | Caffeine per scoop (volume) | Slightly more | Slightly less |
 | Caffeine per gram (weight) | Essentially equal | Essentially equal |
@@ -95,7 +95,7 @@ Peer-reviewed food science research puts a typical brewed 8-oz cup at roughly 80
 
 ---
 
-## "Does roast level affect anything else worth caring about -- flavor, antioxidants, acidity?"
+## "Does roast level affect anything else worth caring about, flavor, antioxidants, acidity?"
 
 *A question we hear often:* Yes, and this is where the light-vs-dark choice actually matters.
 
@@ -109,7 +109,7 @@ Percolate's [coffee roast levels guide](/coffee-roast-levels-explained) breaks d
 
 ---
 
-## "My coffee says 'medium roast' -- is it between light and dark on caffeine too?"
+## "My coffee says 'medium roast', is it between light and dark on caffeine too?"
 
 Medium roast coffee has a slightly higher caffeine content (1.17%) compared to light roast (1.13%) and dark roast (1.08%). The longer roasting time causes slight variations, but the difference is minimal. Medium roast also has a lower acrylamide content than light roast while maintaining a balanced flavor and aroma.
 
@@ -122,7 +122,7 @@ Medium roast is the middle ground on *flavor*: less acidic and bright than light
 ## Frequently asked questions
 
 **Does light roast really have more caffeine than dark roast?**
-By weight, no -- the difference is negligible. By volume (tablespoon scoops), light roast comes out slightly ahead because denser light-roast beans weigh more per scoop, delivering marginally more caffeine. If you brew by weight on a scale, roast level barely changes your caffeine intake.
+By weight, no, the difference is negligible. By volume (tablespoon scoops), light roast comes out slightly ahead because denser light-roast beans weigh more per scoop, delivering marginally more caffeine. If you brew by weight on a scale, roast level barely changes your caffeine intake.
 
 **Does roasting burn off caffeine?**
 Barely. Caffeine is a thermally stable compound. Significant caffeine degradation would require roasting temperatures above 600°F (315°C), but commercial roasters typically stay under 470°F (243°C). Trace amounts are lost, but roast level is not a meaningful way to control caffeine.
@@ -134,4 +134,4 @@ Flavor intensity and caffeine content are separate things. Dark roast's bold, bi
 Cold brew and French press both use long steeping times that pull out more caffeine. Espresso has the highest caffeine concentration per ounce but is typically consumed in a smaller volume, so total caffeine per serving is comparable to a standard drip cup.
 
 **Does coffee species affect caffeine more than roast level?**
-Yes. Robusta beans contain roughly 2.7% caffeine by weight compared to about 1.5% for Arabica -- nearly double. Switching from Arabica to Robusta changes your caffeine intake far more than switching between any two roast levels of the same bean.
+Yes. Robusta beans contain roughly 2.7% caffeine by weight compared to about 1.5% for Arabica, nearly double. Switching from Arabica to Robusta changes your caffeine intake far more than switching between any two roast levels of the same bean.

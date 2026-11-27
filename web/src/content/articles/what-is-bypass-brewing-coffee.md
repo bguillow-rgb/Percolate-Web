@@ -41,7 +41,7 @@ Bypass brewing is when water is added to coffee after it has been extracted, byp
 
 Adding bypass water to a concentrate is like adding a splash of water to whisky. It opens the cup and makes intense flavors less harsh. The concentrated extract carries all the complexity; the bypass water brings it to a drinkable strength.
 
-Bypass can be either intentional or accidental. Some bypass is unintentional -- this happens when you make a mistake with your pouring technique, or there is a design flaw with the brewer you're using. Most pour-over and auto-drip coffee making involves some bypass, because some brewing water finds its way into the carafe without much contact with the grounds, flowing down the sides between paper filter and filter holder. Intentional bypass is the controlled version, where you plan the split from the start.
+Bypass can be either intentional or accidental. Some bypass is unintentional, this happens when you make a mistake with your pouring technique, or there is a design flaw with the brewer you're using. Most pour-over and auto-drip coffee making involves some bypass, because some brewing water finds its way into the carafe without much contact with the grounds, flowing down the sides between paper filter and filter holder. Intentional bypass is the controlled version, where you plan the split from the start.
 
 ## How is bypass different from just adding water to weak coffee?
 
@@ -49,7 +49,7 @@ Bypass can be either intentional or accidental. Some bypass is unintentional -- 
 
 Strength measures the total dissolved solids in your coffee; extraction is what you actually pull from the coffee during brewing. Bypass brewing controls the strength of your brew by manipulating the extraction of your grounds.
 
-When you brew normally and then add water, you started with a recipe calibrated for a certain volume, so you may have over-extracted or under-extracted along the way. Bypass lets you set the extraction parameters -- grind, dose, contact water -- at their optimal point, then adjust strength independently afterward. When you brew concentrated and dilute afterward, the extraction percentage stays the same but the total dissolved solids in the cup decrease. You get all the flavor complexity of a high-extraction brew at a comfortable drinking strength.
+When you brew normally and then add water, you started with a recipe calibrated for a certain volume, so you may have over-extracted or under-extracted along the way. Bypass lets you set the extraction parameters, grind, dose, contact water, at their optimal point, then adjust strength independently afterward. When you brew concentrated and dilute afterward, the extraction percentage stays the same but the total dissolved solids in the cup decrease. You get all the flavor complexity of a high-extraction brew at a comfortable drinking strength.
 
 Bypass dilution lowers TDS while extraction yield stays mostly unchanged, because you are diluting after extraction, not during it. You are not re-brewing, under-brewing, or washing flavor out. You are separating two things that most recipes bundle together: the act of extracting and the act of sizing your final cup.
 
@@ -71,7 +71,7 @@ Both. Here are the main practical scenarios:
 
 ## What ratios should I start with?
 
-*Readers frequently ask:* give me a number -- how much bypass water should I actually add?
+*Readers frequently ask:* give me a number, how much bypass water should I actually add?
 
 There is no universal answer, but most practitioners work in the 20-40% bypass zone. A 30% bypass is a common starting point. For a two-litre brew, that means 1.4 litres goes through the coffee and 600 ml is heated and added after.
 
@@ -91,11 +91,11 @@ A simple rule from experienced baristas: for every gram of coffee used, add two 
 
 ## Do I need to change my grind size?
 
-Yes -- and this is the step most people miss. Because you are pushing less water through the same amount of coffee, your grounds need to compensate. The finer the grind, the less water and less contact time you need. Since you are using less water in bypass brewing, you want to grind finer.
+Yes, and this is the step most people miss. Because you are pushing less water through the same amount of coffee, your grounds need to compensate. The finer the grind, the less water and less contact time you need. Since you are using less water in bypass brewing, you want to grind finer.
 
 How much finer depends on your target concentration and brewer type. Finer grinds extract more quickly and completely, allowing for weaker ratios while maintaining strength. Coarser grinds require stronger ratios or longer brewing times to achieve proper extraction.
 
-A practical starting point: drop one notch finer on your grinder than your normal setting for the same brewer. Taste the concentrate before adding bypass water -- it should taste intensely flavored but not harsh or dry. If it's bitter before you dilute, go one step coarser. If it tastes sour or sharp, go finer or add a bit less bypass water.
+A practical starting point: drop one notch finer on your grinder than your normal setting for the same brewer. Taste the concentrate before adding bypass water, it should taste intensely flavored but not harsh or dry. If it's bitter before you dilute, go one step coarser. If it tastes sour or sharp, go finer or add a bit less bypass water.
 
 ## Which brewers work best for bypass?
 
@@ -103,9 +103,9 @@ A practical starting point: drop one notch finer on your grinder than your norma
 
 Almost certainly yes. In the opinion of many experienced baristas, the AeroPress is the best brewer for the bypass method, largely thanks to its simplicity and fewer uncontrollable variables. With any well-prepared coffee, adding a little extra water can be helpful regardless of brew method. Manual pour-over brewers like the Hario V60 and Chemex are more susceptible to unintentional bypass, which is worth keeping in mind.
 
-The V60's open cone design means some water always slips past the grounds unintentionally -- a good amount of bypass happens during the brew naturally. That's not a problem, but dialing in intentional bypass on a V60 requires controlling your pour pattern carefully so your designed bypass split stays consistent.
+The V60's open cone design means some water always slips past the grounds unintentionally, a good amount of bypass happens during the brew naturally. That's not a problem, but dialing in intentional bypass on a V60 requires controlling your pour pattern carefully so your designed bypass split stays consistent.
 
-A new category of brewers takes a different approach. No-bypass brewers force all the brew water to pass through all the coffee, without any side dilution -- devices like the Tricolate and NextLevel Pulsar are purpose-built for this. This approach is useful for those who want to push extraction yields and can provide better consistency from fewer grounds. These brewers suit advanced home brewers who want to push extraction yields and then add a calculated bypass afterward.
+A new category of brewers takes a different approach. No-bypass brewers force all the brew water to pass through all the coffee, without any side dilution, devices like the Tricolate and NextLevel Pulsar are purpose-built for this. This approach is useful for those who want to push extraction yields and can provide better consistency from fewer grounds. These brewers suit advanced home brewers who want to push extraction yields and then add a calculated bypass afterward.
 
 ## How do I actually taste and adjust bypass water?
 
@@ -121,7 +121,7 @@ This tasting-in-stages approach is useful when you're working with a new bag. If
 
 This is a genuine tradeoff to acknowledge. Grinding coarsely and bypassing can produce highly scored coffee, but those coffees cannot be diluted as much, meaning you get roughly half the volume from the same amount of grounds. Given the cost of quality specialty beans, that matters.
 
-The bypass sweet spot for most home brewers is a 20-30% bypass that gets you a larger or better cup without wasting dose. Full bypass concentrate at a 1:9 or 1:10 ratio, then diluted to 1:16 or beyond, is more of a competition or special-occasion technique. For daily use, a moderate bypass -- say 120-150 g on a 500 g total recipe -- gives you the control benefits without burning through your bag prematurely.
+The bypass sweet spot for most home brewers is a 20-30% bypass that gets you a larger or better cup without wasting dose. Full bypass concentrate at a 1:9 or 1:10 ratio, then diluted to 1:16 or beyond, is more of a competition or special-occasion technique. For daily use, a moderate bypass, say 120-150 g on a 500 g total recipe, gives you the control benefits without burning through your bag prematurely.
 
 Cold brew consumption has jumped 50% since 2020, and with more home brewers exploring iced coffee year-round, bypass brewing is the fastest, most flavor-accurate way to make a chilled cup without a 12-hour cold brew steep. It connects your hot brew setup to your cold coffee habit.
 
@@ -130,16 +130,16 @@ Cold brew consumption has jumped 50% since 2020, and with more home brewers expl
 ## FAQs
 
 **Does bypass brewing dilute the flavor of my coffee?**
-Not if done correctly. Because you brew a more concentrated extract first, adding bypass water brings the cup to your target strength without stripping out flavor. Think of it like adding a splash of water to whisky -- it opens the cup rather than flattening it.
+Not if done correctly. Because you brew a more concentrated extract first, adding bypass water brings the cup to your target strength without stripping out flavor. Think of it like adding a splash of water to whisky, it opens the cup rather than flattening it.
 
 **What is the ideal bypass water percentage?**
-Most home brewers start with 20-40% bypass water relative to the total recipe weight. A common starting point is 30% -- for a 500 g recipe, brew with 350 g and add 150 g after. Taste and adjust from there.
+Most home brewers start with 20-40% bypass water relative to the total recipe weight. A common starting point is 30%, for a 500 g recipe, brew with 350 g and add 150 g after. Taste and adjust from there.
 
 **Do I need to adjust my grind size for bypass brewing?**
 Yes. Because bypass uses less water through the grounds, you should grind slightly finer than normal to maintain extraction efficiency with the reduced contact water. Start one step finer and taste.
 
 **Can I use bypass brewing to make iced coffee?**
-Absolutely -- it's one of the best uses. Brew hot with 60% of your water weight, then pour directly over ice. The ice becomes the bypass water and chills the brew instantly, preserving aromatics that slow cold brew can lose.
+Absolutely, it's one of the best uses. Brew hot with 60% of your water weight, then pour directly over ice. The ice becomes the bypass water and chills the brew instantly, preserving aromatics that slow cold brew can lose.
 
 **Is bypass brewing the same as making an Americano?**
 Conceptually, yes. An Americano is espresso (a high-concentration, low-bypass brew) diluted with hot water, which is the classic bypass formula. Bypass brewing applies that same principle to pour-over, AeroPress, and batch brewers.

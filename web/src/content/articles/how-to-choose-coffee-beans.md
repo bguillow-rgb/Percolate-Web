@@ -66,7 +66,7 @@ If a bag specifies a region or farm rather than just a country, that's a sign of
 
 For a deeper look at what each major growing country tends to deliver, see the [single-origin coffee flavor by country](/single-origin-coffee-flavor-by-country) guide.
 
-## What's the difference between washed, natural, and honey process -- and does it matter when I'm buying?
+## What's the difference between washed, natural, and honey process, and does it matter when I'm buying?
 
 *Readers frequently ask:* Yes, processing method meaningfully changes what ends up in your cup. It's a useful third filter after roast and origin.
 

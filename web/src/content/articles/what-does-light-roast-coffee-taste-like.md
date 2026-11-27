@@ -37,9 +37,9 @@ Light roast is specialty coffee's most misunderstood category. People expect fai
 
 ---
 
-## "I keep hearing light roast is fruity -- what does that actually mean?"
+## "I keep hearing light roast is fruity, what does that actually mean?"
 
-*A question we hear often:* Light roast has the highest concentration of origin-driven flavor compounds of any roast level. The flavor profile is shaped almost entirely by the bean's origin, variety, and processing method, because the roast has not overlaid the coffee's natural character with heavy roast flavors. When a roaster stops the roast early -- before the bean's sugars caramelize too far -- the volatile organic acids, esters, and aromatic aldehydes that developed during the green bean's growth survive into your cup.
+*A question we hear often:* Light roast has the highest concentration of origin-driven flavor compounds of any roast level. The flavor profile is shaped almost entirely by the bean's origin, variety, and processing method, because the roast has not overlaid the coffee's natural character with heavy roast flavors. When a roaster stops the roast early, before the bean's sugars caramelize too far, the volatile organic acids, esters, and aromatic aldehydes that developed during the green bean's growth survive into your cup.
 
 Expect fruit, florals, and sweetness: citrus like lemon and lime, berries like blueberry and raspberry, fresh fruit like peach and pear. Those aren't invented tasting notes. They're aromatic compounds that map to known fruit and flower molecules detectable by the nose and palate. The body is lighter and more tea-like, with a crisp, clean finish.
 
@@ -70,15 +70,15 @@ If you're building a coffee shelf and want to explore how dramatically a single 
 
 *Readers frequently ask:* Light roast is the least bitter roast level in specialty coffee. Bitterness in coffee comes primarily from two sources: chlorogenic acid degradation products and roast-generated compounds (quinines and melanoidins) that form at higher drum temperatures. Light roast terminates before those compounds fully develop.
 
-What some drinkers perceive as bitterness is usually high brightness -- a lively acidity that reads as sharp or puckering if the coffee is under-extracted or brewed with water that's too cool. Light roast is more acidic than medium roast, and that acidity can catch people off guard. If your light roast tastes uncomfortably sharp, the fix is usually water temperature (aim for 96-99°C for dense light-roasted beans) or a slightly finer grind and longer contact time.
+What some drinkers perceive as bitterness is usually high brightness, a lively acidity that reads as sharp or puckering if the coffee is under-extracted or brewed with water that's too cool. Light roast is more acidic than medium roast, and that acidity can catch people off guard. If your light roast tastes uncomfortably sharp, the fix is usually water temperature (aim for 96-99°C for dense light-roasted beans) or a slightly finer grind and longer contact time.
 
 ---
 
 ## "Does light roast taste 'weak'? I want real flavor but my partner thinks light means less."
 
-"Weak" is a concentration issue, not a roast issue. If you define "strong" as bold or intense, then yes, light roast tastes less strong than dark roast -- but that's a different axis from "weak." Bold and complex are not the same thing.
+"Weak" is a concentration issue, not a roast issue. If you define "strong" as bold or intense, then yes, light roast tastes less strong than dark roast, but that's a different axis from "weak." Bold and complex are not the same thing.
 
-A well-brewed light roast at a standard 1:15 ratio delivers a fully saturated, complex cup. It's complex in a fruit-and-floral direction rather than a smoky-chocolate direction. The intensity is there; the character points differently. Think of a crisp Riesling and a bold Shiraz -- equally strong wines expressing entirely different things. Light roast works the same way.
+A well-brewed light roast at a standard 1:15 ratio delivers a fully saturated, complex cup. It's complex in a fruit-and-floral direction rather than a smoky-chocolate direction. The intensity is there; the character points differently. Think of a crisp Riesling and a bold Shiraz, equally strong wines expressing entirely different things. Light roast works the same way.
 
 One practical note for home brewers: light roasts are denser and need slightly more heat and contact time to reach target extraction yields (18-22%). Under-extracting a light roast is the most common reason it tastes thin or sour rather than bright and sweet.
 
@@ -86,11 +86,11 @@ One practical note for home brewers: light roasts are denser and need slightly m
 
 ## "How does processing method change what my light roast tastes like?"
 
-*This one comes up a lot:* The processing method -- how the coffee cherry was handled after harvest -- layers a second flavor dimension on top of origin. At lighter roast levels, that layering shows clearly in the cup because the roast doesn't mask it.
+*This one comes up a lot:* The processing method, how the coffee cherry was handled after harvest, layers a second flavor dimension on top of origin. At lighter roast levels, that layering shows clearly in the cup because the roast doesn't mask it.
 
 - **Washed / wet-process light roast:** Clean and transparent. The acidity reads clearly, often citric or malic. Floral and fruit notes are precise and well-defined. This is the reference style for most Ethiopian and Kenyan specialty lots.
 - **Natural / dry-process light roast:** Adds jammy, wine-like sweetness and a fuller body. A natural Ethiopian light roast can taste intensely of blueberry compote or strawberry jam on top of its inherent floral character.
-- **Honey-process light roast:** Lands between the two -- cleaner than natural but with more sweetness and body than washed. Common in Costa Rican and Central American light roasts.
+- **Honey-process light roast:** Lands between the two, cleaner than natural but with more sweetness and body than washed. Common in Costa Rican and Central American light roasts.
 
 According to specialty coffee trade data, natural-process coffees have grown significantly in market share over the past five years as drinkers discover how dramatically processing amplifies fruit character at lighter roast levels.
 
@@ -102,22 +102,22 @@ According to specialty coffee trade data, natural-process coffees have grown sig
 
 | Brew Method | Light Roast Performance | Key Adjustment |
 |---|---|---|
-| V60 / Chemex / Kalita | Excellent -- clarity and brightness | Brew hotter (96-99°C), slightly longer |
-| AeroPress | Very good -- clean with slightly more body | Longer steep time vs. dark roast |
-| French Press | Decent -- fuller body, less clarity | Use coarser grind; expect some texture |
+| V60 / Chemex / Kalita | Excellent, clarity and brightness | Brew hotter (96-99°C), slightly longer |
+| AeroPress | Very good, clean with slightly more body | Longer steep time vs. dark roast |
+| French Press | Decent, fuller body, less clarity | Use coarser grind; expect some texture |
 | Batch brew / auto drip | Good with a hot, quality machine | Confirm brew temp at or above 95°C |
 | Cold brew | Unusual but worthwhile | Longer steep (20-24 hrs) to compensate |
-| Espresso | Challenging -- needs careful dial-in | Longer ratios (1:2.5-1:3), slower grind |
+| Espresso | Challenging, needs careful dial-in | Longer ratios (1:2.5-1:3), slower grind |
 
 One important brewing note: a dark roast at six weeks old still tastes recognizably like itself. A light roast at six weeks often tastes flat and muted. Light roasts are more sensitive to staling because their aromatic compounds are more volatile. Buy in smaller quantities, check the roast date, and aim to brew within two to four weeks of roast.
 
 ---
 
-## "Light roast vs dark roast flavor -- what's actually the core difference?"
+## "Light roast vs dark roast flavor, what's actually the core difference?"
 
 Light roast tastes like the origin; dark roast tastes like the roaster.
 
-Light roasts highlight the unique qualities of the coffee's origin -- fruit notes, floral notes, the natural sweetness of the bean itself. Dark roast pushes beans through extended Maillard reactions and caramelization that generate new flavor compounds (chocolate, caramel, smoke, spice) that have little to do with where the bean was grown. The longer the roast, the more those roast-generated notes replace the original fruitiness and acidity. Neither is better. They're different products with different strengths.
+Light roasts highlight the unique qualities of the coffee's origin, fruit notes, floral notes, the natural sweetness of the bean itself. Dark roast pushes beans through extended Maillard reactions and caramelization that generate new flavor compounds (chocolate, caramel, smoke, spice) that have little to do with where the bean was grown. The longer the roast, the more those roast-generated notes replace the original fruitiness and acidity. Neither is better. They're different products with different strengths.
 
 If you're new to specialty coffee and switching from a dark roast background, light roast can feel like a different beverage the first time you encounter it. Giving yourself a few cups to recalibrate, and noting what you taste rather than what you expect, is how you build a real coffee palate over time.
 
@@ -126,19 +126,19 @@ If you're new to specialty coffee and switching from a dark roast background, li
 ## Frequently asked questions
 
 **Is light roast coffee bitter?**
-Light roast is the least bitter roast level. Bitterness compounds form at higher roasting temperatures that light roast never reaches. What people sometimes read as bitterness is high brightness -- lively acidity -- which can be softened with slightly hotter water and a longer extraction.
+Light roast is the least bitter roast level. Bitterness compounds form at higher roasting temperatures that light roast never reaches. What people sometimes read as bitterness is high brightness, lively acidity, which can be softened with slightly hotter water and a longer extraction.
 
 **Does light roast coffee taste weak?**
-No. "Weak" means under-strength (too dilute), not "light roast." Brewed at a proper ratio and temperature, light roast delivers full, complex flavor -- it's just fruit-and-floral complexity rather than bold chocolate or smoke.
+No. "Weak" means under-strength (too dilute), not "light roast." Brewed at a proper ratio and temperature, light roast delivers full, complex flavor, it's just fruit-and-floral complexity rather than bold chocolate or smoke.
 
 **Why does light roast coffee taste fruity or floral?**
-Fruit and floral notes come from volatile aromatic compounds in the green bean -- organic acids, esters, and aldehydes -- that survive at lower roast temperatures. Dark roasting breaks most of them down, replacing them with roast-driven flavors like caramel and smoke.
+Fruit and floral notes come from volatile aromatic compounds in the green bean, organic acids, esters, and aldehydes, that survive at lower roast temperatures. Dark roasting breaks most of them down, replacing them with roast-driven flavors like caramel and smoke.
 
 **What is the best brew method for light roast coffee?**
 Pour-over methods like the V60 and Chemex are widely favored for light roast because they produce a clean, transparent cup that lets delicate fruit and floral notes come through clearly. Brewing hotter (96-99°C) also helps since light roasts are denser and extract more slowly.
 
 **Does light roast have more caffeine than dark roast?**
-Very slightly, by weight -- but the difference is minimal in a typical home brew. Caffeine is heat-stable and survives roasting well. For a deeper look at this, see our guide on [light roast vs. dark roast caffeine](/light-roast-vs-dark-roast-caffeine).
+Very slightly, by weight, but the difference is minimal in a typical home brew. Caffeine is heat-stable and survives roasting well. For a deeper look at this, see our guide on [light roast vs. dark roast caffeine](/light-roast-vs-dark-roast-caffeine).
 
 **How does processing method affect light roast flavor?**
 Significantly. A washed light roast tastes cleaner and more acidic; a natural-process light roast adds jammy fruit and wine-like sweetness on top of the origin's base character. Honey-process light roasts land between the two, with added body and sweetness.

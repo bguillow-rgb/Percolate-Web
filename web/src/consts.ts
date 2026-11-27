@@ -10,7 +10,7 @@ export const SITE = {
   legalEntity: 'Timberline Ventures LLC',
   tagline: 'Know What You\u2019re Brewing',
   description:
-    'Percolate is an iOS app for specialty coffee drinkers. Build your coffee shelf, log structured cupping notes on every bag, scan a label to identify any coffee, take a flavor quiz for roast and origin matches, and get a personal taste profile from the beans you brew.',
+    'Percolate is an iPhone app for keeping track of specialty coffee. Keep a shelf of the bags you own, rate every cup, scan a bag\'s label to pull up the coffee, and get a pick that fits how you drink. Free on iPhone.',
   url: 'https://www.percolateapp.com',
   locale: 'en-US',
   supportEmail: 'support@percolateapp.com',

@@ -35,7 +35,7 @@ Pink Bourbon shows up on bags from top specialty roasters, in barista competitio
 
 ---
 
-## "I keep seeing 'Pink Bourbon' on bags -- what even is it?"
+## "I keep seeing 'Pink Bourbon' on bags, what even is it?"
 
 *A question we hear often:*
 
@@ -49,7 +49,7 @@ What makes it more than a novelty is the cup. Pink Bourbon shows up repeatedly i
 
 ---
 
-## "Wait -- is it actually related to Bourbon?"
+## "Wait, is it actually related to Bourbon?"
 
 For years, the working assumption in specialty coffee was that Pink Bourbon was either a natural mutation of Bourbon or a hybrid of Red and Yellow Bourbon. The pink cherry color seemed to support that, and Colombian producers had been cataloguing it under that name since at least the 1980s. Producer Rodrigo of Aromas del Sur stated that his team discovered Pink Bourbon in 2013, believing it first appeared in the San Adolfo area of Acevedo, Huila, in the 1980s and originated from southern Huila.
 
@@ -67,7 +67,7 @@ One important caveat: that does not prove every tree sold under the name is gene
 
 Sweet, floral, and citrusy, with notes of honey, white flowers, and tropical fruit. The longer version depends on processing method and roast level.
 
-Floral aromas -- jasmine, hibiscus, and rose petals most commonly -- are a hallmark of washed Pink Bourbon and are reminiscent of high-end Ethiopian coffees. Tropical fruit notes like mango, passionfruit, lychee, and papaya bring a juicy sweetness. The body is usually silky and medium-light, with a finish that lingers with honeyed sweetness rather than bitterness or astringency.
+Floral aromas, jasmine, hibiscus, and rose petals most commonly, are a hallmark of washed Pink Bourbon and are reminiscent of high-end Ethiopian coffees. Tropical fruit notes like mango, passionfruit, lychee, and papaya bring a juicy sweetness. The body is usually silky and medium-light, with a finish that lingers with honeyed sweetness rather than bitterness or astringency.
 
 If you've tasted a high-quality Ethiopian Yirgacheffe or a washed Gesha, you'll recognize the flavor family: bright, layered, and intensely aromatic. Pink Bourbon is Colombian-grown, which tends to give it a rounder body and slightly more approachable acidity than some Ethiopian lots.
 
@@ -91,7 +91,7 @@ Pink Bourbon placed multiple lots among the top-ranked coffees at Cup of Excelle
 
 ---
 
-## "How is Pink Bourbon grown -- and why is it so hard to find?"
+## "How is Pink Bourbon grown, and why is it so hard to find?"
 
 *Readers frequently ask:*
 

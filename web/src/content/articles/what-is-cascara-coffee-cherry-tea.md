@@ -35,11 +35,11 @@ Cascara comes from the same plant as espresso and tastes nothing like it. If you
 
 ---
 
-## So what actually *is* cascara -- is it coffee or tea?
+## So what actually *is* cascara, is it coffee or tea?
 
 *A question we hear often:* Is cascara a kind of coffee, or a kind of tea?
 
-It's neither. Cascara is an infusion made from the dried outer skin and pulp of the coffee cherry -- the fruit that surrounds the coffee bean. It's not a true tea (no *Camellia sinensis* involved), but a fruit tisane brewed from what most coffee producers once discarded.
+It's neither. Cascara is an infusion made from the dried outer skin and pulp of the coffee cherry, the fruit that surrounds the coffee bean. It's not a true tea (no *Camellia sinensis* involved), but a fruit tisane brewed from what most coffee producers once discarded.
 
 The word *cascara* is Spanish for husk or peel, which describes exactly what you are steeping.
 
@@ -63,9 +63,9 @@ There are two distinct types of cascara depending on how the coffee was processe
 
 ## How much caffeine does cascara have?
 
-Cascara comes from the coffee plant, so it does contain caffeine -- but not much. Square Mile Coffee Roasters sent cascara to a lab in Germany to test its caffeine content. Even at the strongest, longest brew, cascara came in at 111.4 mg/L, compared to roughly 400-800 mg/L in brewed coffee.
+Cascara comes from the coffee plant, so it does contain caffeine, but not much. Square Mile Coffee Roasters sent cascara to a lab in Germany to test its caffeine content. Even at the strongest, longest brew, cascara came in at 111.4 mg/L, compared to roughly 400-800 mg/L in brewed coffee.
 
-In a standard 250 ml cup that works out to around 25-30 mg of caffeine -- about what you'd get from a green tea, and less than a black tea. Anyone monitoring caffeine intake should count cascara as part of their daily total. It's mild compared to even a half-strength cup of coffee.
+In a standard 250 ml cup that works out to around 25-30 mg of caffeine, about what you'd get from a green tea, and less than a black tea. Anyone monitoring caffeine intake should count cascara as part of their daily total. It's mild compared to even a half-strength cup of coffee.
 
 ---
 
@@ -93,13 +93,13 @@ A 12-24 hour cold steep produces a cleaner, sweeter beverage. Skip the milk: the
 
 Cascara uses the roughly 50% of the coffee cherry that would otherwise be waste. Dry processing yields roughly 1 kg of husk per kg of coffee bean, making cascara a direct farm by-product worth buying.
 
-Coffee cherry is also sold as ready-to-drink beverages, syrups, and concentrated extracts, reflecting growing commercial use of coffee fruit by-products across food and beverage. When you buy cascara from a specialty roaster who sources it traceably, you give that producer a second revenue stream from the same harvest. Named estate, named variety -- good cascara is traceable for the same reason good coffee is.
+Coffee cherry is also sold as ready-to-drink beverages, syrups, and concentrated extracts, reflecting growing commercial use of coffee fruit by-products across food and beverage. When you buy cascara from a specialty roaster who sources it traceably, you give that producer a second revenue stream from the same harvest. Named estate, named variety, good cascara is traceable for the same reason good coffee is.
 
 The median bag of specialty coffee costs $20 in 2026, and well-sourced cascara typically falls below that price point.
 
 ---
 
-## How is cascara different from regular coffee -- a quick comparison?
+## How is cascara different from regular coffee, a quick comparison?
 
 | | Cascara | Roasted coffee |
 |---|---|---|
@@ -116,7 +116,7 @@ The two beverages share a plant and not much else. If you enjoy hibiscus tea, dr
 
 ## Where does cascara fit in a home coffee practice?
 
-If you're already logging bags and tracking tasting notes -- say, using an app like [Percolate](https://percolate.coffee) to build your coffee shelf -- cascara is a natural curiosity to add alongside your roasted beans. It won't replace your V60 morning ritual, but it offers a different sensory angle on the same agricultural product. Brewing it right before or after a roasted coffee from the same origin makes for an illuminating comparison.
+If you're already logging bags and tracking tasting notes, say, using an app like [Percolate](https://percolate.coffee) to build your coffee shelf, cascara is a natural curiosity to add alongside your roasted beans. It won't replace your V60 morning ritual, but it offers a different sensory angle on the same agricultural product. Brewing it right before or after a roasted coffee from the same origin makes for an illuminating comparison.
 
 Cascara tastes closer to the raw coffee cherry than roasted coffee does, because the bean undergoes a long transformation before it reaches your cup, while cascara is much closer to coffee as it exists in nature.
 
@@ -125,7 +125,7 @@ Cascara tastes closer to the raw coffee cherry than roasted coffee does, because
 ## 5 FAQs about cascara
 
 **Is cascara the same as coffee?**
-No. Coffee is brewed from the roasted seed inside the coffee cherry. Cascara is brewed from the dried outer skin and pulp of that same fruit -- it has no roasted character and tastes nothing like coffee.
+No. Coffee is brewed from the roasted seed inside the coffee cherry. Cascara is brewed from the dried outer skin and pulp of that same fruit, it has no roasted character and tastes nothing like coffee.
 
 **How much caffeine is in cascara?**
 Laboratory analysis measured about 111 mg of caffeine per liter at full strength, compared with 400-800 mg per liter for brewed coffee. That puts cascara at roughly a quarter of the caffeine in a cup of coffee, in the same range as a green tea.

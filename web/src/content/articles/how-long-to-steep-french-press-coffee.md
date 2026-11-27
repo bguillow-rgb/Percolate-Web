@@ -9,7 +9,7 @@ relatedQueries:
   - "french press coffee brewing time"
   - "french press over extraction time"
   - "best steep time for french press"
-quickAnswer: "Steep French press coffee for 4 minutes as your baseline. Light roasts can go 4-5 minutes; dark roasts work better at 3-3.5 minutes. The right time also depends on grind size and water temperature -- finer grinds and hotter water extract faster, so you'd shorten the steep, not lengthen it."
+quickAnswer: "Steep French press coffee for 4 minutes as your baseline. Light roasts can go 4-5 minutes; dark roasts work better at 3-3.5 minutes. The right time also depends on grind size and water temperature, finer grinds and hotter water extract faster, so you'd shorten the steep, not lengthen it."
 publishedAt: "2026-11-01"
 author: "Percolate"
 relatedSlugs:
@@ -23,11 +23,11 @@ faqs:
   - q: "What happens if I steep French press coffee too long?"
     a: "Steeping beyond 5-6 minutes leads to over-extraction: the cup turns harsh, bitter, and astringent as undesirable compounds are pulled from the grounds. Always pour immediately after plunging."
   - q: "Can I steep French press coffee for 10 minutes?"
-    a: "It's not recommended. At 10 minutes, even a coarse grind will over-extract, producing a thick, bitter cup. If you want a longer, gentler brew, try cold brew instead -- that uses a 12-24 hour steep at room temperature or in the fridge."
+    a: "It's not recommended. At 10 minutes, even a coarse grind will over-extract, producing a thick, bitter cup. If you want a longer, gentler brew, try cold brew instead, that uses a 12-24 hour steep at room temperature or in the fridge."
   - q: "Does grind size change how long I should steep?"
     a: "Yes. Coarser grinds need the full 4-minute window because the surface area exposed to water is smaller. If you accidentally grind finer than intended, reduce steep time by 30-60 seconds to avoid over-extraction."
   - q: "Should I stir my French press while it steeps?"
-    a: "Stir only at the very beginning -- right after the initial pour -- to make sure all grounds are saturated. Stirring mid-steep or just before plunging agitates fines and increases sediment in your cup."
+    a: "Stir only at the very beginning, right after the initial pour, to make sure all grounds are saturated. Stirring mid-steep or just before plunging agitates fines and increases sediment in your cup."
 published: true
 ---
 
@@ -64,7 +64,7 @@ French press targets a coarse, even grind in the 750-1000 µm range, roughly the
 | Scenario | Recommended steep time | Expected result |
 |---|---|---|
 | Light roast, coarse grind | 4.5-5 min | Brighter, more complex, higher acidity |
-| Medium roast, coarse grind | 4 min | Balanced, sweet, full-bodied -- the classic |
+| Medium roast, coarse grind | 4 min | Balanced, sweet, full-bodied, the classic |
 | Dark roast, coarse grind | 3-3.5 min | Smooth, low-acid, chocolatey |
 | Any roast, medium-coarse grind | 3-3.5 min | Reduce time to compensate for finer surface area |
 | Any roast, very coarse grind | 4.5-5 min | Extend time to compensate for lower surface area |

@@ -90,7 +90,7 @@ The Chemex uses thick bonded paper filters, about 20-30% thicker than V60 filter
 
 One exception worth knowing: the ORIGAMI dripper (a newer competitor gaining traction in 2026) accepts both V60 cone filters and Kalita Wave flat-bottom filters. Use V60 filters for a faster, brighter brew, or Kalita filters for something more forgiving.
 
-## What about batch size -- does that affect which one I should buy?
+## What about batch size, does that affect which one I should buy?
 
 This is one of the most practical parts of the decision. If you brew solo most mornings, the V60 and Kalita Wave are natural fits, both optimized for single-serve doses in the 15-20g coffee range. The Chemex comes into its own when you're brewing for guests. It brews 3-4 cups at once and looks good on the table while doing it. The 6-cup and 8-cup Chemex models are designed for batch brewing, not single cups.
 

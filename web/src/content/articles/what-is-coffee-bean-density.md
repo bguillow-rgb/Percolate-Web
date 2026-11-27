@@ -35,7 +35,7 @@ Coffee bag labels are getting more detailed every year: origin, variety, process
 
 ## "What does coffee bean density actually mean?"
 
-*A question we hear often:* density is the ratio of a bean's mass to its volume -- how much physical material is packed into the space the bean occupies. In coffee terms, that means the weight of a bean proportional to its size. A bean with a tightly knit cellular structure weighs more for its size than a porous, airy bean of the same dimensions. Think of a ping pong ball versus a golf ball. Both take up similar space, but the denser one packs far more material into it, and with coffee, that material includes the compounds you're trying to extract.
+*A question we hear often:* density is the ratio of a bean's mass to its volume, how much physical material is packed into the space the bean occupies. In coffee terms, that means the weight of a bean proportional to its size. A bean with a tightly knit cellular structure weighs more for its size than a porous, airy bean of the same dimensions. Think of a ping pong ball versus a golf ball. Both take up similar space, but the denser one packs far more material into it, and with coffee, that material includes the compounds you're trying to extract.
 
 Green coffee bean densities typically range between 1.17 and 1.27 g/cm3. Roasted beans are roughly half as dense, ranging between approximately 0.56 and 0.63 g/cm3. Roasting drives off moisture and CO2 while physically expanding the bean's cell walls, so that drop makes sense.
 
@@ -109,11 +109,11 @@ Not directly. Most retail packaging won't list bean density, but you can make re
 
 Clues to look for on the bag:
 
-- **Altitude** -- anything above 1,500 m MASL is a strong density indicator. Our [guide to coffee growing altitude](/coffee-growing-altitude-flavor-guide) covers this in detail.
-- **SHB / HB designations** -- common on Central American bags and signal high-altitude sourcing.
-- **Kenya AA / Kenya AB** -- East African screen-size grades that correlate with density.
-- **Roast level** -- lighter roasts retain more of the bean's original density; darker roasts are more brittle and porous.
-- **Cupping score** -- the most reliable single indicator of quality in the cup is the SCA cupping score. A coffee scoring 86 points as a Grade 2 Ethiopian will almost certainly taste better than a Grade 1 scoring 80. Physical density and cup quality are correlated, but they are not the same thing.
+- **Altitude**, anything above 1,500 m MASL is a strong density indicator. Our [guide to coffee growing altitude](/coffee-growing-altitude-flavor-guide) covers this in detail.
+- **SHB / HB designations**, common on Central American bags and signal high-altitude sourcing.
+- **Kenya AA / Kenya AB**. East African screen-size grades that correlate with density.
+- **Roast level**, lighter roasts retain more of the bean's original density; darker roasts are more brittle and porous.
+- **Cupping score**, the most reliable single indicator of quality in the cup is the SCA cupping score. A coffee scoring 86 points as a Grade 2 Ethiopian will almost certainly taste better than a Grade 1 scoring 80. Physical density and cup quality are correlated, but they are not the same thing.
 
 ---
 

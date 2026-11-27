@@ -33,7 +33,7 @@ published: true
 
 Start with hot water, never tamp, and pull the pot off the heat before the sputtering starts. Get those three things right and a cheap stovetop pot will produce a smooth, dense, intensely aromatic cup every time.
 
-## Wait -- what exactly does a moka pot do?
+## Wait, what exactly does a moka pot do?
 
 *A question we hear often:*
 
@@ -49,7 +49,7 @@ If you want to compare the moka pot against another concentrated brewer before d
 
 Grind medium-fine: a little coarser than espresso, finer than drip. Coffee that is too fine clogs the filter and makes the pot hiss and sputter.
 
-For the ratio, the pot largely sets it for you. Fill water to just below the safety valve, fill the basket level with coffee, and the pot's geometry fixes the ratio. As a real-world reference, one UK roaster uses 18-20 g of coffee with 200 g of water in a four-cup pot, roughly a 1:10 ratio -- stronger than pour-over but correct for the style.
+For the ratio, the pot largely sets it for you. Fill water to just below the safety valve, fill the basket level with coffee, and the pot's geometry fixes the ratio. As a real-world reference, one UK roaster uses 18-20 g of coffee with 200 g of water in a four-cup pot, roughly a 1:10 ratio, stronger than pour-over but correct for the style.
 
 Weigh the coffee once for your pot so you know the right amount. After that, you can fill the basket level each time without weighing.
 
@@ -98,7 +98,7 @@ Leaving the pot on the stove after the characteristic gurgle is a common beginne
 
 ## Does it matter what coffee beans I use in a moka pot?
 
-Yes. Because moka pot coffee is concentrated, any defects in the beans -- staleness, robusta-heavy blends, over-roasting -- are amplified in the cup.
+Yes. Because moka pot coffee is concentrated, any defects in the beans, staleness, robusta-heavy blends, over-roasting, are amplified in the cup.
 
 Aim for a fresh medium to medium-dark roast. Very light roasts can taste grassy or sour because the brew style lacks the temperature precision or turbulence to fully develop their more delicate acids. Very dark roasts already carry heavy char and roast bitterness before the heat of the pot gets involved, and that bitterness compounds quickly.
 
@@ -122,7 +122,7 @@ Specialty coffee hit a record 48% of adults consuming it in a recent day, and ma
 | Body | Dense, full | Syrupy, emulsified |
 | Cost | $20-$60 | $200-$2,000+ |
 
-Moka pot coffee works well as a base for milk drinks like a stovetop latte or macchiato, but it will not replicate the texture of a true pulled shot. It is strong and concentrated, so it fills in for espresso in most milk drinks -- just do not expect the same crema or viscosity you would get from a 9-bar machine.
+Moka pot coffee works well as a base for milk drinks like a stovetop latte or macchiato, but it will not replicate the texture of a true pulled shot. It is strong and concentrated, so it fills in for espresso in most milk drinks, just do not expect the same crema or viscosity you would get from a 9-bar machine.
 
 ---
 
@@ -140,10 +140,10 @@ Rinse all three parts with warm water immediately after brewing. No soap, no dis
 No. Tamping raises internal pressure beyond what the safety valve is designed for and forces over-extraction. Fill the basket level and leave it loose.
 
 **Should I use hot or cold water in a moka pot?**
-Start with just-boiled water. Cold water extends the heat-up time, which scorches the grounds before brewing even begins -- a common cause of bitter, metallic-tasting cups.
+Start with just-boiled water. Cold water extends the heat-up time, which scorches the grounds before brewing even begins, a common cause of bitter, metallic-tasting cups.
 
 **What grind size is right for a moka pot?**
-Medium-fine -- coarser than espresso but finer than pour-over drip. Espresso-fine grounds clog the basket and can build up too much pressure.
+Medium-fine, coarser than espresso but finer than pour-over drip. Espresso-fine grounds clog the basket and can build up too much pressure.
 
 **Is moka pot coffee the same as espresso?**
 No. A moka pot brews at roughly 1-2 bars of pressure. True espresso requires 9 bars. Moka coffee is strong and concentrated but has a different texture and flavor profile than espresso.

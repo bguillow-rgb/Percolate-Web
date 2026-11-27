@@ -21,13 +21,13 @@ faqs:
   - q: "How do I know if a coffee subscription will match my taste?"
     a: "Look for subscriptions that ask about roast level preference, flavor descriptors (fruity vs. chocolatey), and brew method before shipping. Services that send a taste quiz or let you preview tasting notes before each delivery give you far more control than generic 'roaster's choice' plans."
   - q: "How fresh should the coffee be when it arrives from a subscription?"
-    a: "Ideally, beans should arrive within 3-14 days of the roast date. Coffee roasted within that window still holds peak volatile aromatics and blooms actively. Always check whether the roaster prints a roast date on the bag -- if they don't, that's a red flag."
-  - q: "Single-origin subscription or blend subscription -- which is better for learning?"
-    a: "Single-origin subscriptions teach you far more about flavor. Each bag isolates variables -- country, processing, variety -- so you can clearly connect what's in the cup to where it came from. Blends are great for consistency but obscure origin character."
+    a: "Ideally, beans should arrive within 3-14 days of the roast date. Coffee roasted within that window still holds peak volatile aromatics and blooms actively. Always check whether the roaster prints a roast date on the bag, if they don't, that's a red flag."
+  - q: "Single-origin subscription or blend subscription, which is better for learning?"
+    a: "Single-origin subscriptions teach you far more about flavor. Each bag isolates variables, country, processing, variety, so you can clearly connect what's in the cup to where it came from. Blends are great for consistency but obscure origin character."
   - q: "How much coffee should a subscription send at once?"
-    a: "A 250g (8.8 oz) bag lasts the average home brewer about 10-14 days at 15g per brew. For freshness, one bag every two weeks is often smarter than two bags monthly -- you're less likely to stale-out the second bag before opening it."
+    a: "A 250g (8.8 oz) bag lasts the average home brewer about 10-14 days at 15g per brew. For freshness, one bag every two weeks is often smarter than two bags monthly, you're less likely to stale-out the second bag before opening it."
   - q: "Can I use a coffee app to get more out of a subscription?"
-    a: "Yes. Logging each subscription bag in an app like Percolate lets you build a personal taste profile over time, so you can spot patterns -- for example, that you consistently prefer washed Ethiopian coffees over naturals, or light roasts from high-altitude farms. That data makes your next subscription choice much sharper."
+    a: "Yes. Logging each subscription bag in an app like Percolate lets you build a personal taste profile over time, so you can spot patterns, for example, that you consistently prefer washed Ethiopian coffees over naturals, or light roasts from high-altitude farms. That data makes your next subscription choice much sharper."
 published: true
 ---
 
@@ -95,7 +95,7 @@ Delivery frequency is the other freshness lever. A 250g bag used at 15g per brew
 
 Single-roaster subscriptions build depth. You learn one team's sourcing philosophy, their preferred processing styles, and what their house character feels like. Roasters like Onyx release between 70 and 100 single-origin offerings per year, meaning subscribers can expect something new every month without leaving that roaster.
 
-Multi-roaster subscriptions build breadth. Services like Bean Box deliver freshly roasted specialty coffee from dozens of independent local roasters across the country, giving subscribers access to hundreds of curated coffees. If you're calibrating your taste -- figuring out whether you prefer a Kenyan AA to a Colombian Gesha, or a natural Ethiopian to a washed Guatemalan -- variety is the better teacher. Once your preferences sharpen, a single roaster whose sourcing aligns with your taste becomes more efficient.
+Multi-roaster subscriptions build breadth. Services like Bean Box deliver freshly roasted specialty coffee from dozens of independent local roasters across the country, giving subscribers access to hundreds of curated coffees. If you're calibrating your taste, figuring out whether you prefer a Kenyan AA to a Colombian Gesha, or a natural Ethiopian to a washed Guatemalan, variety is the better teacher. Once your preferences sharpen, a single roaster whose sourcing aligns with your taste becomes more efficient.
 
 ---
 
@@ -111,7 +111,7 @@ Worth looking for as a bonus: access to small or limited lots that don't appear 
 
 When you're rotating through two or three new bags a month, it becomes hard to remember which Burundian natural you loved six weeks ago, or why a particular Colombian lot tasted flat with your usual brew parameters.
 
-Logging each bag in [Percolate](https://www.percolateapp.com) lets you record your cupping impressions, how you served it, and the brew method in a structured format. Over time, your logged shelf becomes a map of your own taste. You'll see patterns -- maybe that you consistently rate washed East Africans higher than naturals, or that you prefer farms above 1,800m MASL -- that make every future subscription decision sharper. More specialty coffee drinkers want flavor language they can use. A personal log gives you exactly that.
+Logging each bag in [Percolate](https://www.percolateapp.com) lets you record your cupping impressions, how you served it, and the brew method in a structured format. Over time, your logged shelf becomes a map of your own taste. You'll see patterns, maybe that you consistently rate washed East Africans higher than naturals, or that you prefer farms above 1,800m MASL, that make every future subscription decision sharper. More specialty coffee drinkers want flavor language they can use. A personal log gives you exactly that.
 
 ---
 
@@ -121,13 +121,13 @@ Logging each bag in [Percolate](https://www.percolateapp.com) lets you record yo
 Look for subscriptions that ask about roast level preference, flavor descriptors (fruity vs. chocolatey), and brew method before shipping. Services that send a taste quiz or let you preview tasting notes before each delivery give you far more control than generic "roaster's choice" plans.
 
 **How fresh should the coffee be when it arrives from a subscription?**
-Ideally, beans should arrive within 3-14 days of the roast date. Coffee roasted within that window still holds peak volatile aromatics and blooms actively. Always check whether the roaster prints a roast date on the bag -- if they don't, that's a red flag.
+Ideally, beans should arrive within 3-14 days of the roast date. Coffee roasted within that window still holds peak volatile aromatics and blooms actively. Always check whether the roaster prints a roast date on the bag, if they don't, that's a red flag.
 
-**Single-origin subscription or blend subscription -- which is better for learning?**
-Single-origin subscriptions teach you far more about flavor. Each bag isolates variables -- country, processing, variety -- so you can clearly connect what's in the cup to where it came from. Blends are great for consistency but obscure origin character.
+**Single-origin subscription or blend subscription, which is better for learning?**
+Single-origin subscriptions teach you far more about flavor. Each bag isolates variables, country, processing, variety, so you can clearly connect what's in the cup to where it came from. Blends are great for consistency but obscure origin character.
 
 **How much coffee should a subscription send at once?**
-A 250g (8.8 oz) bag lasts the average home brewer about 10-14 days at 15g per brew. For freshness, one bag every two weeks is often smarter than two bags monthly -- you're less likely to stale-out the second bag before opening it.
+A 250g (8.8 oz) bag lasts the average home brewer about 10-14 days at 15g per brew. For freshness, one bag every two weeks is often smarter than two bags monthly, you're less likely to stale-out the second bag before opening it.
 
 **Can I use a coffee app to get more out of a subscription?**
-Yes. Logging each subscription bag in an app like Percolate lets you build a personal taste profile over time, so you can spot patterns -- for example, that you consistently prefer washed Ethiopian coffees over naturals, or light roasts from high-altitude farms. That data makes your next subscription choice much sharper.
+Yes. Logging each subscription bag in an app like Percolate lets you build a personal taste profile over time, so you can spot patterns, for example, that you consistently prefer washed Ethiopian coffees over naturals, or light roasts from high-altitude farms. That data makes your next subscription choice much sharper.

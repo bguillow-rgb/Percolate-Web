@@ -33,17 +33,17 @@ published: true
 
 Bitter coffee is the most common complaint among home brewers, and almost always the most fixable one. The culprit is nearly always over-extraction: water spending too long in contact with grounds, at too high a temperature, or forced through grounds that are too fine. Once you know what's driving the bitterness, the solution is usually one variable, one adjustment.
 
-## "My coffee just always tastes harsh and bitter -- is it supposed to be like that?"
+## "My coffee just always tastes harsh and bitter, is it supposed to be like that?"
 
-*A question we hear often:* No. A well-brewed cup of specialty coffee should not taste harsh. It might have some pleasant bitterness -- the kind that balances sweetness and acidity, the way dark chocolate does -- but outright harshness or a dry, mouth-coating finish means something in the brew process has gone wrong.
+*A question we hear often:* No. A well-brewed cup of specialty coffee should not taste harsh. It might have some pleasant bitterness, the kind that balances sweetness and acidity, the way dark chocolate does, but outright harshness or a dry, mouth-coating finish means something in the brew process has gone wrong.
 
-Coffee contains hundreds of organic compounds, and they don't all extract at the same rate. Desirable ones -- sweetness, fruit acidity, florals -- tend to extract early. Bitter compounds (including degraded chlorogenic acid lactones and quinic acids) extract later, or more aggressively at high temperatures. Over-extraction pulls those late, harsh compounds into your cup.
+Coffee contains hundreds of organic compounds, and they don't all extract at the same rate. Desirable ones, sweetness, fruit acidity, florals, tend to extract early. Bitter compounds (including degraded chlorogenic acid lactones and quinic acids) extract later, or more aggressively at high temperatures. Over-extraction pulls those late, harsh compounds into your cup.
 
-Specialty-grade coffee -- the kind that scores 80+ points on the SCA scale -- is designed to taste clean and expressive when brewed correctly. Bitterness in that context is almost always a process error, not a bean problem.
+Specialty-grade coffee, the kind that scores 80+ points on the SCA scale, is designed to taste clean and expressive when brewed correctly. Bitterness in that context is almost always a process error, not a bean problem.
 
 ## What's the single fastest fix for a bitter cup?
 
-Coarsen your grind. Before you touch your recipe, water temperature, or brew time, try grinding one or two steps coarser. A finer grind increases the surface area exposed to water, and the more surface area, the faster extraction runs -- and the more likely it tips into over-extracted bitterness.
+Coarsen your grind. Before you touch your recipe, water temperature, or brew time, try grinding one or two steps coarser. A finer grind increases the surface area exposed to water, and the more surface area, the faster extraction runs, and the more likely it tips into over-extracted bitterness.
 
 This is especially true for pour-over methods like the V60 or Chemex, where a grind that's slightly too fine can add 30-60 seconds to a brew and push it into bitter territory. If your pour-over regularly runs past 3:30 minutes and tastes harsh, coarsen first, then adjust other variables if needed.
 
@@ -51,23 +51,23 @@ For espresso, the logic is the same but more amplified: a grind even marginally 
 
 ## Does water temperature matter that much for bitterness?
 
-*Readers frequently ask:* Yes -- significantly. Water temperature controls the rate at which different compounds leave the coffee grounds and enter your cup. Too hot, and the bitter compounds extract fast, outpacing the sweeter, more soluble ones.
+*Readers frequently ask:* Yes, significantly. Water temperature controls the rate at which different compounds leave the coffee grounds and enter your cup. Too hot, and the bitter compounds extract fast, outpacing the sweeter, more soluble ones.
 
-The Specialty Coffee Association recommends brewing between **195°F and 205°F** (90°C to 96°C). Boiling water (212°F / 100°C) poured directly onto grounds -- common with electric kettles that don't regulate temperature -- can tip a pour-over from clean and fruity into aggressively bitter in a single brew.
+The Specialty Coffee Association recommends brewing between **195°F and 205°F** (90°C to 96°C). Boiling water (212°F / 100°C) poured directly onto grounds, common with electric kettles that don't regulate temperature, can tip a pour-over from clean and fruity into aggressively bitter in a single brew.
 
 If you don't have a temperature-controlled kettle, boil the water and let it sit off-heat for 30-45 seconds before pouring. That typically drops it into the target range. For lighter Ethiopian naturals, some brewers target the lower end of the window (195-198°F) to preserve delicate florals and avoid bitterness.
 
 ## Can the roast level cause bitterness?
 
-*This one comes up a lot:* Yes, and it's one of the most direct connections in coffee chemistry. Dark roasts spend more time at high heat in the roaster, which progressively degrades the chlorogenic acids naturally present in green coffee into bitter-tasting compounds -- chlorogenic acid lactones and phenylindanes, with the latter being sharp and lingering.
+*This one comes up a lot:* Yes, and it's one of the most direct connections in coffee chemistry. Dark roasts spend more time at high heat in the roaster, which progressively degrades the chlorogenic acids naturally present in green coffee into bitter-tasting compounds, chlorogenic acid lactones and phenylindanes, with the latter being sharp and lingering.
 
-Dark roasts have a narrower extraction window. There's less natural sweetness and acidity to balance against the bitterness, so any extraction error reads more harshly. If you're brewing a dark roast and fighting bitterness, try dropping your water temperature to 195°F and reducing brew time -- or consider moving toward a medium roast, which tends to offer more margin for error.
+Dark roasts have a narrower extraction window. There's less natural sweetness and acidity to balance against the bitterness, so any extraction error reads more harshly. If you're brewing a dark roast and fighting bitterness, try dropping your water temperature to 195°F and reducing brew time, or consider moving toward a medium roast, which tends to offer more margin for error.
 
 Light roasts are denser, higher in chlorogenic acids (which taste bright and acidic, not bitter), and typically produce sweeter, more nuanced cups when extracted correctly. Many home brewers who switch from dark to medium or light roast find that the bitterness that felt normal simply disappears.
 
 ## Does brew time affect how bitter coffee tastes?
 
-Yes -- and brew time is tightly linked to grind size, so they need to be adjusted together. The longer water is in contact with grounds, the more compounds are extracted. Overshooting your target brew time by even 30-60 seconds can move a cup from balanced to bitter.
+Yes, and brew time is tightly linked to grind size, so they need to be adjusted together. The longer water is in contact with grounds, the more compounds are extracted. Overshooting your target brew time by even 30-60 seconds can move a cup from balanced to bitter.
 
 | Brew Method | Target Brew Time | Common Bitterness Cause |
 |---|---|---|
@@ -78,19 +78,19 @@ Yes -- and brew time is tightly linked to grind size, so they need to be adjuste
 | Espresso | 25-35 seconds | Grind too fine; dose too high |
 | Cold brew | 12-18 hours | Steeping beyond 20 hours |
 
-For French press, a common mistake is letting the plunged coffee continue steeping in the carafe. Even after the plunger is pressed, grounds sitting at the bottom keep extracting -- a 4-minute brew can turn bitter if it sits for another 5 minutes before you pour.
+For French press, a common mistake is letting the plunged coffee continue steeping in the carafe. Even after the plunger is pressed, grounds sitting at the bottom keep extracting, a 4-minute brew can turn bitter if it sits for another 5 minutes before you pour.
 
 ## Does the type of bean or processing method make a difference?
 
 *A question we hear often:* Significantly, yes. Two coffees from the same region, brewed identically, can taste dramatically different in terms of bitterness depending on variety and processing method.
 
-**Natural-process** and **honey-process** coffees tend to taste rounder and sweeter -- the fruit sugars that develop during drying provide body and sweetness that offset mild over-extraction. **Washed coffees** are cleaner and more transparent, which means over-extraction reads more plainly as bitterness.
+**Natural-process** and **honey-process** coffees tend to taste rounder and sweeter, the fruit sugars that develop during drying provide body and sweetness that offset mild over-extraction. **Washed coffees** are cleaner and more transparent, which means over-extraction reads more plainly as bitterness.
 
-Ethiopian and Kenyan coffees processed with the washed method tend toward bright citric acidity rather than bitterness when brewed correctly. Colombian washed coffees are typically well-balanced and forgiving. Robusta beans contain roughly twice the caffeine of Arabica and significantly higher levels of bitter chlorogenic acids -- a big reason why espresso blends heavy on Robusta often taste harsh at home. Specialty-grade single-origin Arabica is the lower-bitterness starting point for most home brewers. Percolate's [flavor quiz](https://www.percolateapp.com) can match you to origins that suit your palate, including filtering for naturally sweet, low-bitterness profiles.
+Ethiopian and Kenyan coffees processed with the washed method tend toward bright citric acidity rather than bitterness when brewed correctly. Colombian washed coffees are typically well-balanced and forgiving. Robusta beans contain roughly twice the caffeine of Arabica and significantly higher levels of bitter chlorogenic acids, a big reason why espresso blends heavy on Robusta often taste harsh at home. Specialty-grade single-origin Arabica is the lower-bitterness starting point for most home brewers. Percolate's [flavor quiz](https://www.percolateapp.com) can match you to origins that suit your palate, including filtering for naturally sweet, low-bitterness profiles.
 
 ## Can the coffee-to-water ratio cause bitterness?
 
-Yes -- but it's the least intuitive direction. Using too little coffee relative to water encourages over-extraction: the water extracts everything it can from the insufficient grounds, including bitter compounds that would normally stay behind if the ratio were balanced.
+Yes, but it's the least intuitive direction. Using too little coffee relative to water encourages over-extraction: the water extracts everything it can from the insufficient grounds, including bitter compounds that would normally stay behind if the ratio were balanced.
 
 The SCA's standard starting ratio is **1:15 to 1:17** (coffee to water by weight). If you're brewing at 1:20 or beyond hoping for a lighter cup, you're under-dosing your grounds and driving over-extraction and bitterness. Brew with more coffee and brew for less time, and body and sweetness will usually improve.
 
@@ -100,15 +100,15 @@ Tracking your ratio consistently is where a kitchen scale earns its place. An en
 
 *Readers frequently ask:* More than most people expect. Water makes up roughly 98% of your cup, and its mineral content directly affects extraction behavior. Very soft water (low mineral content) over-extracts easily, which often shows up as bitterness. Very hard water can suppress extraction and produce flat, muddy cups.
 
-The SCA's ideal brewing water guidelines target **total dissolved solids (TDS) of 150 ppm**, with calcium hardness around 50-175 ppm. If you're on a municipal supply with heavy chlorination, that chlorine alone can add harsh, bitter flavors to a well-brewed cup. A simple activated carbon filter or jug filter goes a long way -- as does using filtered still water from the grocery store if you're troubleshooting and want to isolate the variable.
+The SCA's ideal brewing water guidelines target **total dissolved solids (TDS) of 150 ppm**, with calcium hardness around 50-175 ppm. If you're on a municipal supply with heavy chlorination, that chlorine alone can add harsh, bitter flavors to a well-brewed cup. A simple activated carbon filter or jug filter goes a long way, as does using filtered still water from the grocery store if you're troubleshooting and want to isolate the variable.
 
 If your water tastes clean on its own and your coffee still tastes bitter, move the variable back to grind or temperature.
 
 ## Are there ways to reduce bitterness without changing the brewing process?
 
-A few, though they treat the symptom rather than the cause. A **small pinch of salt** added to grounds before brewing is the most widely cited approach: salt suppresses bitter taste receptors on the tongue, making the same cup taste noticeably smoother. Sodium ions competitively inhibit the bitter taste pathway -- it's a perception modifier, not a fix for over-extraction.
+A few, though they treat the symptom rather than the cause. A **small pinch of salt** added to grounds before brewing is the most widely cited approach: salt suppresses bitter taste receptors on the tongue, making the same cup taste noticeably smoother. Sodium ions competitively inhibit the bitter taste pathway, it's a perception modifier, not a fix for over-extraction.
 
-**Cinnamon** added to grounds has a similar effect: its aroma creates a perception of sweetness that softens bitterness at the sensory level without adding sugar. Neither of these replaces fixing the root cause, but they're useful in a pinch -- especially with older beans that have staled and lost the sweetness that would naturally balance their bitter notes.
+**Cinnamon** added to grounds has a similar effect: its aroma creates a perception of sweetness that softens bitterness at the sensory level without adding sugar. Neither of these replaces fixing the root cause, but they're useful in a pinch, especially with older beans that have staled and lost the sweetness that would naturally balance their bitter notes.
 
 If you're logging coffees in [Percolate](https://www.percolateapp.com), jotting down a note alongside your star rating and brew method gives you a trail to spot what you keep noticing across different bags. Over a few sessions, patterns emerge quickly.
 
@@ -120,13 +120,13 @@ If you're logging coffees in [Percolate](https://www.percolateapp.com), jotting 
 Good beans can still brew bitter if the grind is too fine, water is too hot, or brew time runs too long. Any one of those variables causes over-extraction, where water strips harsh, astringent compounds from the grounds. Start by coarsening your grind one step and see if that fixes it.
 
 **Does dark roast always taste more bitter than light roast?**
-Not always, but dark roasts carry more bitter-tasting compounds (like degraded chlorogenic acid lactones) produced by extended heat during roasting. A well-extracted dark roast can be smooth, but dark roasts have a narrower extraction window -- it's easier to tip into over-extracted bitterness.
+Not always, but dark roasts carry more bitter-tasting compounds (like degraded chlorogenic acid lactones) produced by extended heat during roasting. A well-extracted dark roast can be smooth, but dark roasts have a narrower extraction window, it's easier to tip into over-extracted bitterness.
 
 **Can water temperature cause bitter coffee?**
-Yes. Water above 205°F (96°C) extracts bitter compounds faster than it extracts sweetness and acidity. The SCA recommends brewing between 195-205°F (90-96°C). Boiling water poured directly onto grounds -- especially for pour-over -- is a common cause of bitterness in home brewing.
+Yes. Water above 205°F (96°C) extracts bitter compounds faster than it extracts sweetness and acidity. The SCA recommends brewing between 195-205°F (90-96°C). Boiling water poured directly onto grounds, especially for pour-over, is a common cause of bitterness in home brewing.
 
 **Does a coarser grind make coffee less bitter?**
-Yes. A coarser grind reduces surface area, slowing extraction and preventing over-extraction of bitter compounds. If your coffee is bitter, coarsening your grind one or two steps is the single fastest fix -- before changing anything else.
+Yes. A coarser grind reduces surface area, slowing extraction and preventing over-extraction of bitter compounds. If your coffee is bitter, coarsening your grind one or two steps is the single fastest fix, before changing anything else.
 
 **Which coffee origins tend to taste least bitter?**
 Ethiopian and Kenyan coffees (especially washed-process) tend toward bright, fruit-forward acidity rather than bitterness. Colombian washed coffees are known for balance and natural sweetness. Natural-process and honey-process beans from any origin tend to taste rounder and less sharp than darkly roasted blends.

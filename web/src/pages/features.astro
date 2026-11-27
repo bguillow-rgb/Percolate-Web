@@ -6,7 +6,7 @@ import { SITE } from '../consts';
 ---
 <BaseLayout
   title="Features"
-  description="A closer look at Percolate: coffee shelf, structured cupping log, label scan, flavor quiz, what-to-brew picks, taste profile, and community ratings."
+  description="What Percolate does: a coffee shelf with a freshness read, a cupping log, label scanning, Coffee DNA, Pick Tonight and price alerts."
   path="/features"
 >
   <Fragment slot="head">
@@ -15,15 +15,15 @@ import { SITE } from '../consts';
 
   <span class="eyebrow" style="text-align:center;display:block;">{SITE.name}</span>
   <h1>Features</h1>
-  <p class="effective">Everything Percolate does, in one place.</p>
+  <p class="effective">What the app does, screen by screen.</p>
 
   <!-- Pick / What to brew -->
   <section class="feature-row">
     <div class="feature-row-copy">
-      <span class="eyebrow">The Pick</span>
+      <span class="eyebrow">Pick Tonight</span>
       <h3>What should I brew today?</h3>
-      <p>Tell Percolate what you&rsquo;re in the mood for, bright and fruity, rich and chocolatey, an easy daily cup, and it suggests a coffee from the bags you already own, matched on roast, origin, process, and flavor.</p>
-      <p>Discovery is fine, but the everyday question is &ldquo;what do I brew right now?&rdquo;, and the answer should come from your shelf, not a shopping cart.</p>
+      <p>Tell Percolate what you&rsquo;re in the mood for, chocolatey, fruity, something bold, iced, my usuals, and it picks a bag from your shelf, or from the catalog if you ask for something new. Home also shows a daily pick matched to your Coffee DNA, with the reasons it fits.</p>
+      <p>Tasting Night sets up a blind tasting of the bags you own, so you can find out which one you prefer.</p>
     </div>
     <div class="feature-row-shot">
       <img
@@ -47,19 +47,19 @@ import { SITE } from '../consts';
     </div>
     <div class="feature-row-copy">
       <span class="eyebrow">Shelf</span>
-      <h3>Your coffee, perfectly organized</h3>
-      <p>Every bag in one place. Track each coffee by roaster, origin, and status, <strong>owned</strong>, <strong>wishlist</strong>, or <strong>finished</strong>. Roast level, process, and elevation are kept per bag so the shelf reads like a cupping table.</p>
-      <p>Filter by origin, process, or roast. Sort by what you&rsquo;ve brewed least recently, so the back of the shelf gets its turn before the beans go stale.</p>
+      <h3>Your shelf</h3>
+      <p>Every bag by roaster and origin, filed as <strong>wishlist</strong>, <strong>owned</strong> or <strong>finished</strong>. There&rsquo;s no cap, and it&rsquo;s free.</p>
+      <p>Each owned bag gets a freshness read, Fresh, Peak or Fading, from its roast date when the app knows it or from when you added it. When a bag starts fading, a card on Home suggests ordering the next one.</p>
     </div>
   </section>
 
   <!-- Flavor Quiz / Taste Profile -->
   <section class="feature-row">
     <div class="feature-row-copy">
-      <span class="eyebrow">Taste Profile</span>
-      <h3>A flavor quiz that learns</h3>
-      <p>Answer a few questions about how you like your coffee, roast, acidity, body, and the flavors you reach for, and Percolate starts matching you to beans you&rsquo;ll actually enjoy.</p>
-      <p>Your palate sharpens with every cupping note you log. Built from your real shelf and your real cups, not from a single five-question quiz.</p>
+      <span class="eyebrow">Coffee DNA</span>
+      <h3>A taste quiz that learns</h3>
+      <p>Answer a few questions about how you like your coffee, roast, acidity, body and the flavors you reach for, and Percolate builds your Coffee DNA. An advanced quiz goes deeper.</p>
+      <p>It sharpens with every cup you rate, and the palate screen shows where it stands.</p>
     </div>
     <div class="feature-row-shot">
       <img
@@ -84,18 +84,18 @@ import { SITE } from '../consts';
     <div class="feature-row-copy">
       <span class="eyebrow">Browse</span>
       <h3>Find your next bag</h3>
-      <p>Browse single origins, blends, and espresso roasts by roaster, origin, process, or flavor. Curated by how the coffee actually tastes, not by what a store wants to move this week.</p>
-      <p>Every coffee links out to its roaster so you can buy when you&rsquo;re ready. No shopping pressure, no algorithmic push, just a well-organized catalog with affiliate disclosure on the page.</p>
+      <p>Browse coffees by roaster, origin, process or flavor. Each page shows the roast, origin, process and elevation, what the coffee is good for and what it pairs with, and a community star average with a short summary of reviews.</p>
+      <p>Buy from the roaster is on the page with the price, and you check out on the roaster&rsquo;s own site. Some links are affiliate links, so I may earn a commission. Your price never changes.</p>
     </div>
   </section>
 
   <!-- Bean Detail + Label Scan -->
   <section class="feature-row">
     <div class="feature-row-copy">
-      <span class="eyebrow">Bean Detail &amp; Scan</span>
-      <h3>Every coffee, scanned and remembered</h3>
-      <p>Point your camera at a bag and Percolate reads the label to pull the roaster, origin, process, and roast, no typing out a long washed Ethiopian by hand. Tap any coffee to see its full profile, community rating, and your own cupping history.</p>
-      <p>When you&rsquo;re ready to buy, &ldquo;Buy from&rdquo; links connect you directly to the roaster, with affiliate disclosure right on the page.</p>
+      <span class="eyebrow">Label scan</span>
+      <h3>Point the camera at a bag</h3>
+      <p>Percolate reads the label, finds the coffee and opens its page. Free accounts get 5 scans a day. If the bag isn&rsquo;t in the catalog, you can save it as your own.</p>
+      <p>Open any coffee to see your own cupping history on it.</p>
     </div>
     <div class="feature-row-shot">
       <img
@@ -118,18 +118,18 @@ import { SITE } from '../consts';
       />
     </div>
     <div class="feature-row-copy">
-      <span class="eyebrow">My Palate</span>
-      <h3>See your taste take shape</h3>
-      <p>Every cup you log feeds <strong>My Palate</strong>, your profile across roast, acidity, body, and the origins and processes you keep coming back to. The washed Colombians you reach for daily and the natural you rated once both reveal themselves.</p>
-      <p>At year-end, a <strong>Year in Coffee</strong> recap sums up your top roasters, origins, total cups, and the most-brewed bag of the year. Sharable as an image card.</p>
+      <span class="eyebrow">Cupping log</span>
+      <h3>Rate every cup</h3>
+      <p>Give each cup an overall rating, pick the brew method and how you served it, and add a note. Rate the same bag again as it rests and see how it changes. The free version keeps your 5 most recent entries.</p>
+      <p>Pro adds structured scoring for aroma, acidity, body, flavor and aftertaste. At the end of the year, a recap sums up your logs.</p>
     </div>
   </section>
 
   <section class="cta-section">
-    <h2 class="section-title" style="margin-top:0;">Ready when you are</h2>
+    <h2 class="section-title" style="margin-top:0;">Try it</h2>
     <p class="cta-body">
-      Percolate is on the App Store. Questions or feedback?
-      Email <a href={`mailto:${SITE.supportEmail}`}>{SITE.supportEmail}</a>.
+      Percolate is free on the App Store. Questions and feedback go to
+      <a href={`mailto:${SITE.supportEmail}`}>{SITE.supportEmail}</a>, and I read every one.
     </p>
     <div class="cta-row">
       {SITE.appStoreUrl ? (

@@ -23,13 +23,13 @@ faqs:
   - q: "Can I pull a turbo shot on a standard home espresso machine?"
     a: "Yes. On a fixed 9-bar machine, dose lower (around 15 g), grind noticeably coarser, and aim for a 1:3 ratio in 15-20 seconds. You won't be at 6 bar, but the coarser grind does most of the work. Machines with a pressure gauge or adjustable OPV get closer to the true technique."
   - q: "What beans work best for a turbo shot?"
-    a: "Light to medium-roast single-origin Arabicas -- especially fruity Ethiopian or Colombian naturals -- shine in turbo shots. The fast extraction amplifies bright, sweet notes. Avoid dark roasts: the high flow rate can amplify bitterness in heavily roasted beans."
+    a: "Light to medium-roast single-origin Arabicas, especially fruity Ethiopian or Colombian naturals, shine in turbo shots. The fast extraction amplifies bright, sweet notes. Avoid dark roasts: the high flow rate can amplify bitterness in heavily roasted beans."
   - q: "Is a turbo shot just an accidentally fast (bad) shot?"
-    a: "No. A bad fast shot ('gusher') happens because of channeling -- water bypasses most of the grounds, leaving an under-extracted, sour shot. A turbo shot uses a coarser grind intentionally so water flows evenly through the whole puck, achieving a high, uniform extraction yield despite the speed."
+    a: "No. A bad fast shot ('gusher') happens because of channeling, water bypasses most of the grounds, leaving an under-extracted, sour shot. A turbo shot uses a coarser grind intentionally so water flows evenly through the whole puck, achieving a high, uniform extraction yield despite the speed."
   - q: "How does a turbo shot differ from a lungo?"
     a: "Both use lower pressure and coarser grinds, but a lungo pulls for 35-60 seconds at a 1:5+ ratio. A turbo shot hits around 1:2.6-1:3 in just 15 seconds. The turbo shot is more concentrated and sweeter; the lungo is longer, lighter, and can pick up more bitter late-extraction notes."
   - q: "Does a turbo shot have less caffeine than a regular espresso?"
-    a: "Not significantly. A turbo shot at a similar output weight (around 40 g out from 15 g in) carries roughly the same caffeine as a double shot -- approximately 60-100 mg. The short extraction time is offset by the coarser grind's even saturation and high extraction yield."
+    a: "Not significantly. A turbo shot at a similar output weight (around 40 g out from 15 g in) carries roughly the same caffeine as a double shot, approximately 60-100 mg. The short extraction time is offset by the coarser grind's even saturation and high extraction yield."
 published: true
 ---
 
@@ -37,17 +37,17 @@ A turbo shot flips most of the rules of traditional espresso. The classic shot d
 
 ---
 
-## Wait -- what exactly *is* a turbo shot espresso?
+## Wait, what exactly *is* a turbo shot espresso?
 
 A turbo shot is an espresso extracted at a higher flow rate than traditional technique, typically in 6-15 seconds rather than the standard 25-35. The grind is set coarser, which lets water pass through the puck faster without needing high pressure. The result is a shot that is faster, often less bitter, and when done correctly, well-extracted.
 
 The technique was popularized by Lance Hedrick around 2021, building on extraction theories from Scott Rao and scientific work by Promethium/Hendon. That research looked at how grind size, pressure, and puck saturation affect espresso extraction. Hedrick's argument was that many traditional 9-bar extractions suffer from uneven puck wetting, which leads to channeling and inconsistent flavor.
 
-The turbo shot was initially seen as a mistake in espresso preparation before it gained acceptance -- a reminder of how much the definition of a "good" shot has shifted over time.
+The turbo shot was initially seen as a mistake in espresso preparation before it gained acceptance, a reminder of how much the definition of a "good" shot has shifted over time.
 
 ---
 
-## Where did the turbo shot come from -- is this a gimmick or real science?
+## Where did the turbo shot come from, is this a gimmick or real science?
 
 *A question we hear often:* is this just specialty-coffee Twitter hype, or does the extraction science hold up?
 
@@ -71,7 +71,7 @@ Turbo shots suit lighter roasts, which are increasingly what specialty coffee dr
 
 ---
 
-## How do I actually pull a turbo shot -- what's the recipe?
+## How do I actually pull a turbo shot, what's the recipe?
 
 *Readers frequently ask:* whether they need special equipment. You don't, but a pressure gauge helps.
 
@@ -100,7 +100,7 @@ After pulling, check the puck: it should be evenly saturated. An even, wet puck 
 
 You can get meaningfully close on a standard single-boiler machine. While 6 bar is ideal, you can approximate a turbo shot on standard machines by dosing lower (15 g), grinding coarser, and aiming for a 1:3 ratio in 15-20 seconds. Modifying the OPV spring on a Gaggia to 6 bar gets you even closer.
 
-You don't need a pressure-profiling machine. Monitor pressure via a gauge and control flow through grind size. On a fixed 9-bar machine, the coarser grind does most of the heavy lifting. The water finds less resistance and flows faster, even if pressure stays at 9 bar. You'll get a noticeably different shot -- often a better one -- than your previous fine-grind attempts with the same light-roast beans. That's roughly 80% of the benefit with none of the hardware cost.
+You don't need a pressure-profiling machine. Monitor pressure via a gauge and control flow through grind size. On a fixed 9-bar machine, the coarser grind does most of the heavy lifting. The water finds less resistance and flows faster, even if pressure stays at 9 bar. You'll get a noticeably different shot, often a better one, than your previous fine-grind attempts with the same light-roast beans. That's roughly 80% of the benefit with none of the hardware cost.
 
 ---
 
@@ -108,7 +108,7 @@ You don't need a pressure-profiling machine. Monitor pressure via a gauge and co
 
 Light to medium-roasted single-origin Arabicas are the right starting point. The key is freshly roasted, fruit-forward beans that do well under quick, low-pressure brewing. Ethiopian washed coffees with floral, tea-like profiles, or Colombian naturals with clean berry sweetness, tend to reward the technique with good clarity.
 
-The method does not suit medium-to-dark roasts well. The faster extraction can amplify bitterness, and dark roasts have already lost many of the delicate volatile compounds during roasting -- the reduced contact time doesn't help them develop structure. If your shelf currently runs dark, stick with traditional parameters and explore lighter offerings before switching techniques.
+The method does not suit medium-to-dark roasts well. The faster extraction can amplify bitterness, and dark roasts have already lost many of the delicate volatile compounds during roasting, the reduced contact time doesn't help them develop structure. If your shelf currently runs dark, stick with traditional parameters and explore lighter offerings before switching techniques.
 
 If you're tracking multiple bags and wondering which origins tend to suit turbo shots, Percolate's coffee shelf and cupping log make it easy to record brew method alongside tasting notes, so you can see patterns across the bags you've worked through.
 
@@ -124,7 +124,7 @@ The diagnostic is straightforward: taste it. Sour and thin means a gusher, chann
 
 ---
 
-## Turbo shot vs. lungo vs. ristretto -- how do they compare?
+## Turbo shot vs. lungo vs. ristretto, how do they compare?
 
 | Shot Type | Grind | Pressure | Time | Ratio | Flavor Profile |
 |---|---|---|---|---|---|
@@ -147,10 +147,10 @@ A turbo shot is an espresso pulled with a coarser grind, around 6 bar of pressur
 Yes. On a fixed 9-bar machine, dose lower (around 15 g), grind noticeably coarser, and aim for a 1:3 ratio in 15-20 seconds. You won't be at true 6 bar, but the coarser grind does most of the work. Machines with an adjustable OPV get closer to the ideal technique.
 
 **What beans work best for a turbo shot?**
-Light to medium-roast single-origin Arabicas -- especially fruity Ethiopian or Colombian naturals -- shine in turbo shots. The fast extraction amplifies bright, sweet notes. Avoid dark roasts: the high flow rate can amplify bitterness in heavily roasted beans.
+Light to medium-roast single-origin Arabicas, especially fruity Ethiopian or Colombian naturals, shine in turbo shots. The fast extraction amplifies bright, sweet notes. Avoid dark roasts: the high flow rate can amplify bitterness in heavily roasted beans.
 
 **Is a turbo shot just an accidentally fast (bad) shot?**
-No. A bad fast shot happens because of channeling -- water bypasses most of the grounds, leaving an under-extracted, sour result. A turbo shot uses a coarser grind intentionally so water flows evenly through the whole puck, achieving a high, uniform extraction yield despite the speed.
+No. A bad fast shot happens because of channeling, water bypasses most of the grounds, leaving an under-extracted, sour result. A turbo shot uses a coarser grind intentionally so water flows evenly through the whole puck, achieving a high, uniform extraction yield despite the speed.
 
 **How does a turbo shot differ from a lungo?**
 Both can use lower pressure and coarser grinds, but a lungo pulls for 35-60 seconds at a 1:5+ ratio. A turbo shot hits around 1:2.6-1:3 in just 15 seconds. The turbo shot is more concentrated and sweeter; the lungo is longer and can pick up more bitter late-extraction notes.
