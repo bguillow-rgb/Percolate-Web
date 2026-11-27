@@ -33,17 +33,17 @@ faqs:
 published: true
 ---
 
-Sulawesi sits in a strange and rewarding blind spot in the specialty coffee world. It is less famous than Sumatran Mandheling, less discussed than Ethiopian Yirgacheffe, and yet consistently sought by specialty roasters who discover that its combination of thick body, low acidity, and layered earthiness satisfies something that other origins do not. If you have ever pulled a bag from the shelf and stared at the label wondering what you are actually in for, this guide is the clearest answer available.
+Sulawesi sits in a strange and rewarding blind spot in the specialty coffee world. It is less famous than Sumatran Mandheling, less discussed than Ethiopian Yirgacheffe, and yet consistently sought by specialty roasters who discover that its combination of thick body, low acidity, and layered earthiness satisfies something that other origins do not.
 
 ---
 
 ## So what does Sulawesi coffee actually taste like?
 
-Sulawesi coffee is one of Indonesia's most distinctive origin categories: deep, structured, aromatic, and often memorable for its chocolate-like depth, warm spice, and smooth body. The cup lands on the richer, darker side of the flavor spectrum. Unlike some heavy-bodied origins that feel blunt, a well-sourced Sulawesi is genuinely layered.
+Sulawesi coffee is deep, structured, and aromatic, memorable for its chocolate-like depth, warm spice, and smooth body. The cup lands on the richer, darker side of the flavor spectrum. A well-sourced Sulawesi is layered rather than blunt.
 
-It is earthy and full-bodied, but with a structure and cleanliness that sets it apart from the heavier, sometimes fermented character of wet-hulled Sumatran coffee. Common tasting notes include dark chocolate, cedar, tobacco, clove, dried herbs, and black pepper, with a subtle stone-fruit or leather note underneath.
+It is earthy and full-bodied, with a structure and cleanliness that sets it apart from the heavier, sometimes fermented character of wet-hulled Sumatran coffee. Common tasting notes include dark chocolate, cedar, tobacco, clove, dried herbs, and black pepper, with a subtle stone-fruit or leather note underneath.
 
-The finish is long, often described as pleasantly drying, with a mild sweetness that keeps the cup from feeling heavy or bitter. Its flavors tend to land on the warmer side of spice, with bold cinnamon, cardamom, and at times black pepper rounding things out.
+The finish is long, often described as pleasantly drying, with a mild sweetness that keeps the cup from feeling heavy or bitter. Flavors tend to land on the warmer side of spice, with bold cinnamon, cardamom, and at times black pepper rounding things out.
 
 ---
 
@@ -77,7 +77,7 @@ That is why Sulawesi looks different in the bag (the characteristic blue-green t
 | Best roast | Medium to medium-dark | Medium-dark to dark |
 | Best brew method | French press, moka pot, espresso | French press, moka pot |
 
-Sulawesi shares some of that depth but tends to feel more structured, cocoa-driven, and spice-forward. If you enjoy Sumatra but sometimes find it too earthy, Sulawesi is the natural next step. Think of it as Sumatra's more composed, spice-cabinet sibling.
+Sulawesi shares some of that depth but tends to feel more structured, cocoa-driven, and spice-forward. If you enjoy Sumatra but sometimes find it too earthy, Sulawesi is the natural next step. It is Sumatra's more composed, spice-cabinet sibling.
 
 ---
 
@@ -95,11 +95,11 @@ Kalosi lots (grown in Enrekang and surrounding highlands) tend to show slightly 
 
 ## Is Sulawesi coffee good for people who want low-acid coffee?
 
-Yes, it is one of the more reliably low-acid origins in specialty coffee. Sulawesi Toraja Arabica is already a distinctively full-bodied, low-acid coffee with earthy chocolate notes and an unusual creamy texture that specialty tasters consistently note. The wet-hulling process reduces the bright chlorogenic acids that make East African coffees tart and citrusy, leaving behind a softer, warmer cup.
+Yes, it is one of the more reliably low-acid origins in specialty coffee. Sulawesi Toraja Arabica is a full-bodied, low-acid coffee with earthy chocolate notes and an unusual creamy texture that specialty tasters consistently note. The wet-hulling process reduces the bright chlorogenic acids that make East African coffees tart and citrusy, leaving behind a softer, warmer cup.
 
-A well-produced cup should have balance: enough acidity to keep the flavor alive, enough sweetness to create harmony, and enough body to give the coffee its signature depth. Sulawesi is not flat or dull. The acidity is simply kept in its place, letting chocolate and spice lead.
+A well-produced cup should have balance: enough acidity to keep the flavor alive, enough sweetness to create harmony, and enough body to give the coffee its signature depth. Sulawesi is not flat or dull. The acidity is kept in its place, letting chocolate and spice lead.
 
-For specialty drinkers tracking acidity across their shelf, Percolate's cupping notes log lets you rate acidity on each bag, so you can build a quick personal map of which origins sit comfortably in your digestive sweet spot.
+For specialty drinkers tracking acidity across their shelf, Percolate's cupping log lets you rate acidity on each cup, so you can build a quick personal map of which origins sit comfortably in your digestive sweet spot.
 
 ---
 
@@ -107,13 +107,13 @@ For specialty drinkers tracking acidity across their shelf, Percolate's cupping 
 
 French press is the classic match for Sulawesi coffee. Full immersion amplifies the heavy body and the metal filter allows the rich oils to pass through, producing the syrupy, full-textured cup that wet-hulled Indonesian coffee is famous for.
 
-That said, Sulawesi is more versatile than its earthy reputation suggests:
+Sulawesi is more versatile than its earthy reputation suggests:
 
 - **French press (recommended):** 1:15 ratio, 93-96 degrees C, 4-minute steep. The unfiltered oils amplify body and spice character.
 - **Moka pot:** Excellent. Pressure extraction pulls out the cocoa and spice and delivers a concentrate that is bold without turning bitter.
-- **Espresso / blend use:** As espresso, Sulawesi works well in blends, adding body, depth, and an earthy complexity that cuts through milk. As a straight single-origin shot, pull at a slightly longer ratio (1:2.3-2.5) to avoid masking the nuance.
+- **Espresso / blend use:** Sulawesi works well in blends, adding body, depth, and an earthy complexity that cuts through milk. As a straight single-origin shot, pull at a slightly longer ratio (1:2.3-2.5) to avoid masking the nuance.
 - **Pour over:** Usable but not ideal. Paper filtration strips the oils that give Sulawesi its signature creamy texture, and the result can feel thin compared to what immersion methods produce. Skip it if you prefer very light, floral, tea-like cups.
-- **Cold brew:** Excellent for summer. The long cold steep extracts the chocolate and spice beautifully, and the low acidity means you do not need to adjust ratios to soften the cup.
+- **Cold brew:** Excellent for summer. The long cold steep extracts the chocolate and spice well, and the low acidity means you do not need to adjust ratios to soften the cup.
 
 For grind size, treat Sulawesi like any other full-immersion brew: coarse for French press (similar to coarse sea salt), medium-coarse for pour over if you go that route.
 
@@ -121,7 +121,7 @@ For grind size, treat Sulawesi like any other full-immersion brew: coarse for Fr
 
 ## What roast level should I look for on the bag?
 
-Many roasters go medium-dark to dark, leaning into the cocoa and spice, and that works. But a skilled medium roast can be genuinely revelatory: it preserves the ripe fruit undertones and herbal character that a dark roast burns off. If the beans are roasted too far, the cup tastes smoky or bitter rather than complex.
+Many roasters go medium-dark to dark, leaning into the cocoa and spice, and that works. A skilled medium roast can be worth seeking out: it preserves the ripe fruit undertones and herbal character that a dark roast burns off. If the beans are roasted too far, the cup tastes smoky or bitter rather than complex.
 
 When scanning a bag in Percolate, check the roast level field and tasting notes together. If the roaster has gone dark and called out "dark chocolate + cedar," that is a good signal they know the origin. If you only see "bold" or "smoky" on the notes, the roast may be carrying the flavor rather than the bean.
 
@@ -141,7 +141,7 @@ When scanning a bag in Percolate, check the roast level field and tasting notes 
 - Primarily pull light-roast single-origins on a V60
 - Find earthy, herbal notes off-putting rather than complex
 
-In specialty contexts, Sulawesi deserves more attention than it usually gets. It is a confident, structured coffee, one that rewards the drinker who slows down and pays attention.
+In specialty contexts, Sulawesi deserves more attention than it usually gets. It is a confident, structured coffee that rewards the drinker who slows down and pays attention.
 
 ---
 

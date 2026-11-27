@@ -31,31 +31,31 @@ faqs:
 published: true
 ---
 
-Single origin or blend: it's the first real fork in the road every specialty coffee drinker hits when they start buying beans intentionally. The good news is you don't have to pick a side permanently. But understanding what each one actually does, in the cup, at your specific brew method, for your specific palate, will stop you from wasting a bag on the wrong choice.
+Single origin or blend: it's the first real fork in the road every specialty coffee drinker hits when they start buying beans intentionally. You don't have to pick a side permanently. But knowing what each one does in the cup, at your brew method, for your palate, will stop you from wasting a bag on the wrong choice.
 
 ## "What's the actual difference? Don't all bags just say 'coffee'?"
 
 *A question we hear often:* especially from people transitioning from supermarket bags to specialty roasters, where suddenly every label has an opinion.
 
-Single origin coffee comes from one place: one country, one region, one farm, or even one specific lot within a farm. Blends combine beans from multiple origins to hit a target flavor profile. That distinction sounds simple, but it shapes everything downstream: how the coffee tastes, how forgiving it is to brew, how consistent it is bag to bag, and what it costs.
+Single origin coffee comes from one place: one country, one region, one farm, or even one specific lot within a farm. Blends combine beans from multiple origins to hit a target flavor profile. That distinction shapes everything downstream: how the coffee tastes, how forgiving it is to brew, how consistent it is bag to bag, and what it costs.
 
-Single origin coffee comes from a single source, such as a farm or even a specific lot within that farm, and from a single harvest. It may be as precise as a single varietal processed one way. The intent is to highlight what terroir creates: the place, the weather, the soil.
+Single origin coffee comes from a single source and a single harvest. It may be as precise as a single varietal processed one way. The intent is to highlight what terroir creates: the place, the weather, the soil.
 
 Blends are made from two or more coffees, combined and roasted to produce a balanced, consistent flavor. Blends let roasters design a particular profile, then use different beans, roast temperatures, and ratios to get there.
 
-Neither approach is a shortcut. A great blend requires just as much sourcing skill as a great single origin. The craft just points in a different direction.
+A great blend requires just as much sourcing skill as a great single origin. The craft just points in a different direction.
 
 ---
 
 ## "Which one actually tastes better?"
 
-Neither is inherently better. The right choice depends on how you brew, what you value in flavor, and how much you want to spend.
+Neither is better. The right choice depends on how you brew, what you value in flavor, and how much you want to spend.
 
-The flavor experiences they offer are genuinely different. A washed Colombian lot might deliver crisp acidity with citrus notes. A naturally processed Ethiopian tends toward berry sweetness and floral aromatics. Single origins are expressive and specific, sometimes thrillingly so, sometimes challenging if you weren't expecting that level of brightness or funk.
+The flavor experiences they offer are different. A washed Colombian lot might deliver crisp acidity with citrus notes. A naturally processed Ethiopian tends toward berry sweetness and floral aromatics. Single origins are expressive and specific, sometimes thrillingly so, sometimes challenging if you weren't expecting that level of brightness or funk.
 
 Blends give you more room to work with. You can pull the chocolate and nutty character from one origin and pair it with lighter fruit, spice, or sweetness from another, ending up with something well-rounded by design.
 
-If you're newer to specialty coffee, or you're buying beans to share with guests who have different preferences, a well-crafted blend is almost always the safer bet. If you want reliable consistency you can enjoy for months, a solid blend will deliver. If you want to compare the distinct character of coffees from different parts of the world, single origins are where to start.
+If you're newer to specialty coffee, or buying beans to share with guests who have different preferences, a well-crafted blend is the safer bet. If you want reliable consistency you can enjoy for months, a solid blend will deliver. If you want to compare the distinct character of coffees from different parts of the world, single origins are where to start.
 
 ---
 
@@ -65,19 +65,19 @@ If you're newer to specialty coffee, or you're buying beans to share with guests
 
 Single origins shine in manual brewing methods like pour-over, Chemex, and AeroPress, where subtle complexity has room to show itself. Blends tend to work better for espresso, cappuccinos, and lattes, anywhere milk and sweetness need a balanced partner.
 
-The reason comes down to how each method treats the coffee. Pour-over produces a clean, clear cup with high clarity. Every flavor in the bean has space to express itself, which is precisely where a single origin's terroir character can come through without obstruction. Soft brewing methods like pour-over or AeroPress will gently draw out those juicy apple and caramel notes that make a single origin worth the effort.
+Pour-over produces a clean, clear cup with high clarity. Every flavor in the bean has space to express itself, which is where a single origin's terroir character comes through without obstruction. Soft brewing methods like pour-over or AeroPress draw out those juicy apple and caramel notes that make a single origin worth the effort.
 
-Blends aren't a wrong choice for pour-over; they just behave differently. In general, blends take a tighter water-to-coffee ratio than single origins, meaning there's more dissolved material per sip. So the perception that a blend is "bigger" or "heavier" is actually accurate. Blue Bottle recommends 28-30 g of a coffee blend to 350 g of water for pour-over, versus 22-24 g for single origins.
+Blends aren't a wrong choice for pour-over; they just behave differently. Blends take a tighter water-to-coffee ratio than single origins, meaning there's more dissolved material per sip. The perception that a blend is "bigger" or "heavier" is accurate. Blue Bottle recommends 28-30 g of a coffee blend to 350 g of water for pour-over, versus 22-24 g for single origins.
 
 ---
 
 ## "What about espresso? I keep hearing blends are 'correct' for it."
 
-Espresso is where blends have traditionally dominated, and for good reason. Espresso's high-pressure, fast extraction amplifies everything in the beans: acidity, bitterness, sweetness, body. A single origin espresso can be wonderful, but it requires precise dialing-in and can taste sharp or aggressive when paired with milk. A well-designed espresso blend is formulated to offer balance under those conditions, with enough body to stand up to milk and enough sweetness to make a good latte or flat white.
+Espresso is where blends have traditionally dominated, and for good reason. Espresso's high-pressure, fast extraction amplifies everything in the beans: acidity, bitterness, sweetness, body. A single origin espresso can be wonderful, but it requires precise dialing-in and can taste sharp or aggressive when paired with milk. A well-designed espresso blend offers balance under those conditions, with enough body to stand up to milk and enough sweetness to make a good latte or flat white.
 
-That said, single origin espresso has a real following. Once considered niche, it now occupies a permanent place in specialty coffee culture, and that's not going away.
+Single origin espresso has a real following. Once considered niche, it now occupies a permanent place in specialty coffee culture.
 
-The practical advice: if you're still learning espresso and working on grind size, dose, and yield, start with a quality espresso blend. Once your technique is solid, single origin espresso becomes one of the more rewarding experiments you can run.
+If you're still learning espresso and working on grind size, dose, and yield, start with a quality espresso blend. Once your technique is solid, single origin espresso becomes one of the more rewarding experiments you can run.
 
 ---
 
@@ -100,17 +100,17 @@ The practical advice: if you're still learning espresso and working on grind siz
 
 *Readers frequently ask:* whether the premium on a single origin is a marketing markup or reflects something real in the cup.
 
-Single origins are often limited in supply, harvested seasonally, and traceable to smaller farms. Those factors increase cost, though top-tier blends also command premium pricing when sourcing is serious. The cost difference reflects real logistics: smaller lot sizes, more complex supply chains, and the simple reality that once a harvest is gone, it's gone until next year, and the flavor shifts with each new crop.
+Single origins are often limited in supply, harvested seasonally, and traceable to smaller farms. Those factors increase cost, though top-tier blends also command premium pricing when sourcing is serious. The cost difference reflects real logistics: smaller lot sizes, more complex supply chains, and the fact that once a harvest is gone, it's gone until next year, and the flavor shifts with each new crop.
 
 At the extreme high end, the record-breaking Lamastus Family Estates coffee, a honey-processed Geisha, sold for $13,518 per kilogram, meaning one cup could cost $270. Most single origins are far more affordable, though still pricier and sometimes limited in availability.
 
-Worth it? That depends on how you engage with the cup. If you're brewing on autopilot while checking email, you may not notice what a $24 single-origin Ethiopian is doing. If you're brewing intentionally and paying attention to what you taste, a single origin pays for itself in what you learn. That's exactly the kind of engagement Percolate is built for: log your cupping notes for each bag on your coffee shelf, and you'll quickly see which origins and processes actually land for your palate.
+Worth it depends on how you engage with the cup. If you're brewing on autopilot while checking email, you may not notice what a $24 single-origin Ethiopian is doing. If you're brewing intentionally and paying attention to what you taste, a single origin pays for itself in what you learn. That's the kind of engagement Percolate is built for: log a note and rating for each bag on your shelf, and you'll quickly see which origins and processes land for your palate.
 
 ---
 
 ## "I want both. Can I keep single origins AND blends on my shelf?"
 
-The truth is, both deserve a place in your collection. Crave exploration and flavor nuance? Go single origin. Want consistency and crowd-pleasing balance? Reach for a blend.
+Both deserve a place. Crave exploration and flavor nuance? Go single origin. Want consistency and crowd-pleasing balance? Reach for a blend.
 
 Many dedicated home brewers run exactly this setup: a reliable house blend as the everyday espresso or French press workhorse, and one rotating single origin for pour-over or AeroPress sessions when they want to taste something specific. Single origin coffees keep things interesting by allowing your shelf to change with the seasons, rather than sitting on the same few blends year-round.
 
@@ -122,9 +122,9 @@ Seasonality matters here. Single origins rotate with harvest cycles, and consume
 
 Strength depends more on roast level and brew method than on whether you're using a single origin or a blend. Single origin coffee is often lighter roasted to preserve delicate flavor notes, while blends can be roasted darker for a bolder, heavier result.
 
-This is a real pattern. Roasters tend to apply light-to-medium roasts to quality single origins because heat is the enemy of delicate, origin-specific compounds. Espresso blends are often taken to medium-dark to even out the components and increase body and sweetness.
+Roasters tend to apply light-to-medium roasts to quality single origins because heat works against delicate, origin-specific compounds. Espresso blends are often taken to medium-dark to even out the components and increase body and sweetness.
 
-The trade-off is that darker roasts can mute the beans' natural nuances. That's not a flaw; it's intentional design for consistency and accessibility. But if you genuinely love bright, fruit-forward, or floral cups, a lighter-roasted single origin will get you there far more reliably than most blends.
+Darker roasts can mute the beans' natural nuances. That's not a flaw; it's intentional design for consistency and accessibility. If you love bright, fruit-forward, or floral cups, a lighter-roasted single origin will get you there more reliably than most blends.
 
 One practical note: if you're buying single origins for espresso, check whether your roaster has a specific espresso roast, or whether the bag is aimed at filter brewing. A filter-roasted light single origin can taste sour or thin as espresso. When in doubt, ask the roaster. Most are happy to advise.
 
@@ -133,16 +133,16 @@ One practical note: if you're buying single origins for espresso, check whether 
 ## 5 questions we still get
 
 **Is single origin coffee always higher quality than a blend?**
-Not necessarily. Single origin simply means the coffee comes from one place; it says nothing about quality. A low-grade single origin from a poorly processed crop can be far worse than a carefully crafted blend. Premium single origins from top farms represent some of the best coffee available, but so do great espresso blends from roasters who source carefully.
+Not necessarily. Single origin means the coffee comes from one place; it says nothing about quality. A low-grade single origin from a poorly processed crop can be far worse than a carefully crafted blend. Premium single origins from top farms represent some of the best coffee available, but so do great espresso blends from roasters who source carefully.
 
 **Which is better for espresso, single origin or a blend?**
-Most roasters lean toward blends for espresso. That's because espresso needs sweetness, acidity, body, and crema all at once. A blend can cover those bases, while a single origin might fall short on one of them.
+Most roasters lean toward blends for espresso. Espresso needs sweetness, acidity, body, and crema all at once. A blend can cover those bases, while a single origin might fall short on one of them.
 
 **Can I use a blend for pour-over?**
-Yes. You can absolutely brew a top-notch blend through a pour-over. Just expect a fuller, heavier cup rather than the bright, distinct character a single origin brings to the same brewer.
+Yes. You can brew a top-notch blend through a pour-over. Expect a fuller, heavier cup rather than the bright, distinct character a single origin brings to the same brewer.
 
 **Why is single origin coffee usually more expensive?**
 Supply and traceability. Higher cost is driven by limited supply, small-batch sourcing, and the logistics of tracking coffee to a specific farm or lot. These coffees also reward precision: too much heat or too fine a grind can push toward sharp acidity or over-extraction.
 
 **How do I decide which to keep on my home shelf?**
-Making filter coffee at home? A single origin will get your flavor experiment going. If your preferred notes run toward nuts, chocolate, and caramel, go for a blend. If you're chasing bright fruit or floral character, go for a single origin. And if you want a structured way to track what you actually like across both, logging your bags in Percolate gives you a taste profile built from real brews, not guesswork.
+Making filter coffee at home? A single origin will get your flavor experiment going. If your preferred notes run toward nuts, chocolate, and caramel, go for a blend. If you're chasing bright fruit or floral character, go for a single origin. And if you want a structured way to track what you like across both, logging your cups in Percolate gives you a taste profile built from real ratings, not guesswork.

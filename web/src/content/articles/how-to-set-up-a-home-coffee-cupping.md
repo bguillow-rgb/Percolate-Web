@@ -35,23 +35,21 @@ faqs:
 published: true
 ---
 
-Setting up a home cupping session is the single highest-leverage thing you can do if you own more than one bag of specialty coffee at a time. It takes about 45 minutes, costs nothing beyond beans you already have, and teaches you more about your own taste in a single afternoon than months of casual drinking ever will.
+Setting up a home cupping session is the highest-leverage thing you can do if you own more than one bag of specialty coffee at a time. It takes about 45 minutes, costs nothing beyond beans you already have, and teaches you more about your own palate in a single afternoon than months of casual drinking will.
 
 ## What exactly is a home cupping session, and why should I bother?
 
 *A question we hear often:* isn't cupping just for roasters and Q graders?
 
-Cupping is the globally standardized method for evaluating coffee quality -- the same procedure used by producers, importers, and competition judges everywhere. Roasters cup to evaluate green samples before buying, importers cup to grade lots, baristas cup to dial in recipes. But the reason home brewers should do it is different. At home, cupping is the fastest way to develop your palate -- faster than drinking espresso or filter -- because it strips away all brewing variables and lets you focus purely on the coffee itself.
+Cupping is the globally standardized method for evaluating coffee quality -- the same procedure used by producers, importers, and competition judges everywhere. Roasters cup to evaluate green samples before buying, importers cup to grade lots, baristas cup to dial in recipes. Home brewers should do it for a different reason. Cupping is the fastest way to develop your palate -- faster than drinking espresso or filter -- because it strips away all brewing variables and lets you focus on the coffee itself.
 
-That's the insight that makes cupping so useful when you're building a coffee shelf. Brew three bags through three different methods with three different ratios and you can't cleanly compare them. Cup them side by side in identical vessels with identical ratios and you can.
+Brew three bags through three different methods with three different ratios and you can't cleanly compare them. Cup them side by side in identical vessels with identical ratios and you can.
 
 ## What equipment do I actually need -- and what can I skip?
 
 *This one comes up a lot:* people assume professional cupping requires professional gear.
 
 It doesn't. A few small bowls or wide-mouthed cups, a deep-bowled spoon, freshly ground coffee, hot water around 200 degrees F, and a timer are all you need. Professional cupping spoons exist, but any deep spoon from your kitchen will do fine.
-
-Here's the complete honest equipment list:
 
 | Item | Pro standard | Home substitute | Skip entirely? |
 |---|---|---|---|
@@ -64,27 +62,27 @@ Here's the complete honest equipment list:
 | Notepad or tasting sheet | SCA form | Plain notebook or Percolate's in-app cupping log | Highly recommended |
 | Spittoon | Yes, for long sessions | Optional bowl | Yes, for a 2-3 coffee session |
 
-The one thing that genuinely can't be substituted: freshly ground beans. Coffee begins losing aromatic compounds the moment it's ground, so you want whole-bean coffee roasted within the past one to two weeks, ground immediately before your session.
+The one thing that can't be substituted: freshly ground beans. Coffee begins losing aromatic compounds the moment it's ground, so use whole-bean coffee roasted within the past one to two weeks, ground immediately before your session.
 
 ## How do I pick which coffees to cup together?
 
 *Readers frequently ask:* should I cup whatever I happen to have open, or do I need to plan?
 
-Two coffees is the minimum -- you need contrast to learn anything. More than four starts to fatigue your palate and makes your notes unreliable. Three or four is the sweet spot for a beginner session. Pick beans with real differences between them, not just different bag art.
+Two coffees is the minimum -- you need contrast to learn anything. More than four fatigues your palate and makes your notes unreliable. Three or four is the sweet spot for a beginner session. Pick beans with real differences between them, not just different bag art.
 
 The most educational pairings for home cuppers:
 
-- **Same origin, different process** -- e.g., an Ethiopian washed vs. an Ethiopian natural. This isolates processing as a variable and makes the flavor impact of processing unmistakable. (See our guide on [washed vs. natural vs. honey process](/articles/washed-vs-natural-vs-honey-process) for what to listen for.)
+- **Same origin, different process** -- e.g., an Ethiopian washed vs. an Ethiopian natural. This isolates processing as a variable and makes the flavor impact of processing clear. (See our guide on [washed vs. natural vs. honey process](/articles/washed-vs-natural-vs-honey-process) for what to listen for.)
 - **Same process, different origin** -- e.g., two washed single origins from Colombia and Kenya. Isolates terroir and variety.
 - **Same roaster, different roast level** -- shows you how development affects flavor more concretely than any description can.
 
-Use at least one coffee you already know you like as a base reference. That anchor makes every comparison more meaningful -- you're not just groping in the dark. If you use [Percolate](https://www.percolateapp.com) to track your shelf, this is exactly the moment your logged tasting notes become useful: pull up your previous impressions of a bean before you taste it blind.
+Use at least one coffee you already know you like as a base reference. That anchor makes every comparison more meaningful. If you use [Percolate](https://www.percolateapp.com) to track your shelf, this is exactly the moment your cupping log entries become useful: pull up your previous ratings and notes on a bean before you taste it blind.
 
 ## What are the exact numbers I need for the ratio and temperature?
 
 The SCA cupping protocol specifies every variable: grind size (coarse, approximately 8.5 on a Baratza Virtuoso or equivalent), coffee-to-water ratio (8.25 g per 150 ml), water temperature (93 degrees C), and steeping time (four minutes).
 
-For home use, you don't need to hit these numbers to the decimal. You do need to be consistent across every cup in the same session. A medium-coarse grind, similar to a pour-over setting, works well. The most important thing isn't a specific number -- it's using the same grind size every time so your sessions are comparable.
+For home use, you don't need to hit these numbers to the decimal. You do need to be consistent across every cup in the same session. A medium-coarse grind, similar to a pour-over setting, works well. The most important thing is using the same grind size every time so your sessions are comparable.
 
 No temperature-controlled kettle? Bring the water to a boil and wait 30-60 seconds. That gets you close enough.
 
@@ -108,9 +106,9 @@ No temperature-controlled kettle? Bring the water to a boil and wait 30-60 secon
 
 5. Let the cups cool for 5-8 minutes, then start tasting. Slurp from the spoon -- loudly. The slurp aerates the coffee and spreads it across your palate. Evaluate flavor, acidity, body, aftertaste, balance, and sweetness.
 
-6. Come back at two or three temperatures. This is one of the most underused steps in home cupping. A cup that tastes flat at 70 degrees C often reveals citrus brightness or chocolate body at 55 degrees C. Many off-flavors -- ferment, paper, rubber -- only announce themselves when the cup is nearly cool.
+6. Come back at two or three temperatures. A cup that tastes flat at 70 degrees C often reveals citrus brightness or chocolate body at 55 degrees C. Many off-flavors -- ferment, paper, rubber -- only announce themselves when the cup is nearly cool.
 
-7. Write something down after each pass. Even a single adjective per cup per temperature is enough to start. Over time those notes compound into a genuine taste map. Percolate's structured cupping note fields are built for exactly this -- log fragrance, acidity, body, aftertaste, and an overall impression without relying on memory from a previous session.
+7. Write something down after each pass. Even a single adjective per cup per temperature is enough to start. Over time those notes build into a genuine taste map. Percolate's cupping log is built for this -- rate a cup, add a note, and log how you served it and the brew method, with structured scoring of aroma, acidity, body, flavor and aftertaste available on Pro, so you are not relying on memory from a previous session.
 
 ## How does a simplified home protocol compare to the full SCA standard?
 
@@ -120,17 +118,17 @@ The main things the home version skips:
 
 - **Five cups per sample.** The SCA uses five bowls per lot to check uniformity across the same bag. At home, one is enough unless you suspect grinder inconsistency.
 - **Formal 100-point scoring.** You don't need to fill out an SCA form to benefit from cupping. If you want to understand what those scores mean, our [coffee cupping score explainer](/articles/what-is-a-coffee-cupping-score) breaks down the full SCA scale.
-- **Roast-to-spec beans.** The protocol calls for a light-to-medium roast completed within 24 hours of cupping and rested at least 8 hours -- roughly 55-60 on the Agtron scale, intentionally lighter than most consumer roasts because lighter roasts reveal more origin character. At home, use whatever fresh beans you have and just note the roast level in your records.
+- **Roast-to-spec beans.** The protocol calls for a light-to-medium roast completed within 24 hours of cupping and rested at least 8 hours -- roughly 55-60 on the Agtron scale, intentionally lighter than most consumer roasts because lighter roasts reveal more origin character. At home, use whatever fresh beans you have and note the roast level in your records.
 
 ## What should I actually write down during a session?
 
 *Readers frequently ask:* do I need a formal cupping sheet, or will any notebook do?
 
-Any notebook works. The goal is to capture something specific at each temperature pass -- not "tastes good" but "stone fruit at hot, brown sugar and low acidity at warm, slightly papery finish when cool." Specificity is the whole point.
+Any notebook works. The goal is to capture something specific at each temperature pass -- not "tastes good" but "stone fruit at hot, brown sugar and low acidity at warm, slightly papery finish when cool." Specificity is the point.
 
 A lightweight structure that works well: note **fragrance** (dry grounds), **aroma** (just after pouring), **flavor** at first sip, **acidity** (bright/muted/citric/malic), **body** (light/medium/heavy), **aftertaste** (how long, what character), and a one-line **overall impression**. This maps directly to the attributes on the [SCA coffee flavor wheel](/articles/how-to-use-the-coffee-flavor-wheel), which is worth having open during your first few sessions as a vocabulary reference.
 
-Cupping even once a month measurably accelerates how quickly tasters learn to distinguish origin-driven flavors from process-driven ones -- the kind of skill that makes every subsequent bag you buy more rewarding. The [coffee journal guide](/articles/how-to-keep-a-coffee-journal) covers how to structure long-term records so those sessions build on each other rather than existing in isolation.
+Cupping even once a month measurably accelerates how quickly tasters learn to distinguish origin-driven flavors from process-driven ones. The [coffee journal guide](/articles/how-to-keep-a-coffee-journal) covers how to structure long-term records so those sessions build on each other rather than existing in isolation.
 
 ---
 

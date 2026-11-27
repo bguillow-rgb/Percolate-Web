@@ -1,6 +1,6 @@
 ---
 title: "How to Keep a Coffee Journal (What to Track & Why)"
-description: "A coffee journal helps you repeat great cups and ditch bad ones. Learn exactly what to log—bean details, brew variables, and tasting notes—to improve faster."
+description: "A coffee journal helps you repeat great cups and ditch bad ones. Learn exactly what to log, bean details, brew variables, and tasting notes, to improve faster."
 tier: "detail"
 targetQuery: "how to keep a coffee journal"
 relatedQueries:
@@ -43,7 +43,7 @@ Whether you need one depends on how many bags you're working through. If you buy
 
 *A question we hear often:* people either over-engineer their first journal with 20 fields and abandon it by week two, or they write "tasted good" with no context and wonder why the log is useless a month later.
 
-The answer is a minimum viable set of fields -- enough to spot patterns, light enough that you'll fill it in every time. Here's what actually earns its place:
+Aim for a minimum viable set of fields -- enough to spot patterns, light enough that you'll fill it in every time.
 
 | Field | Why it matters | Notes |
 |---|---|---|
@@ -62,13 +62,13 @@ Too many fields kill the habit; too few make trends hard to spot. Start here and
 
 ## Why is the roast date the one field I should never skip?
 
-*This one comes up a lot:* home brewers often skip roast date because it feels like bean metadata rather than a brew variable. It's actually the most time-sensitive signal in the log.
+*This one comes up a lot:* home brewers often skip roast date because it feels like bean metadata rather than a brew variable. It's the most time-sensitive signal in the log.
 
 A bag that tastes sharp and sour at day 4 off roast can bloom into something clean and sweet by day 10, then start tasting flat by day 35. Without the roast date in your log, you'd blame your grind or your technique when the real variable was time.
 
-Coffee peaks roughly 7-21 days after roasting, and your log will show you the flavor curve of specific origins and roasters. Over several entries on the same bag, you'll start to see your own "peak window" preferences. Some drinkers love the intensity of fresh-roasted CO2-heavy espresso; others find filter coffee more pleasant at 14 days. Your journal surfaces that preference without you having to consciously theorize about it.
+Coffee peaks roughly 7-21 days after roasting, and your log will show you the flavor curve of specific origins and roasters. Over several entries on the same bag, you'll start to see your own peak window preferences. Some drinkers love the intensity of fresh-roasted CO2-heavy espresso; others find filter coffee more pleasant at 14 days. Your journal surfaces that preference without you having to consciously theorize about it.
 
-This is one of the things Percolate was built around: when you log a bag on your coffee shelf, the roast date anchors every cupping note you write to a point in the bean's freshness arc, so your notes stay contextually meaningful rather than floating free of time.
+This is one of the things Percolate was built around: when you log a bag on your coffee shelf, the roast date anchors the freshness state of that bag, and cupping log entries you write are tied to that bag, so your notes stay contextually meaningful rather than floating free of time.
 
 ## How do I actually write a tasting note that's useful later?
 
@@ -81,11 +81,11 @@ Compare these two notes on the same cup:
 - **Useless:** "Fruity. Good aftertaste."
 - **Useful:** "Bright citric acidity, light body, stone fruit mid-palate, clean finish -- try 1 notch finer to push sweetness."
 
-The second note takes 15 more seconds to write and tells you exactly where to start next time. If you're building toward a genuine taste profile -- understanding whether you consistently prefer high-acidity washed Africans over low-acid natural Brazilians -- the structured note is the raw data that makes that possible. Percolate's structured cupping fields (aroma, acidity, body, flavor, finish) prompt you through exactly this framework so you're never staring at a blank page mid-brew.
+The second note takes 15 more seconds to write and tells you exactly where to start next time. If you're building toward a genuine taste profile -- understanding whether you consistently prefer high-acidity washed Africans over low-acid natural Brazilians -- the structured note is the raw data that makes that possible. Percolate's structured cupping fields (aroma, acidity, body, flavor and aftertaste) prompt you through exactly this framework so you're never staring at a blank page mid-brew.
 
 ## How does logging cut my dial-in time down?
 
-Dialing in a new bag from scratch takes 3 to 6 shots for most people. If you've kept notes on similar beans, it takes one or two -- you already know roughly where the grind should be, what ratio suits that roast level, and what extraction time to target.
+Dialing in a new bag from scratch takes 3-6 shots for most people. If you've kept notes on similar beans, it takes one or two -- you already know roughly where the grind should be, what ratio suits that roast level, and what extraction time to target.
 
 That's the compounding effect of a log. Every new bag you bring home gets compared against your existing entries. If you've noted that light-roasted washed Ethiopians in your setup consistently need a finer grind and a longer shot time than medium-roasted Colombians, you start the new Ethiopian in roughly the right zone rather than from a cold baseline. Over a year of logging -- even at just three or four bags a month -- you accumulate a personal reference library that's more useful than any generic dial-in guide, because it's calibrated to your specific grinder, water, and palate.
 
@@ -95,17 +95,17 @@ These are complementary, not the same thing. Logging brews captures the *process
 
 If you're the kind of person who loves trying new coffees, it can be hard to remember what stood out about each one. Maybe a Kenyan bean had a juicy brightness you loved, or a dark roast felt flat with your usual brew method. Without some sort of log, those small discoveries get lost. A journal lets you reflect on each cup and spot patterns you might not notice otherwise.
 
-Your coffee shelf is the library; your brew log is the reading notes. Percolate holds both in one place: you build a shelf of every bag you've tried, attach structured cupping notes to each one, and over time Percolate generates a personal taste profile from the patterns in your scores -- showing you which origins, processes, and roast levels you rate highest, so your next purchase is an informed one rather than a gamble.
+Your coffee shelf is the library; your cupping log is the reading notes. Percolate holds both in one place: you build a shelf of every bag you've tried, attach cupping notes to each one, and over time Percolate builds a personal taste profile from a taste quiz that sharpens each time you rate a cup -- showing you which roast levels, acidity, body, and flavors you gravitate toward, so your next purchase is an informed one rather than a gamble.
 
 ## Paper notebook, spreadsheet, or app -- which format actually works?
 
-Paper journals generate less friction for many home brewers because you can scribble quickly and attach roast-date stickers. The downside is that spotting patterns across 40 entries requires flipping back through pages, which most people don't actually do.
+Paper journals generate less friction for many home brewers because you can scribble quickly and attach roast-date stickers. The downside is that spotting patterns across 40 entries requires flipping back through pages, which most people don't do.
 
 Spreadsheets give you sorting and filtering, but the friction of opening a laptop mid-pour-over means entries often get skipped. A dedicated app sits in the middle: low-friction logging at the brew station and automatic pattern surfacing you'd have to calculate by hand in a spreadsheet.
 
 You don't need to be a coffee expert to start. A notebook, a phone app, or a spreadsheet will do. What matters is that you record what you're tasting and how you got there. Over time, you build a personal guide to your favorite coffees and the best ways to enjoy them.
 
-The format that works is the one you'll actually fill in every time. Pick the lowest-friction option for your brew routine and commit to it for at least three full bags before deciding whether to switch.
+The format that works is the one you'll fill in every time. Pick the lowest-friction option for your brew routine and commit to it for at least three full bags before deciding whether to switch.
 
 ## How do I spot my own taste preferences from journal data?
 

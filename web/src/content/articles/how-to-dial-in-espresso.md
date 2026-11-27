@@ -31,19 +31,19 @@ faqs:
 published: true
 ---
 
-Every home espresso machine comes with an implicit promise: great coffee, consistently. What the manual rarely explains is that the machine alone can't deliver on it. The missing step is dialing in, a short, repeatable calibration process that closes the gap between a sour, muddy shot and one that actually tastes like it was pulled by someone who knows what they're doing.
+Every home espresso machine comes with an implicit promise: great coffee, consistently. The manual rarely explains that the machine alone can't deliver on it. The missing step is dialing in, a short, repeatable calibration process that closes the gap between a sour, muddy shot and one that tastes balanced.
 
 ## What does "dialing in" even mean?
 
-The phrase "dial in" describes making espresso taste as good as possible, essentially extracting the right amount of soluble flavor from the coffee using the right amount of water. It sounds technical. In practice it comes down to adjusting three numbers until the shot tastes balanced.
+Dialing in means extracting the right amount of soluble flavor from the coffee using the right amount of water. It comes down to adjusting three numbers until the shot tastes balanced.
 
-Those three numbers are grind size, dose, and yield. Think of it as calibration. The beans change, the humidity changes, the grinder burrs wear down. None of those numbers stay fixed forever, which is why dialing in is an ongoing practice rather than a one-time setup.
+Those three numbers are grind size, dose, and yield. The beans change, humidity changes, and grinder burrs wear down over time. None of those numbers stay fixed forever, which is why dialing in is an ongoing practice rather than a one-time setup.
 
 ---
 
 ## What are the three variables I'm actually adjusting?
 
-*A question we hear often:* people new to home espresso assume the machine is responsible for shot quality. It isn't. Your three levers are dose, yield, and grind size.
+*A question we hear often:* people new to home espresso assume the machine is responsible for shot quality. Your three levers are dose, yield, and grind size.
 
 Dose is the weight of ground coffee in your portafilter, measured in grams. Most double baskets take between 17g and 19g. Pick a dose that fits your basket and leave it there while you work on everything else.
 
@@ -61,15 +61,13 @@ Shot time, how long the pump runs, is not a variable you set. It's what you read
 
 The classic 1:2 brew ratio works well here. Pick a dose that suits your portafilter basket, 18 grams is a reasonable starting point for most standard double baskets, and target 36 grams of liquid espresso in the cup.
 
-From there, set your grind to a medium-fine position and pull a shot, aiming for 25-30 seconds. Now taste it. That first shot gives you information even if it tastes terrible. It tells you which direction to move.
+Set your grind to a medium-fine position and pull a shot, aiming for 25-30 seconds. Then taste it. That first shot gives you information even if it tastes terrible. It tells you which direction to move.
 
-Done well, you can land a great shot from a new bag in three to five attempts.
+With a solid baseline, you can land a great shot from a new bag in three to five attempts.
 
 ---
 
 ## How do I actually read a shot and know what to change?
-
-This is where most guides get vague. Here's the taste-to-adjustment map, as simply as possible:
 
 | What the shot tastes like | Likely cause | Fix |
 |---|---|---|
@@ -79,7 +77,7 @@ This is where most guides get vague. Here's the taste-to-adjustment map, as simp
 | Too intense, syrupy | Yield too low | Increase yield by 3-4g |
 | Balanced, sweet, round | Dialed in (check) | Write it down |
 
-Change one thing at a time. If you adjust dose, grind, and tamping pressure all at once, you'll have no idea what actually made a difference.
+Change one thing at a time. If you adjust dose, grind, and tamping pressure all at once, you won't know what made the difference.
 
 One step people often skip: purge a small amount of coffee from your grinder after any grind adjustment. Old grounds at the previous setting will contaminate your next shot and make readings unreliable.
 
@@ -89,15 +87,15 @@ One step people often skip: purge a small amount of coffee from your grinder aft
 
 *Readers frequently ask:* "I nailed a great shot on Tuesday and by Saturday the same settings taste flat. What happened?"
 
-Two things shift a recipe over the life of a bag. First, beans degas. They release CO2 locked in during roasting, and you'll usually grind finer over the first week or two as they settle. Second, humidity and temperature change how coffee flows through the grinder. Even the same beans from the same roaster will taste different a week off-roast versus three weeks off-roast.
+Two things shift a recipe over the life of a bag. First, beans degas. They release CO2 locked in during roasting, and you'll often grind finer over the first week or two as they settle. Second, humidity and temperature change how coffee flows through the grinder. Even the same beans from the same roaster will taste different a week off-roast versus three weeks off-roast.
 
-This is where a simple log pays dividends. Recording dose, yield, grind setting, shot time, and roast date for each bag means you're never starting completely from zero. Percolate's structured cupping notes let you log exactly this, bag by bag, so patterns across roasters and origins become visible over time.
+A simple log helps here. Recording dose, yield, grind setting, shot time, and roast date for each bag means you're never starting from zero. Percolate's cupping log lets you rate each cup with an overall star rating, a note, your brew method and how you served it, so patterns across roasters and origins become visible over time.
 
 ---
 
 ## Does roast level change how I dial in?
 
-Yes, and it matters more than most beginners expect. Light roasts are denser and harder for water to penetrate, so they typically need a finer grind and may run longer. It's not uncommon to pull a delicious light roast that takes over 40 seconds to reach target yield, well outside the conventional 25-30 second window, and still taste excellent. Dark roasts are more porous and extract quickly. Going too fine will push them bitter fast.
+Yes, and it matters more than most beginners expect. Light roasts are denser and harder for water to penetrate, so they typically need a finer grind and may run longer. It's not uncommon to pull a light roast that takes over 40 seconds to reach target yield, well outside the conventional 25-30 second window, and still taste excellent. Dark roasts are more porous and extract quickly. Going too fine will push them bitter fast.
 
 Brew temperature also plays a role. Most beginner machines run around 93 degrees C (200 degrees F), but if yours allows temperature adjustment, that's worth exploring once you've locked in dose, ratio, and grind.
 
@@ -109,7 +107,7 @@ The principle stays the same regardless of roast level: anchor the dose and yiel
 
 Not reliably. Without a scale you're guessing, and guessing doesn't repeat.
 
-Measuring yield by volume is particularly unreliable. Crema is unpredictable. Two shots that look identical volumetrically can be 3-4g apart by weight. Weight is repeatable; volume isn't.
+Measuring yield by volume is unreliable. Crema is unpredictable. Two shots that look identical volumetrically can be 3-4g apart by weight. Weight is repeatable; volume isn't.
 
 An entry-level espresso scale with a timer costs roughly $20-$40. It's the highest-return upgrade available to any home espresso setup, including setups running machines worth ten times that amount.
 
@@ -121,7 +119,7 @@ Once a shot tastes balanced, sweet and round with mild acidity and a clean finis
 
 The next bag won't need identical settings. Roast date and batch both shift things. But you'll be close enough to land in two shots instead of five.
 
-Weigh everything, record your recipes, and change one variable at a time. Your palate sharpens with repetition, and the patterns come faster than you'd expect. Logging each session in Percolate's cupping notes, alongside tasting notes and bag details already on your coffee shelf, makes that happen faster still.
+Weigh everything, record your recipes, and change one variable at a time. Your palate sharpens with repetition, and the patterns come faster than you'd expect. Logging each session in Percolate's cupping log, alongside tasting notes and bag details already on your coffee shelf, makes that happen faster still.
 
 ---
 
@@ -129,7 +127,7 @@ Weigh everything, record your recipes, and change one variable at a time. Your p
 
 **How long does it take to dial in espresso?**
 
-Dialing in is not guesswork. It's a short, repeatable process. Done well, you can land a great shot from a new bag in three to five attempts.
+Dialing in is a short, repeatable process. With a solid baseline, you can land a great shot from a new bag in three to five attempts.
 
 **Do I need to dial in every time I open a new bag?**
 
@@ -141,11 +139,11 @@ Grind first, always. It has the biggest effect on flow and extraction. Lock your
 
 **My shot tastes sour. What do I change?**
 
-Grind finer to increase extraction. Sour shots are almost always under-extracted. Water moved through too quickly and didn't pull enough sweetness from the coffee.
+Grind finer to increase extraction. Sour shots are under-extracted. Water moved through too quickly and didn't pull enough sweetness from the coffee.
 
 **Can I dial in without a kitchen scale?**
 
-Not reliably. A scale is the most important piece of espresso equipment after the grinder. Weigh your dose in, weigh your yield out, and log what worked. Everything else is guesswork.
+Not reliably. A scale is the most important piece of espresso equipment after the grinder. Weigh your dose in, weigh your yield out, and log what worked.
 
 **What's the difference between shot time and yield, and which matters more?**
 

@@ -31,15 +31,15 @@ faqs:
 published: true
 ---
 
-The cupping spoon is one of the most unglamorous tools in specialty coffee. A simple piece of bent metal that almost every serious taster owns and almost nobody stops to explain. If you've watched a roaster crack a crust, skim two spoons across the surface, then loudly slurp a mouthful of coffee, you've seen the spoon in action. Here's what it actually is, why it's shaped the way it is, and how to use one properly at home.
+The cupping spoon is a simple piece of bent metal that almost every serious taster owns and almost nobody stops to explain. If you've watched a roaster crack a crust, skim two spoons across the surface, then loudly slurp a mouthful of coffee, you've seen the spoon in action.
 
 ## What exactly is a cupping spoon and why does it look the way it does?
 
-A cupping spoon is designed for the tasting procedure of the same name. It has a round, deep bowl and an arched handle, similar to some bouillon or gumbo spoons. That deep bowl is the point: it holds a repeatable, consistent volume of liquid so every sample you taste across a flight of cups is drawn in the same quantity. Most cupping spoons hold approximately one tablespoon of liquid and are around 16 cm long.
+A cupping spoon is designed for the tasting procedure of the same name. It has a round, deep bowl and an arched handle, similar to some bouillon or gumbo spoons. That deep bowl holds a repeatable, consistent volume of liquid so every sample you taste across a flight of cups is drawn in the same quantity. Most cupping spoons hold approximately one tablespoon of liquid and are around 16 cm long.
 
 The round bowl shape matters for technique, not just capacity. When you slurp from a round, cupped bowl, the liquid fans out laterally and hits your entire tongue -- tip, sides, and back -- in one motion. A flat or oval spoon narrows the stream and favors certain taste zones over others, making comparative evaluation less reliable.
 
-Material is equally standardized. Each cupper has their own deep cupping spoon made of either silver or stainless steel to minimize flavor contamination. Silver was the historical preference, but stainless steel is now universal in professional and home settings because it's flavor-neutral, easy to sanitize between samples, and far more affordable.
+Material is standardized too. Each cupper has their own deep cupping spoon made of either silver or stainless steel to minimize flavor contamination. Silver was the historical preference, but stainless steel is now universal in professional and home settings because it's flavor-neutral, easy to sanitize between samples, and far more affordable.
 
 ## How is a cupping spoon actually used during a session?
 
@@ -47,7 +47,7 @@ Material is equally standardized. Each cupper has their own deep cupping spoon m
 
 A cupping session involves the spoon at three distinct moments, and the purpose is different each time.
 
-**1. Breaking the crust.** After ground coffee steeps in hot water for three to five minutes, the crust of grinds floating on top is broken with the spoon held perpendicular to the cup, with the cupper's nose close to the surface to catch the aroma. As you break the crust, there's something of an olfactory explosion as volatile aromatics escape into the air. This moment -- the "break" -- is one of the richest aromatic snapshots in the entire session.
+**1. Breaking the crust.** After ground coffee steeps in hot water for three to five minutes, the crust of grinds floating on top is broken with the spoon held perpendicular to the cup, with the cupper's nose close to the surface to catch the aroma. As you break the crust, volatile aromatics escape into the air. This moment -- the "break" -- is one of the richest aromatic snapshots in the entire session.
 
 **2. Skimming.** Immediately after the break, two spoons are used: one skims the foamy crust while the other lifts any stray grounds, keeping the surface clean. This "double spooning" technique also matters for hygiene at shared cuppings. You scoop coffee into a second spoon and taste from that second spoon, so the spoon that touches your lips never goes back into the shared cup.
 
@@ -55,9 +55,9 @@ A cupping session involves the spoon at three distinct moments, and the purpose 
 
 ## Is there a right way to rinse the spoon between samples?
 
-*Readers frequently ask:* whether you really need to bother rinsing, or whether a quick wipe is enough.
+*Readers frequently ask:* whether you need to bother rinsing, or whether a quick wipe is enough.
 
-Yes -- rinse, don't wipe. Before the cupping spoon goes into another cup, it's rinsed in a glass of water set aside for that purpose. Each cupper keeps a cup of hot water for rinsing the spoon and a separate cup of warm water for mouth rinsing between samples.
+Rinse, don't wipe. Before the cupping spoon goes into another cup, it's rinsed in a glass of water set aside for that purpose. Each cupper keeps a cup of hot water for rinsing the spoon and a separate cup of warm water for mouth rinsing between samples.
 
 A wipe leaves residual oils and flavor compounds on the bowl. When you move from a fruity, natural-process Ethiopian into a clean, washed Kenyan, even a thin film of the previous coffee's oils will contaminate your perception of the next one. The effect compounds across a long flight. Professional cuppers rinse fastidiously, and at home -- where you might be comparing only two or three bags -- the discipline matters just as much, because the differences are subtler and harder to isolate.
 
@@ -78,13 +78,13 @@ The functional difference is real but modest. A deep bouillon or Asian soup spoo
 
 *This one comes up a lot:* especially from readers who are just getting started with structured tasting and don't want to buy specialty gear before they know they'll use it.
 
-No -- but having one makes a real difference. Cupping is an excellent way to quickly develop your sense of taste and learn what coffees you like best. You can use a deep, larger spoon as a substitute; the key is something that holds enough liquid for a proper slurp.
+No -- but having one makes a real difference. Cupping is an excellent way to develop your sense of taste and learn what coffees you like best. You can use a deep, larger spoon as a substitute; the key is something that holds enough liquid for a proper slurp.
 
-That said, a dedicated cupping spoon costs between $10 and $30 and will outlast hundreds of bags of coffee. The spoon is used daily in professional roasteries for selection and evaluation, and the same process translates directly to home use. If you're already keeping structured tasting notes (whether in a notebook or in an app like [Percolate](https://www.percolateapp.com), where you can log cupping notes against specific bags on your coffee shelf), investing in the right spoon reinforces the habit of consistency. One spoon, one rinse cup, one repeatable technique -- and your notes become genuinely comparable across sessions.
+A dedicated cupping spoon costs between $10 and $30 and will outlast hundreds of bags of coffee. The spoon is used daily in professional roasteries for selection and evaluation, and the same process translates directly to home use. If you're already keeping structured tasting notes (whether in a notebook or in an app like [Percolate](https://www.percolateapp.com), where you can log tasting notes against specific bags on your coffee shelf), investing in the right spoon reinforces the habit of consistency. One spoon, one rinse cup, one repeatable technique -- and your notes become genuinely comparable across sessions.
 
 ## What should I look for when buying a cupping spoon?
 
-The goal is consistent sample intake: the bowl should tilt and hold liquid so every slurp draws the same volume. In practice, look for these features:
+The goal is consistent sample intake: the bowl should tilt and hold liquid so every slurp draws the same volume. Look for these features:
 
 - **Stainless steel construction** -- durable, flavor-neutral, dishwasher safe
 - **Round, deep bowl** (not oval) -- for lateral spread across the palate
@@ -96,11 +96,11 @@ Entry-level options from barista supply brands run $10-15 and perform identicall
 
 ## How does slurping work, exactly -- and why does it feel awkward at first?
 
-Take a small amount of the coffee liquor onto your spoon and slurp. The slurping action doesn't need to be dramatic; it's really only meant to spray coffee across your palate to help you taste. For anyone who's slurp-shy, swishing the coffee around the palate can work in place of the standard noisy alternative.
+Take a small amount of the coffee liquor onto your spoon and slurp. The slurping action is meant to spray coffee across your palate to help you taste. For anyone who's slurp-shy, swishing the coffee around the palate can work in place of the standard noisy alternative.
 
-The awkwardness fades quickly once you understand the mechanism. The sharp inhalation does two things at once: it aerosolizes the liquid so it reaches the soft palate and retronasally stimulates the olfactory nerve (where most "flavor" actually lives), and it distributes the liquid broadly enough that your brain registers acidity, sweetness, body, and bitterness together rather than in sequence. Most people who practice for two or three sessions stop noticing the sound and start noticing what the slurp reveals -- a brightness that was invisible when sipping, a finish that lingers longer than expected, or a dry, astringent edge that only shows up after the liquid is gone.
+The awkwardness fades once you understand the mechanism. The sharp inhalation does two things at once: it aerosolizes the liquid so it reaches the soft palate and retronasally stimulates the olfactory nerve (where most "flavor" lives), and it distributes the liquid broadly enough that your brain registers acidity, sweetness, body, and bitterness together rather than in sequence. Most people who practice for two or three sessions stop noticing the sound and start noticing what the slurp reveals -- a brightness that was invisible when sipping, a finish that lingers longer than expected, or a dry, astringent edge that only shows up after the liquid is gone.
 
-Tasting multiple coffees side by side makes small differences in flavor and expression more apparent, allowing comparison across origins and profiles. That's the whole point of the spoon: it gives you a standardized delivery system so the coffee -- not the technique -- is the variable.
+Tasting multiple coffees side by side makes small differences in flavor and expression more apparent, allowing comparison across origins and profiles. The spoon gives you a standardized delivery system so the coffee -- not the technique -- is the variable.
 
 ---
 

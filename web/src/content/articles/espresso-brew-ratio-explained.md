@@ -31,7 +31,7 @@ faqs:
 published: true
 ---
 
-Pull a shot without understanding brew ratio and you're adjusting variables blindly. Something tastes off, you tweak the grind, you get a different result, and you never quite know why. Brew ratio is the one number that ties everything together: it tells you exactly how much espresso your dose is supposed to produce and gives you a reliable baseline to adjust from intentionally.
+Pull a shot without understanding brew ratio and you're adjusting variables blindly. Something tastes off, you tweak the grind, you get a different result, and you never quite know why. Brew ratio is the one number that ties everything together: it tells you how much espresso your dose is supposed to produce and gives you a reliable baseline to adjust from intentionally.
 
 ## So what exactly is "espresso brew ratio"?
 
@@ -47,11 +47,11 @@ Why grams and not milliliters? Espresso has crema, an aerated foam, which makes 
 
 *A question we hear often:* "Can't I just pull until it looks done?"
 
-You can, but you'll get different results every time, because crema volume varies with bean freshness, roast level, and grind. The ratio numbers are not arbitrary style labels. They are direct controls for the concentration of dissolved solids in your cup, the total extraction yield from your grounds, and the flavor balance of the final shot. Change the ratio and you change all three at once.
+You can, but you'll get different results every time. Crema volume varies with bean freshness, roast level, and grind. The ratio numbers are direct controls for the concentration of dissolved solids in your cup, the total extraction yield from your grounds, and the flavor balance of the final shot. Change the ratio and you change all three at once.
 
-Practically: a shorter ratio (less water through the puck) produces a denser, more syrupy shot where the early-extracted sweet and acidic compounds dominate. A longer ratio extracts more of the coffee's total soluble mass, which increases bitterness and complexity at the cost of body and intensity. Neither is objectively better, but both are intentional. Knowing which you're pulling means you can dial toward a specific result instead of hoping.
+A shorter ratio, less water through the puck, produces a denser, more syrupy shot where the early-extracted sweet and acidic compounds dominate. A longer ratio extracts more of the coffee's total soluble mass, which increases bitterness and complexity at the cost of body and intensity. Neither is better, but both are intentional. Knowing which you're pulling means you can dial toward a specific result.
 
-Strength (total dissolved solids, or TDS) is affected by ratio but also by extraction yield and dose weight independently. Two shots at the same 1:2 ratio but extracted at different grind settings and temperatures will have different effective TDS because they pulled different percentages of soluble mass from the grounds. Ratio tracks the dose-to-yield relationship; TDS and extraction percentage describe the quality of what happened during extraction. If you want to go deeper on those numbers, the [coffee extraction yield explainer](/coffee-extraction-yield-explained) covers both metrics in detail.
+Strength (total dissolved solids, or TDS) is affected by ratio but also by extraction yield and dose weight independently. Two shots at the same 1:2 ratio but extracted at different grind settings and temperatures will have different effective TDS because they pulled different percentages of soluble mass from the grounds. Ratio tracks the dose-to-yield relationship; TDS and extraction percentage describe the quality of what happened during extraction. The [coffee extraction yield explainer](/coffee-extraction-yield-explained) covers both metrics in detail.
 
 ## What is the standard espresso ratio, and why 1:2?
 
@@ -59,22 +59,22 @@ Strength (total dissolved solids, or TDS) is affected by ratio but also by extra
 
 The modern specialty espresso brew ratio, as documented in the SCA espresso protocols, is 1:2 by weight. One gram of dry coffee produces two grams of espresso in the cup, so an 18 g dose yields a 36 g shot.
 
-At 1:2, most well-roasted espresso blends land cleanly inside the 18-22% extraction window where the cup tastes balanced.
+At 1:2, most well-roasted espresso blends land inside the 18-22% extraction window where the cup tastes balanced.
 
-It became the standard because it works across the widest range of equipment, roast levels, and bean origins. It's a starting point, not a rule. Once you understand why it works, you'll know exactly when and how to deviate from it.
+It became the standard because it works across the widest range of equipment, roast levels, and bean origins. It's a starting point, not a rule. Once you understand why it works, you'll know when and how to deviate from it.
 
 ## How does ratio change between ristretto, espresso, and lungo?
 
 | Style | Ratio | Typical Dose | Typical Yield | Flavor Character |
 |---|---|---|---|---|
-| Ristretto | 1:1 - 1:1.5 | 18 g | 18-27 g | Intense, syrupy, low bitterness |
-| Standard Espresso | 1:2 - 1:2.5 | 18 g | 36-45 g | Balanced, full body, classic |
-| Lungo | 1:3 + | 18 g | 54 g+ | Lighter, more extracted, leaner body |
-| Turbo/Modern Light Roast | 1:2.5 - 1:3 | 18-20 g | 45-60 g | Sweet, transparent, fruit-forward |
+| Ristretto | 1:1-1:1.5 | 18 g | 18-27 g | Intense, syrupy, low bitterness |
+| Standard Espresso | 1:2-1:2.5 | 18 g | 36-45 g | Balanced, full body, classic |
+| Lungo | 1:3+ | 18 g | 54 g+ | Lighter, more extracted, leaner body |
+| Turbo/Modern Light Roast | 1:2.5-1:3 | 18-20 g | 45-60 g | Sweet, transparent, fruit-forward |
 
-Anything shorter than 1:2 (ristretto territory, roughly 1:1 to 1:1.5) skews toward intensity and texture at the cost of extraction. Anything longer (lungo, 1:3 and up) gains extraction at the cost of body and clarity. Both have a place.
+Shorter than 1:2 (ristretto territory, roughly 1:1 to 1:1.5) skews toward intensity and texture at the cost of extraction. Longer ratios (lungo, 1:3 and up) gain extraction at the cost of body and clarity. Both have a place.
 
-The "turbo shot," a fast pull at a coarser grind with a long ratio around 1:3, has become popular in specialty circles for light roasts. The coarser grind speeds up flow so the shot doesn't over-extract, while the longer yield compensates for the reduced contact time.
+The turbo shot, a fast pull at a coarser grind with a long ratio around 1:3, has become popular in specialty circles for light roasts. The coarser grind speeds up flow so the shot doesn't over-extract, while the longer yield compensates for the reduced contact time.
 
 ## Why does roast level change which ratio I should use?
 
@@ -82,7 +82,7 @@ The "turbo shot," a fast pull at a coarser grind with a long ratio around 1:3, h
 
 Modern specialty roasters roast espresso lighter than the dark Italian standard. Light roasts are less soluble, which means they need more water passing through to fully extract. A 1:1 ristretto pull on a Nordic-style light roast leaves most of the flavor in the puck. The shot tastes sour, thin, and hollow. Pulling the same coffee at 1:2 doubles the water volume and gives the espresso enough contact to develop.
 
-Conversely, a very dark or oily roast is highly soluble. Pull it at 1:3 and you're likely over-extracting into bitter, ashy territory. For dark blends, staying at 1:2 or even shorter (1:1.5 to 1:1.8) often works better.
+A very dark or oily roast is highly soluble. Pull it at 1:3 and you're likely over-extracting into bitter, ashy territory. For dark blends, staying at 1:2 or shorter (1:1.5 to 1:1.8) often works better.
 
 The practical rule: **lighter roast, stretch the ratio; darker roast, shorten it.** Your [coffee roast levels guide](/coffee-roast-levels-explained) explains why roast level affects solubility so dramatically.
 
@@ -97,17 +97,17 @@ The workflow is simple:
 4. Stop the pump when you reach your target yield.
 5. Note the time. A 1:2 shot should land in roughly 25-35 seconds on most machines.
 
-Under 25 seconds means the grind is too coarse. Over 35 seconds means it's too fine. The 25-35 second window is the target zone. Time is a *diagnostic*, not a target. Ratio and taste are the actual goals.
+Under 25 seconds means the grind is too coarse. Over 35 seconds means it's too fine. Time is a *diagnostic*, not a target. Ratio and taste are the actual goals.
 
-If you keep a log of each bag's dialed-in parameters (dose, yield, ratio, grind setting, time, and tasting notes) you'll reproduce great shots faster with every new bag. Percolate's cupping log lets you save exactly this kind of structured brew note against each bag on your coffee shelf, so nothing gets forgotten between bags.
+If you keep a log of each bag's dialed-in parameters, dose, yield, ratio, grind setting, time, and tasting notes, you'll reproduce great shots faster with every new bag. Percolate's cupping log lets you rate a cup, add a note, and log the brew method against each coffee on your shelf, so nothing gets forgotten between bags.
 
 ## What's the relationship between ratio and shot time?
 
 *This one comes up a lot:* many home baristas are told to target "25-30 seconds" and treat time as the primary lever. Time matters, but ratio is the boss.
 
-Your dose and the amount of water used determine your brew ratio, which directly affects flavor, body, and strength. Shot time is a downstream consequence of grind size, ratio, and puck prep, not an independent control. If you change your yield target from 36 g to 45 g, your shot time will naturally lengthen. That's expected behavior, not a problem to fix.
+Your dose and the amount of water used determine your brew ratio, which directly affects flavor, body, and strength. Shot time is a downstream consequence of grind size, ratio, and puck prep, not an independent control. If you change your yield target from 36 g to 45 g, your shot time will naturally lengthen. That's expected, not a problem to fix.
 
-The right mental model: **set the ratio first, adjust grind to hit time, taste, and refine.** A simple framework to remember is 18 g dose, 36 g yield, 1:2 ratio, 25-30 seconds. Then adjust grind size first if something tastes off. According to specialty espresso educators, the order of adjustment priority is ratio, then grind, then time, not the reverse.
+**Set the ratio first, adjust grind to hit time, taste, and refine.** A simple framework: 18 g dose, 36 g yield, 1:2 ratio, 25-30 seconds. Adjust grind size first if something tastes off. According to specialty espresso educators, the order of adjustment priority is ratio, then grind, then time, not the reverse.
 
 ## Does my espresso machine brand affect which ratio to use?
 
@@ -117,7 +117,7 @@ The scale costs $15-30. Combined with a consistent dose, it's the highest-impact
 
 ---
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 **What is a 1:2 espresso brew ratio?**
 A 1:2 ratio means every gram of dry ground coffee in the portafilter produces 2 grams of liquid espresso in the cup. An 18 g dose yields 36 g of espresso. It is the baseline used by most specialty cafes and the SCA espresso standard.

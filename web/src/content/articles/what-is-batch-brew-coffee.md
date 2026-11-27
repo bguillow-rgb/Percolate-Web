@@ -31,19 +31,19 @@ faqs:
 published: true
 ---
 
-Batch brew is one of those terms you start noticing everywhere once you step inside a serious specialty cafe: scrawled on a chalkboard next to the espresso options, usually with a rotating origin listed beneath it. But for home brewers, the concept can feel muddier. Isn't it just a drip machine? Is it actually good? And should you be using it for the single-origin bags on your shelf? Here is a complete, honest answer to all of it.
+Batch brew shows up on chalkboards next to the espresso options in most serious specialty cafes, usually with a rotating origin listed beneath it. Home brewers sometimes wonder what separates it from a standard drip machine, whether it is worth taking seriously, and whether it suits the single-origin bags on their shelf.
 
 ---
 
 ## What exactly is batch brew coffee?
 
-"Batch brew coffee" is the industry term for an automated drip brewing method that produces large quantities of coffee at once by controlling water temperature, brew time, and the coffee-to-water ratio with machine precision. Manual pour-over or French press rely on the person at the kettle to replicate those conditions; a batch brewer just does it for you.
+"Batch brew coffee" is the industry term for an automated drip brewing method that produces large quantities of coffee at once by controlling water temperature, brew time, and the coffee-to-water ratio with machine precision. Manual pour-over or French press rely on the person at the kettle to replicate those conditions; a batch brewer does it for you.
 
 The physical process is identical to a hand pour-over: hot water falls over coffee grounds sitting in a paper filter, and gravity does the rest. What changes is who controls the variables. In a pour-over you hold the kettle. In a batch brewer, the machine does.
 
 Filter coffee brewed in bulk by an automatic machine typically produces 1.5 to 5 litres per cycle, kept in an insulated server. At home you are usually working with a single 1-litre carafe, but the same principle applies: set a recipe once, and the machine repeats it faithfully every morning.
 
-The term "batch brew" is really just the specialty-coffee world's way of reclaiming the humble drip machine and insisting it be taken seriously. It has been known across the country for years as diner-style drip coffee, but modern batch brewers can produce high-quality coffee more consistently than most people expect.
+"Batch brew" is the specialty-coffee world's way of reclaiming the humble drip machine and insisting it be taken seriously. It has been known for years as diner-style drip coffee, but modern batch brewers produce high-quality coffee more consistently than most people expect.
 
 ---
 
@@ -51,7 +51,7 @@ The term "batch brew" is really just the specialty-coffee world's way of reclaim
 
 *A question we hear often:* if they both use hot water and a paper filter, why does anyone care which one you use?
 
-The short answer is control versus consistency. Batch brew produces large volumes in one go with minimal risk of human error. Pour-over involves brewing one cup at a time, letting you adjust variables like pouring pattern and bloom time to highlight a coffee's specific characteristics.
+Batch brew produces large volumes in one go with minimal risk of human error. Pour-over involves brewing one cup at a time, letting you adjust variables like pouring pattern and bloom time to highlight a coffee's specific characteristics.
 
 Pour-over rewards attention. Change your pour height, your bloom time, or the speed of your pours, and the cup changes too, for better or worse. That malleability is both the joy and the frustration of manual brewing. Batch brew trades that flexibility for reliability. A well-calibrated batch brewer produces the same cup on a Monday morning as it does on a Saturday afternoon, and that reproducibility is the core advantage.
 
@@ -67,7 +67,7 @@ One common misconception is that batch brew produces a blunter, less interesting
 
 They largely do. Use 55 to 65 g of coffee per litre of water, a medium grind (coarser than espresso, finer than French press), and water at 92 to 96 °C. Starting at 60 g/L, a 1:16.7 ratio by weight, is a solid baseline for most medium-roast single-origins. Light roasts often benefit from going slightly finer or increasing the dose toward 65 g/L to coax out more sweetness and body.
 
-Rinse the paper filter before brewing, level the grounds bed, and let the machine run its full cycle of four to six minutes. Rinsing eliminates papery taste and pre-warms your carafe, a small step that meaningfully improves the cup. From there, the machine handles bloom, flow rate, and temperature. Your job is to nail the grind and the dose.
+Rinse the paper filter before brewing, level the grounds bed, and let the machine run its full cycle of four to six minutes. Rinsing eliminates papery taste and pre-warms your carafe. From there, the machine handles bloom, flow rate, and temperature. Your job is to nail the grind and the dose.
 
 ---
 
@@ -101,34 +101,34 @@ As one specialty cafe consultant puts it: "Batch brew is perfect for customers l
 
 ## What kind of coffee works best in a batch brewer?
 
-Light and medium roasts are where batch brew shines brightest. Their acidity, florals, and fruit notes are preserved by the relatively gentle extraction at controlled temperature -- flavors that can easily be muddied by inconsistent hand pouring. Dark roasts work fine too, but their heavier body and lower acidity make the quality difference between batch and manual brewing less obvious.
+Light and medium roasts are where batch brew shines. Their acidity, florals, and fruit notes are preserved by the relatively gentle extraction at controlled temperature. Dark roasts work fine too, but their heavier body and lower acidity make the quality difference between batch and manual brewing less obvious.
 
-Batch brew is one of the most reliable ways to compare beans on equal footing, since the machine holds all variables steady. Brew two different single-origins back to back using identical parameters and the cup differences you taste are genuinely about the beans, not about your kettle technique that morning.
+Batch brew is one of the most reliable ways to compare beans on equal footing, since the machine holds all variables steady. Brew two different single-origins back to back using identical parameters and the cup differences you taste are about the beans, not about your kettle technique that morning.
 
-This is exactly where Percolate's coffee shelf and cupping-note log becomes useful: brewing the same bag as both a batch brew and a pour-over on consecutive days, then logging the results, is a fast way to understand how much your manual technique is contributing to, or subtracting from, the bean's character.
+This is exactly where Percolate's coffee shelf and cupping log becomes useful: brewing the same bag as both a batch brew and a pour-over on consecutive days, then logging the results, is a fast way to understand how much your manual technique is contributing to, or subtracting from, the bean's character.
 
 ---
 
 ## How long does batch brew stay good, and how do I store it?
 
-After about twenty minutes, your brew starts to fade as it interacts with air. That is why specialty cafes store batch brew in insulated airpots, and why you should transfer brewed coffee to an airtight thermal vessel as soon as possible after brewing.
+After about twenty minutes, your brew starts to fade as it interacts with air. Specialty cafes store batch brew in insulated airpots for that reason, and you should transfer brewed coffee to an airtight thermal vessel as soon as possible after brewing.
 
-Never leave batch brew sitting on a hot plate. The sustained heat oxidises the aromatics rapidly, turning a bright, fruity light roast into a flat, bitter disappointment within thirty minutes. A good thermal carafe will hold quality for around 1-2 hours. After that, brew a fresh batch.
+Never leave batch brew sitting on a hot plate. The sustained heat oxidises the aromatics rapidly, turning a bright, fruity light roast flat and bitter within thirty minutes. A good thermal carafe will hold quality for around 1-2 hours. After that, brew a fresh batch.
 
 ---
 
 ## Can I make quality batch brew without a specialty brewer?
 
-Almost any modern drip machine can produce decent batch brew, but the gap between a $30 drugstore machine and a $200+ specialty brewer is real. An entry-level batch brewer can still make a flavorful cup but may produce a bolder, more full-bodied one that is less refined. The culprit is almost always water temperature, since budget machines rarely reach 92 °C, combined with shower-head design, which controls how evenly water saturates the grounds bed.
+Most modern drip machines can produce decent batch brew, but the gap between a $30 drugstore machine and a $200+ specialty brewer is real. An entry-level batch brewer can still make a flavorful cup but may produce a bolder, more full-bodied one that is less refined. The culprit is almost always water temperature, since budget machines rarely reach 92 °C, combined with shower-head design, which controls how evenly water saturates the grounds bed.
 
-If you are already buying specialty-grade single-origin beans (typically $18-$28 per 250 g bag), it is worth matching them with equipment that can actually extract them properly. The SCA's SCAA Home Brewer Certification is a useful benchmark: machines on that list have been independently verified to hit temperature and saturation standards.
+If you are buying specialty-grade single-origin beans (typically $18-$28 per 250 g bag), it is worth matching them with equipment that can extract them properly. The SCA's SCAA Home Brewer Certification is a useful benchmark: machines on that list have been independently verified to hit temperature and saturation standards.
 
 ---
 
 ## FAQs
 
 **What is the difference between batch brew and drip coffee?**
-Batch brew and drip coffee are the same extraction method. "Batch brew" is simply the specialty-coffee term for high-quality, calibrated drip brewing, emphasizing that a machine controls precise variables across every cycle. Cheap diner-style drip machines use the same mechanism but rarely hit the 92-96 °C water temperature and even distribution that specialty batch brewers achieve.
+Batch brew and drip coffee are the same extraction method. "Batch brew" is the specialty-coffee term for high-quality, calibrated drip brewing, emphasizing that a machine controls precise variables across every cycle. Cheap diner-style drip machines use the same mechanism but rarely hit the 92-96 °C water temperature and even distribution that specialty batch brewers achieve.
 
 **What grind size should I use for batch brew?**
 Use a medium grind, coarser than espresso but noticeably finer than French press. Think sea-salt-sized particles. If your brew tastes sour or underpowered, grind finer; if it tastes harsh or bitter, grind coarser. A burr grinder gives you the consistent particle size that batch brew rewards most.

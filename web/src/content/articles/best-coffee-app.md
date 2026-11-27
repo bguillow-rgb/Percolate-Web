@@ -24,7 +24,7 @@ faqs:
   - q: "What is the best coffee app?"
     a: "I'd pick Percolate for most home brewers, and I built it, so weigh that. It's the one that learns what you like and finds the next bag. If you want a recipe walked through step by step, Filtru is the most-rated brew guide on the US App Store, with 4.77 stars from 3,816 ratings in November 2026, and Timer.Coffee is the free one. Beanconqueror logs more brew variables than anything else here."
   - q: "Is there a free coffee journal app?"
-    a: "Yes. Percolate is free to download, with an unlimited shelf, five label scans a day and a tasting log that keeps your five most recent entries. Pro removes the scan and log limits for $3.99 a month, $24.99 a year or $39 once. Beanconqueror, Timer.Coffee, BeanBook and Coffee Book are free to download too, and Timer.Coffee's listing says every feature is free."
+    a: "Yes. Percolate is free to download, with an unlimited shelf, five label scans a day and a tasting log that keeps your five most recent entries. Pro removes the scan and log limits and adds structured scoring for $3.99 a month, $24.99 a year or $39 once. Beanconqueror, Timer.Coffee, BeanBook and Coffee Book are free to download too, and Timer.Coffee's listing says every feature is free."
   - q: "Is there an app that recommends coffee based on my taste?"
     a: "Percolate does. A short taste quiz builds your Coffee DNA, covering roast, acidity, body and the flavors you keep going back to, and it sharpens each time you rate a cup. Each day you get a pick matched to that profile, and Pick Tonight chooses from your own shelf or from the catalog."
   - q: "Is there an app that scans a coffee bag?"
@@ -67,10 +67,10 @@ Most coffee apps answer "what did I do?" Percolate answers "what should I buy ne
 - **A daily pick.** Each day you get a bag matched to your profile, with the reasons it fits. Pick Tonight chooses from your own shelf, or from the catalog if you're feeling curious.
 - **Your shelf.** Bags run from wishlist to open to finished. The shelf is unlimited and free.
 - **Label scanning.** Point the camera at a bag and it pulls up the bag's profile and where to buy it.
-- **A tasting log.** Structured cupping notes on every cup you rate, which is also what teaches your DNA.
+- **A tasting log.** A rating, a note and the brew method on every cup you rate, which is also what teaches your DNA. Scoring aroma, acidity, body, flavor and aftertaste separately is a Pro feature.
 - **Price drops.** Pro watches the coffees you follow and tells you when one gets cheaper.
 
-Percolate is free to download on iPhone. Free accounts get five label scans a day, and the tasting log keeps your five most recent entries. Percolate Pro removes both limits and adds price drops. It's $3.99 a month, $24.99 a year, or $39 once for lifetime access.
+Percolate is free to download on iPhone. Free accounts get five label scans a day, and the tasting log keeps your five most recent entries. Percolate Pro removes both limits and adds structured scoring and price drops. It's $3.99 a month, $24.99 a year, or $39 once for lifetime access.
 
 When you buy a bag through Percolate, you check out on the roaster's own site. Some of those links are affiliate links, so I may earn a commission. It never changes your price.
 

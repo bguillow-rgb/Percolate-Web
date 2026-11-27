@@ -31,17 +31,15 @@ faqs:
 published: true
 ---
 
-There is a moment, somewhere around the third pour, when your V60 is dripping hot coffee straight onto a bed of ice and the whole carafe is steaming and chilling at the same time, where flash brew feels almost like a magic trick. It isn't. It's one of the most logical, well-engineered iced coffee techniques around, and once you understand the science, you'll wonder why anyone tolerates watered-down iced coffee at all.
+Japanese iced coffee (also called flash brew or iced pour-over) is a method where hot water is poured through ground coffee directly onto ice, chilling the brew instantly as it drips into the carafe. Total brew time is about 4 minutes.
 
 ## Okay, so what actually *is* Japanese iced coffee?
 
-Japanese iced coffee (also called flash brew or iced pour-over) is a method where hot water is poured through ground coffee directly onto ice, chilling the brew instantly as it drips into the carafe.
-
 It was developed and popularized in Japan's third-wave cafe scene and is now used by specialty coffee shops worldwide as a fast alternative to cold brew for iced drinks.
 
-The naming causes mild confusion. The technique is "Japanese-style" because Japan popularized it, and you'll also see it called flash-chilled coffee. It took root in Kyoto kissaten in the postwar decades, refined as a way to serve genuinely good iced coffee without the dilution and flatness of pouring hot coffee over ice after the fact. In specialty circles, "flash brew" means the same thing.
+The technique is "Japanese-style" because Japan popularized it, and you'll also see it called flash-chilled coffee. It took root in Kyoto kissaten in the postwar decades, refined as a way to serve genuinely good iced coffee without the dilution and flatness of pouring hot coffee over ice after the fact. In specialty circles, "flash brew" means the same thing.
 
-The core mechanic is straightforward: the ice is *part of your total water*. You swap roughly a third to half of your brewing water for ice, brew a stronger cup with the hot water, and let the melting ice dilute it back to normal strength. No guessing, no watery glass.
+The core mechanic is straightforward: the ice is *part of your total water*. You swap roughly a third to half of your brewing water for ice, brew a stronger cup with the hot water, and let the melting ice dilute it back to normal strength.
 
 ## Why does it preserve more flavor than cold brew?
 
@@ -49,11 +47,11 @@ The core mechanic is straightforward: the ice is *part of your total water*. You
 
 When hot coffee hits ice at the right moment, the rapid temperature drop locks in volatile aromatic compounds that would otherwise dissipate as the coffee sat and cooled. The result is iced coffee with brighter acidity, cleaner fruit notes, and more complexity than you get from cold brew or room-temperature coffee poured over ice.
 
-Cold brew's long, cool steep simply cannot extract the same range of molecules. Hot water is a more aggressive solvent at any brew time -- it pulls aromatic esters, bright organic acids, and delicate floral compounds that cold water leaves behind. Flash-chilling stops oxidation immediately after extraction, so those compounds are preserved rather than degraded. Cold brew's gentler extraction, by contrast, produces a smooth, heavy, low-acid cup. Neither is wrong. They're genuinely different drinks.
+Cold brew's long, cool steep cannot extract the same range of molecules. Hot water is a more aggressive solvent at any brew time -- it pulls aromatic esters, bright organic acids, and delicate floral compounds that cold water leaves behind. Flash-chilling stops oxidation immediately after extraction, so those compounds are preserved rather than degraded. Cold brew's gentler extraction produces a smooth, heavy, low-acid cup. They're different drinks.
 
 ## How is it different from just pouring hot coffee over ice?
 
-*This one comes up a lot.* Standard "hot coffee over ice" starts with a full-strength hot brew made with 100% of the brewing water, then pours it over a separate glass of ice. That ice is dilution you didn't account for. You end up with coffee that's simultaneously watered down and warmer than you'd like, and the extended cooling time accelerates oxidation and staling.
+*This one comes up a lot.* Standard "hot coffee over ice" starts with a full-strength hot brew made with 100% of the brewing water, then pours it over a separate glass of ice. That ice is dilution you didn't account for. You end up with coffee that's watered down, and the extended cooling time accelerates oxidation and staling.
 
 Flash brew treats the ice as a measured ingredient from the start. About one-third of the brew water is replaced with ice in the carafe. The hot coffee melts the ice on contact and chills instantly. Total brew time: about 4 minutes. The resulting cup is at ideal serving temperature the moment the last drop falls.
 
@@ -74,17 +72,15 @@ Here's a quick reference table for common serving sizes:
 
 *Ratios based on 1:15 total, ~60/40 hot water/ice split by weight.*
 
-One grind note: you're dissolving the same amount of coffee as a normal hot brew but with less total water contact. Go one notch finer than your usual V60 setting. That's a safe starting point.
+One grind note: you're dissolving the same amount of coffee as a normal hot brew but with less total water contact. Go one notch finer than your usual V60 setting.
 
 ## Which beans actually taste good flash-brewed?
 
-The cup, when it works, tastes like the best version of the coffee: bright, fragrant, clean, and cold. That character is a hint about which coffees to reach for.
+Light and medium roasts with fruit-forward or floral tasting notes are the natural match. A washed Ethiopian with peach and bergamot notes or a Colombian with clean citrus brightness will do well with flash brew. A Gesha -- prized for jasmine, bergamot, and tropical fruit with a light, tea-like body -- is a particularly good candidate. The rapid chilling seals those volatile aromatics in at the peak of extraction.
 
-Light and medium roasts with fruit-forward or floral tasting notes are the natural match. A washed Ethiopian with peach and bergamot notes or a Colombian with clean citrus brightness will be transformed by flash brew. A Gesha, prized for its intensely floral aroma of jasmine, bergamot, and tropical fruit with a light, tea-like body, is a particularly good candidate. The rapid chilling seals those volatile aromatics in at the peak of extraction.
+Dark roasts are harder to recommend here. The compounds that define dark roast flavor -- heavier, smokier, more caramelized molecules -- are not the heat-sensitive aromatics that flash-chilling preserves best. If you prefer a dark roast iced, cold brew's mellowing effect suits that profile better.
 
-Dark roasts are harder to recommend here. The compounds that define dark roast flavor -- heavier, smokier, more caramelized molecules -- are not the heat-sensitive aromatics that flash-chilling preserves best. If you love a dark roast iced, cold brew's mellowing effect is actually better suited to that profile.
-
-A practical note: if you track your bags in an app like Percolate, your cupping notes on a bean's dry aroma and fragrance are a reliable predictor of how it'll perform flash-brewed. Strong dry aroma almost always translates to a beautiful flash brew.
+A practical note: if you track your bags in an app like Percolate, your tasting log notes on a bean are a reliable predictor of how it'll perform flash-brewed. Strong dry aroma almost always translates to a good flash brew.
 
 ## How do I actually brew it, step by step?
 
@@ -99,13 +95,13 @@ Here's the working sequence for a single 250 ml serving on a V60 or Kalita Wave:
 5. **Pour in stages.** Continue pouring in slow, steady circles until you hit your total hot water target (150-160 g). Total brew time should land around 2:30-3:30.
 6. **Serve immediately.** The brew is ready to drink right away. Pour into a glass over fresh ice if desired.
 
-The whole process from setup to sipping is under five minutes. That's the other reason flash brew has grown in popularity: according to specialty coffee industry data, cold brew concentrate typically requires 12 to 24 hours of steep time before serving, making flash brew roughly 200 times faster for a comparable quality iced cup.
+The whole process from setup to sipping is under five minutes. Cold brew concentrate typically requires 12-24 hours of steep time before serving, according to specialty coffee industry data, making flash brew roughly 200 times faster for a comparable quality iced cup.
 
 ## Flash brew vs. cold brew -- which should I make?
 
-Neither is strictly better. They produce different drinks, and both have a place on a well-stocked coffee shelf.
+They produce different drinks, and both have a place on a well-stocked coffee shelf.
 
-| | Japanese Iced Coffee (Flash Brew) | Cold Brew |
+| | Japanese iced coffee (flash brew) | Cold brew |
 |---|---|---|
 | **Brew time** | 3-4 minutes | 12-24 hours |
 | **Flavor profile** | Bright, aromatic, complex, clean | Smooth, chocolatey, low-acid, heavy |
@@ -116,13 +112,13 @@ Neither is strictly better. They produce different drinks, and both have a place
 | **Oxidation** | Very low (flash-chilled immediately) | Low (cold temps slow oxidation) |
 | **Best for** | Exploring a new single-origin, summer mornings | Batch prep, easy weekday iced coffee |
 
-The short version: reach for flash brew when you want to actually *taste* a specific coffee cold -- when a bag's tasting notes say "jasmine" or "stone fruit" and you want to know if that's true. Reach for cold brew when you want a reliable, easy, batch-brewed glass of iced coffee on demand.
+Reach for flash brew when you want to taste a specific coffee cold -- when a bag's tasting notes say "jasmine" or "stone fruit" and you want to know if that's true. Reach for cold brew when you want a reliable, batch-brewed glass of iced coffee on demand.
 
 ## What equipment do I need to get started?
 
 You likely already own most of it. The minimum kit is a pour-over dripper (V60, Kalita Wave, and Chemex all work), paper filters, a gooseneck kettle, a kitchen scale, and a carafe or server that can hold ice. Chemex users will want to manage the longer extraction times by brewing a stronger concentrate before the ice dilutes, but the same principles apply.
 
-The scale matters more here than in hot brewing because the ice-to-water ratio is a deliberate, measured variable. Off by 30-40 g of ice and your final cup is either too dilute or too concentrated. Percolate's cupping note system is useful for tracking which ice-to-water ratios and grind settings you dialed in for a given bean -- especially when you come back to the same coffee six months later and want to replicate a great result.
+The scale matters more here than in hot brewing because the ice-to-water ratio is a deliberate, measured variable. Off by 30-40 g of ice and your final cup is either too dilute or too concentrated. Percolate's cupping log is useful for tracking notes on a given bean -- especially when you come back to the same coffee six months later and want to replicate a good result.
 
 ---
 

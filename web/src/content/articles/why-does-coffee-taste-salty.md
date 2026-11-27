@@ -1,6 +1,6 @@
 ---
 title: "Why Does My Coffee Taste Salty? Causes & Fixes"
-description: "Salty coffee almost always means under-extraction or water problems. Learn every cause — grind, brew time, water chemistry — and exactly how to fix it."
+description: "Salty coffee almost always means under-extraction or water problems. Learn every cause, grind, brew time, water chemistry, and exactly how to fix it."
 tier: "detail"
 targetQuery: "why does my coffee taste salty"
 relatedQueries:
@@ -32,25 +32,25 @@ faqs:
 published: true
 ---
 
-Few brewing surprises are as disorienting as a cup that tastes more like the ocean than a morning coffee. If you've ever tilted your mug and wondered whether you grabbed the salt shaker by mistake, you're not alone. The answer is almost always hiding in your extraction, your water, or your beans.
+A cup that tastes like the ocean is a strange way to start a morning. The answer is almost always hiding in your extraction, your water, or your beans.
 
 ## "My coffee tastes salty -- how is that even possible?"
 
-*A question we hear often:* most people assume saltiness can only come from, well, salt. But the flavour your tongue labels "salty" is really a perception of mineral ions and unbalanced organic acids, and coffee brewing produces both when something goes wrong.
+*A question we hear often:* most people assume saltiness can only come from, well, salt. But the flavour your tongue labels "salty" is a perception of mineral ions and unbalanced organic acids, and coffee brewing produces both when something goes wrong.
 
-Coffee tastes salty primarily because of under-extraction, a state where the brewing water fails to pull enough balancing sugars out of the bean. What's left in your cup are early-stage acids and minerals that your palate reads as saltiness. This is rarely actual salt at work. It's a diagnostic signal that your water chemistry, grind size, or temperature is off.
+Coffee tastes salty primarily because of under-extraction, a state where the brewing water fails to pull enough balancing sugars out of the bean. What's left in your cup are early-stage acids and minerals that your palate reads as saltiness. This is rarely actual salt at work. It's a signal that your water chemistry, grind size, or temperature is off.
 
-The fix starts with knowing which variable is misbehaving. Work through the causes below in order. Most home brewers find the solution at step one or two.
+Work through the causes below in order. Most home brewers find the solution at step one or two.
 
 ---
 
 ## Why does extraction order cause a salty taste?
 
-Extraction timing matters. Acids extract first (sour), then sugars (sweet), then bitter compounds. When the brew ends too early because the grind is too coarse, brew time too short, or water temperature too low, only the first wave of compounds makes it into your cup.
+Acids extract first (sour), then sugars (sweet), then bitter compounds. When the brew ends too early because the grind is too coarse, brew time too short, or water temperature too low, only the first wave of compounds makes it into your cup.
 
-Acids and salts dissolve faster than sugars during brewing. Cut the process short and you get a cup heavy on sharp, salty notes with none of the sweetness that would normally balance them. Ionic compounds dissolve first, contributing brightness. Sugars and carbohydrates follow, providing sweetness and body. Oils and lipids extract slowly, contributing mouthfeel. Stop too early and you only get the first chapter of that story.
+Ionic compounds dissolve fastest, contributing brightness. Sugars and carbohydrates follow, providing sweetness and body. Oils and lipids extract slowly, contributing mouthfeel. Stop too early and you only get the first part of that story.
 
-This is why under-extracted coffee often tastes salty *and* sour at the same time. Both are symptoms of the same incomplete extraction, not separate problems. If this sounds familiar, the levers to pull are **grind finer**, **brew longer**, or **raise water temperature** (aim for 92-96 C / 197-205 F for most filter methods).
+This is why under-extracted coffee often tastes salty *and* sour at the same time. Both are symptoms of the same incomplete extraction, not separate problems. The levers to pull are **grind finer**, **brew longer**, or **raise water temperature** (aim for 92-96 C / 197-205 F for most filter methods).
 
 ---
 
@@ -60,9 +60,9 @@ This is why under-extracted coffee often tastes salty *and* sour at the same tim
 
 High mineral content in hard water can produce a salty or metallic taste. Soft water with a higher sodium ion concentration can contribute a sharp saltiness of its own. The most common water-related culprits:
 
-- **Ion-exchange water softeners.** If you use a water softener, a malfunction or incorrect setting can push too much sodium chloride into the tap, giving it a salty taste before it ever touches your grounds.
+- **Ion-exchange water softeners.** A malfunction or incorrect setting can push too much sodium chloride into the tap, giving it a salty taste before it ever touches your grounds.
 
-- **Municipal water with high chloride or sulfate content.** Water with elevated chloride ions or sulfates will carry a salty aftertaste on its own, and that carries straight through into the cup.
+- **Municipal water with high chloride or sulfate content.** Water with elevated chloride ions or sulfates carries a salty aftertaste on its own, and that carries straight through into the cup.
 
 - **Coastal or regional geology.** Sodium chloride can deposit in water lines from seawater intrusions or salt deposits in the ground. In cold climates, road salt can dissolve into surface water and filter into the supply.
 
@@ -74,9 +74,9 @@ High mineral content in hard water can produce a salty or metallic taste. Soft w
 
 *Readers frequently ask* whether the beans themselves could be responsible.
 
-Think of coffee beans as time-sensitive. As they age, their flavour profile changes. Older beans often develop a salty note as freshness fades and chemical compounds shift, especially if storage has been poor. The degassed CO2 that protected fresh beans from oxidation is long gone, and what remains amplifies off-notes, including that flat, saline edge.
+Beans age. As they do, their flavour profile changes. Older beans often develop a salty note as freshness fades and chemical compounds shift, especially if storage has been poor. The degassed CO2 that protected fresh beans from oxidation is long gone, and what remains amplifies off-notes, including that flat, saline edge.
 
-Check the roast date on your bag. Filter coffee is generally at its best in the 2-6 week post-roast window. Espresso blends often benefit from 4-8 weeks of rest but start to fade after that. If your bag is well outside those windows, fresh beans may solve the problem without any other changes.
+Check the roast date on your bag. Filter coffee is at its best in the 2-6 week post-roast window. Espresso blends often benefit from 4-8 weeks of rest but start to fade after that. If your bag is well outside those windows, fresh beans may solve the problem without any other changes.
 
 ---
 
@@ -94,21 +94,21 @@ Here's a quick-reference guide to the most common causes and the adjustment that
 | Stale beans | Altered chemical balance amplifies off-notes | Use fresher beans within their window |
 | Faulty machine | Inconsistent temperature or flow | Descale or service the brewer |
 
-Most salty cups can be diagnosed and fixed in one brew session by working through this table top to bottom. If you track your bags and brew notes in [Percolate](https://www.percolateapp.com), logging the cup score when you notice saltiness makes it easy to spot a pattern. You may find it shows up consistently on bags past a certain age, or on one specific brew method.
+Most salty cups can be diagnosed and fixed in one brew session by working through this table top to bottom. If you track your bags and brew notes in [Percolate](https://www.percolateapp.com), logging the cup rating and a note when you notice saltiness makes it easy to spot a pattern. You may find saltiness shows up consistently on bags past a certain age, or on one specific brew method.
 
 ---
 
 ## Wait -- should I intentionally add salt to my coffee?
 
-*A question we hear often:* this is where the topic gets genuinely interesting. Adding a tiny, deliberate amount of salt to coffee is not the same as a cup that *accidentally* tastes salty, and the science behind it is surprisingly solid.
+*A question we hear often:* adding a tiny, deliberate amount of salt to coffee is not the same as a cup that *accidentally* tastes salty, and the science behind it is solid.
 
-The salt-in-coffee effect relies on ion channel interference, not a change in pH. Sodium does not neutralise acid. Instead, it competes with bitter molecules for receptor binding sites. The brain receives a weaker bitter signal and perceives the coffee as smoother.
+The effect relies on ion channel interference, not a change in pH. Sodium does not neutralise acid. It competes with bitter molecules for receptor binding sites. The brain receives a weaker bitter signal and perceives the coffee as smoother.
 
-Breslin and Beauchamp tested multiple bitter compounds in a 1995 *Chemical Senses* study and found that sodium ions suppress perceived bitterness across all of them. Potassium ions showed no such effect. More recently, a 2024 study titled "Influence of Sodium Chloride on Human Bitter Taste Receptor Responses" published in the *Journal of Agricultural and Food Chemistry* found that sodium chloride reduced signalling in the TAS2R16 bitter taste receptor.
+Breslin and Beauchamp tested multiple bitter compounds in a 1995 *Chemical Senses* study and found that sodium ions suppress perceived bitterness across all of them. Potassium ions showed no such effect. A 2024 study titled "Influence of Sodium Chloride on Human Bitter Taste Receptor Responses" published in the *Journal of Agricultural and Food Chemistry* found that sodium chloride reduced signalling in the TAS2R16 bitter taste receptor.
 
-The dose is everything. The effective amount starts at around 0.1 g per cup, roughly 1/16 of a teaspoon. At that quantity the salt stays completely undetectable as a flavour. You won't taste "salty coffee," only a smoother, less harsh cup. Go much beyond 0.3 g per 200 mL and you'll start noticing the sodium directly. Salt adds zero calories and works across every brewing method from drip to espresso.
+The dose matters. The effective amount starts at around 0.1 g per cup, roughly 1/16 of a teaspoon. At that quantity the salt stays undetectable as a flavour. You won't taste "salty coffee," only a smoother, less harsh cup. Go much beyond 0.3 g per 200 mL and you'll start noticing the sodium directly. Salt adds zero calories and works across every brewing method from drip to espresso.
 
-This trick is most useful on medium-dark or dark roasts where bitterness dominates, or on older beans where sharpness has crept in. It is not a substitute for dialling in a well-extracted cup. Think of it as a finishing refinement on an already decent brew, not a rescue for a fundamentally broken one.
+This trick is most useful on medium-dark or dark roasts where bitterness dominates, or on older beans where sharpness has crept in. It is not a substitute for dialling in a well-extracted cup. It's a finishing refinement on an already decent brew, not a rescue for a fundamentally broken one.
 
 ---
 
@@ -116,7 +116,7 @@ This trick is most useful on medium-dark or dark roasts where bitterness dominat
 
 Roast level substantially influences how salty notes are perceived, because roasting alters the beans' chemical composition. Lighter roasts preserve brighter, more acidic qualities, which can make saltiness more noticeable. A light roast brewed slightly short will lean salty-sour, while the same under-extraction on a dark roast may read as flat or metallic rather than obviously salty. The darker roast's heavier bitter compounds partially mask the saline perception. Neither outcome is good, but the flavour label differs depending on the roast.
 
-If you cup specialty coffees regularly, you may also encounter saltiness as a genuine *defect note* in the green coffee itself. When salty flavours appear with nothing added to the brew, they typically indicate a taint or defect, sometimes from unfiltered brewing water and sometimes from a processing error. On the SCA flavour wheel, "salty" sits under the "Chemical" parent category, adjacent to "Medicinal." That context tells you it's a defect descriptor, not a desirable note, when you encounter it in an otherwise well-brewed cup.
+If you cup specialty coffees regularly, you may encounter saltiness as a genuine *defect note* in the green coffee itself. When salty flavours appear in an otherwise well-brewed cup, they typically indicate a taint or defect, sometimes from unfiltered brewing water and sometimes from a processing error. On the SCA flavour wheel, "salty" sits under the "Chemical" parent category, adjacent to "Medicinal." It's a defect descriptor, not a desirable note.
 
 ---
 
