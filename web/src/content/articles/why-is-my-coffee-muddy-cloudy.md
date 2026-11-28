@@ -13,7 +13,6 @@ quickAnswer: "Coffee turns muddy when fine ground particles, called fines, slip 
 publishedAt: "2026-09-04"
 author: "Percolate"
 relatedSlugs:
-  - "best-coffee-app"
   - "coffee-to-water-ratio-guide"
   - "why-does-my-coffee-taste-sour"
   - "brew-water-temperature-guide"

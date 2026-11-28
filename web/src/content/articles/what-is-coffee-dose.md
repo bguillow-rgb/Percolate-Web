@@ -13,7 +13,6 @@ quickAnswer: "Coffee dose is the dry weight of ground coffee you add to your bre
 publishedAt: "2026-08-25"
 author: "Percolate"
 relatedSlugs:
-  - "best-coffee-app"
   - "coffee-to-water-ratio-guide"
   - "espresso-brew-ratio-explained"
   - "how-to-dial-in-espresso"
