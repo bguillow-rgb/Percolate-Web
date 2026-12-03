@@ -16,7 +16,7 @@ relatedSlugs:
   - "how-to-choose-coffee-beans"
   - "aeropress-vs-moka-pot"
   - "how-to-choose-a-specialty-coffee-subscription"
-  - "coffee-grind-size-by-brew-method"
+  - "pour-over-vs-espresso"
 faqs:
   - q: "Should I gift whole bean or pre-ground coffee?"
     a: "Always whole bean if possible. Ground coffee loses peak freshness within days of opening, while whole beans stay vibrant for 2-4 weeks post-roast. If the recipient has no grinder, pair the beans with an inexpensive hand grinder as part of the gift."

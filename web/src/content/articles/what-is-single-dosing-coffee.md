@@ -16,7 +16,7 @@ relatedSlugs:
   - "what-is-grind-retention-coffee"
   - "flat-burr-vs-conical-burr-grinder"
   - "coffee-grind-size-by-brew-method"
-  - "single-origin-vs-coffee-blend"
+  - "pour-over-vs-espresso"
 faqs:
   - q: "What is single dosing in coffee?"
     a: "Single dosing is a grinding workflow where you weigh out the exact amount of whole beans needed for one brew, load them directly into an empty grinder, and grind until the chamber is empty, rather than keeping a large hopper of beans on the machine between sessions."
