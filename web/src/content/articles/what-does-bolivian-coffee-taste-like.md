@@ -16,7 +16,7 @@ relatedSlugs:
   - "what-does-colombian-coffee-taste-like"
   - "what-does-peruvian-coffee-taste-like"
   - "what-does-sumatran-coffee-taste-like"
-  - "ethiopian-vs-colombian-coffee"
+  - "what-does-zimbabwean-coffee-taste-like"
 faqs:
   - q: "What does Bolivian coffee taste like?"
     a: "Bolivian specialty coffee, especially washed lots from the Yungas, tends to taste sweet and clean, with caramel, honey, stone fruit (peach and apricot), floral aromatics like jasmine, and a bright but rounded citrus acidity. Some lots show mild chocolate on the finish. The overall character is elegant and well-structured."
