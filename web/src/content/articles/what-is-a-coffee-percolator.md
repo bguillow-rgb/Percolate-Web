@@ -16,7 +16,7 @@ relatedSlugs:
   - "what-is-a-siphon-coffee-maker"
   - "flat-bottom-vs-conical-coffee-filter"
   - "how-to-make-cold-brew-coffee-at-home"
-  - "can-you-freeze-coffee-beans"
+  - "aeropress-inverted-method"
 faqs:
   - q: "Is percolator coffee stronger than drip coffee?"
     a: "Percolator coffee tastes bolder and more intense than drip because repeated cycling pulls more oils and soluble compounds into the cup. Caffeine levels, however, are similar, both methods average roughly 150 mg per 12-oz cup, so the strength is primarily a flavor and body difference, not a caffeine difference."

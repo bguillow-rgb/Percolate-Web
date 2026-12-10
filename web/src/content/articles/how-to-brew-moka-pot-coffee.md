@@ -15,8 +15,8 @@ author: "Percolate"
 relatedSlugs:
   - "aeropress-vs-moka-pot"
   - "how-to-dial-in-espresso"
+  - "aeropress-inverted-method"
   - "coffee-grind-size-by-brew-method"
-  - "flat-bottom-vs-conical-coffee-filter"
 faqs:
   - q: "Should I tamp the coffee in a moka pot?"
     a: "No. Tamping raises internal pressure beyond what the safety valve is designed for and forces over-extraction. Fill the basket level and leave it loose."

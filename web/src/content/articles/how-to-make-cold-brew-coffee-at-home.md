@@ -14,9 +14,9 @@ publishedAt: "2026-08-01"
 author: "Percolate"
 relatedSlugs:
   - "what-is-coffee-concentrate"
+  - "aeropress-inverted-method"
   - "coffee-grind-size-by-brew-method"
   - "what-is-japanese-iced-coffee"
-  - "how-to-brew-moka-pot-coffee"
 faqs:
   - q: "What ratio should I use for cold brew coffee?"
     a: "Use a 1:5 coffee-to-water ratio by weight for a concentrate (e.g., 200 g coffee to 1,000 g water), then dilute 1:1 with water or milk before drinking. For ready-to-drink cold brew, use 1:8 and serve straight."
