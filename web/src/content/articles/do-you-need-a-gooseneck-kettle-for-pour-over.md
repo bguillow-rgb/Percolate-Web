@@ -15,8 +15,8 @@ author: "Percolate"
 relatedSlugs:
   - "pour-over-vs-espresso"
   - "what-is-a-siphon-coffee-maker"
+  - "what-is-agitation-in-coffee-brewing"
   - "what-is-batch-brew-coffee"
-  - "what-is-coffee-bloom-and-why-it-matters"
 faqs:
   - q: "Can you make pour over coffee without a gooseneck kettle?"
     a: "Yes, but repeatability suffers. A standard kettle dumps water too fast and too broadly, making it hard to bloom evenly or control pour rate. You can get a decent cup with careful pouring, but dialing in a consistent recipe is much harder without the narrow spout."

@@ -15,8 +15,8 @@ author: "Percolate"
 relatedSlugs:
   - "coffee-to-water-ratio-guide"
   - "brew-water-temperature-guide"
+  - "what-is-agitation-in-coffee-brewing"
   - "what-is-bypass-brewing-coffee"
-  - "what-is-coffee-bloom-and-why-it-matters"
 faqs:
   - q: "How much water should I use for the coffee bloom?"
     a: "Use 2-3 times the weight of your dry coffee. For 15 g of coffee, pour 30-45 g of bloom water. Enough to fully saturate every ground without flooding the bed."

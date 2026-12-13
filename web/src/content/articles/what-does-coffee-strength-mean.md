@@ -13,10 +13,10 @@ quickAnswer: "Coffee strength refers to how concentrated the dissolved coffee co
 publishedAt: "2026-09-21"
 author: "Percolate"
 relatedSlugs:
+  - "what-is-agitation-in-coffee-brewing"
   - "coffee-extraction-yield-explained"
   - "how-to-dial-in-espresso"
   - "how-to-make-coffee-less-bitter"
-  - "what-is-coffee-aftertaste-finish"
 faqs:
   - q: "Is strong coffee the same as bitter coffee?"
     a: "No. Strength is about concentration, how much dissolved coffee is in the cup. Bitterness is a flavor outcome of over-extraction, where too many compounds are pulled from the grounds. You can brew a highly concentrated cup that tastes sweet and clean, or a weak cup that tastes bitter from over-extraction."

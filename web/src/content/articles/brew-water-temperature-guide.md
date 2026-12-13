@@ -14,9 +14,9 @@ publishedAt: "2026-06-24"
 author: "Percolate"
 relatedSlugs:
   - "coffee-grind-size-by-brew-method"
+  - "what-is-agitation-in-coffee-brewing"
   - "coffee-to-water-ratio-guide"
   - "how-long-to-steep-french-press-coffee"
-  - "immersion-vs-percolation-coffee-brewing"
 faqs:
   - q: "What is the ideal water temperature for brewing coffee?"
     a: "The Specialty Coffee Association recommends 195°F to 205°F (90-96°C). Most home brewers aim for 200°F (93°C) as a reliable middle point. The best temperature within this range depends on your roast level and brew method."

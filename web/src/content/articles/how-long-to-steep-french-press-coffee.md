@@ -14,9 +14,9 @@ publishedAt: "2026-11-01"
 author: "Percolate"
 relatedSlugs:
   - "brew-water-temperature-guide"
+  - "what-is-agitation-in-coffee-brewing"
   - "coffee-grind-size-by-brew-method"
   - "immersion-vs-percolation-coffee-brewing"
-  - "pour-over-vs-french-press-coffee"
 faqs:
   - q: "How long should I steep French press coffee?"
     a: "4 minutes is the standard baseline for a medium-roast coffee at a coarse grind and 93-96°C (200-205°F) water. Adjust 30-60 seconds shorter for dark roasts or longer for light roasts."
