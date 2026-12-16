@@ -14,9 +14,9 @@ publishedAt: "2026-10-31"
 author: "Percolate"
 relatedSlugs:
   - "what-is-a-coffee-cupping-score"
+  - "what-is-a-q-grader-coffee"
   - "coffee-grind-size-by-brew-method"
   - "coffee-to-water-ratio-guide"
-  - "coffee-varieties-explained"
 faqs:
   - q: "Are coffee drip bags the same as instant coffee?"
     a: "No. Drip bags contain real ground coffee that brews by filtration, hot water passes through the grounds and drips into your cup. Instant coffee dissolves in water without any filtration. The cup quality is far closer to a pour-over than to instant."
