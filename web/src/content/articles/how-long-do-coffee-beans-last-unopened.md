@@ -13,10 +13,10 @@ quickAnswer: "Unopened whole coffee beans stay safe to drink for 6-12 months pas
 publishedAt: "2026-11-15"
 author: "Percolate"
 relatedSlugs:
+  - "what-is-nitrogen-flushed-coffee"
   - "coffee-roast-date-freshness-window"
   - "how-long-does-ground-coffee-stay-fresh"
   - "can-you-freeze-coffee-beans"
-  - "how-long-does-an-open-bag-of-coffee-last"
 faqs:
   - q: "Do unopened coffee beans expire?"
     a: "Not in a food-safety sense. Unopened beans won't make you sick, but they do go stale. Flavor and aroma degrade steadily after the roast date, even inside a sealed bag, so 'expired' really means 'past peak flavor' rather than 'unsafe to drink.'"
