@@ -14,9 +14,9 @@ publishedAt: "2026-11-21"
 author: "Percolate"
 relatedSlugs:
   - "what-does-ethiopian-coffee-taste-like"
+  - "what-does-guji-coffee-taste-like"
   - "what-does-sidamo-coffee-taste-like"
   - "what-does-yirgacheffe-coffee-taste-like"
-  - "ethiopian-vs-colombian-coffee"
 faqs:
   - q: "Is Harrar coffee the same as Ethiopian coffee?"
     a: "Harrar is one specific region within Ethiopia, located in the eastern highlands of the Oromia region. Ethiopian coffee covers many distinct growing zones, Yirgacheffe, Sidamo, Guji, and Harrar among them, each with its own flavor signature. Harrar's exclusively natural processing and semi-arid climate make its cup profile unlike any other Ethiopian origin."

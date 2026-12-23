@@ -14,9 +14,9 @@ publishedAt: "2026-08-10"
 author: "Percolate"
 relatedSlugs:
   - "how-does-coffee-fermentation-affect-flavor"
+  - "what-does-guji-coffee-taste-like"
   - "burr-grinder-vs-blade-grinder"
   - "paper-vs-metal-vs-cloth-coffee-filter"
-  - "washed-vs-natural-vs-honey-process"
 faqs:
   - q: "Is co-fermented coffee the same as flavored coffee?"
     a: "No. Flavored coffee has aromatics sprayed or applied after roasting. Co-fermented coffee develops its flavor during active fermentation at the farm, before the bean is even dried or roasted. The flavor is structurally integrated into the bean, not coated on top."

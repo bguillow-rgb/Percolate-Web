@@ -15,8 +15,8 @@ author: "Percolate"
 relatedSlugs:
   - "what-does-yirgacheffe-coffee-taste-like"
   - "what-does-ethiopian-coffee-taste-like"
+  - "what-does-guji-coffee-taste-like"
   - "what-does-colombian-coffee-taste-like"
-  - "ethiopian-vs-colombian-coffee"
 faqs:
   - q: "What does Sidamo coffee taste like?"
     a: "Sidamo delivers citrus brightness, stone fruit (peach, apricot), and floral aromatics on a medium-to-full body. Washed lots are clean and tea-like; natural-process lots lean toward ripe cherry, blueberry, and a wine-like, juicy mouthfeel."

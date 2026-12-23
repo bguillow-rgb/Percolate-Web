@@ -15,8 +15,8 @@ author: "Percolate"
 relatedSlugs:
   - "what-does-sidamo-coffee-taste-like"
   - "what-does-ethiopian-coffee-taste-like"
+  - "what-does-guji-coffee-taste-like"
   - "what-does-colombian-coffee-taste-like"
-  - "ethiopian-vs-colombian-coffee"
 faqs:
   - q: "What does Yirgacheffe coffee taste like?"
     a: "Washed Yirgacheffe tastes like jasmine, bergamot, lemon, and black tea with a light, clean body. Natural-process Yirgacheffe shifts toward blueberry, strawberry, and tropical fruit with a heavier, more syrupy mouthfeel."
